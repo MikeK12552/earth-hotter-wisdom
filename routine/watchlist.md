@@ -1841,3 +1841,242 @@ Carry these with the hedge attached, and verify before building an argument on a
   meteorological radio spectrum before the 2027 radiocommunication conference, that is two
   classes of indispensable observing asset underwritten by a handful of states with no
   security institution claiming an interest in either. **Watch for the first one that does.**
+
+## Checks and corrections, 2026-11-15
+
+The conference week. Recorded so the next run knows what was tried, what is verified from a
+primary document, and which two of this file's own instructions were wrong.
+
+### Added to the roster, 2026-11-15
+
+**The Observatoire Défense et Climat, with the Institut de relations internationales et
+stratégiques (IRIS), Paris.** A national defence ministry's own climate research vehicle that
+has never been on this page. It reached this publication through the Dutch curation platform
+on **12 November 2026**, a month after publication, with *From a climate tool to an instrument
+of power: the geostrategic and defence implications of solar geoengineering*, by **Sofia
+Kabbej** with **Antoine Diacre** and **Sami Nakib** on data and mapping — roles taken from the
+publication's own credits and not verified against the institute's staff pages. Its substance
+is an industrial-base and detection analysis of stratospheric aerosol injection: deployment
+depends on defence-adjacent aerospace and propulsion and on airspace authorisations, on
+aerosol supply chains that would tie sulphate injection to fossil fuel production, and on
+detection and monitoring systems where concentrated data control creates dependency. It ends
+by recommending the **EU build independent research, detection and monitoring capacity**, and
+it argues that **securitising climate change itself creates "favourable conditions for the
+appropriation of SAI as a political response, or even a security measure"**.
+
+**Two instructions.** One: **track national defence ministries' own climate research
+vehicles, not only the think tanks and the alliance.** This roster has been built from
+institutes, the alliance and multilateral bodies, and it missed a defence ministry's
+observatory publishing the most consequential solar-geoengineering analysis of the year in
+Europe. Ask, for each of the big European defence establishments, whether it has such a
+vehicle and where it publishes. Two: the standing SRM question is answered and should be
+retired — this is the second defence-adjacent research community to take the subject up in
+2026, on a different register from the first, which makes it an agenda. The successor
+questions are whether any European institution funds or declines the detection
+recommendation, and whether the report's self-referential argument against securitisation is
+taken up or ignored.
+
+**The Conflict and Environment Observatory (CEOBS).** Also never on this page, and it is the
+only source found for the field's hardest numbers about itself: under 10 per cent of climate
+finance reaching fragile and conflict-affected settings; 15 per cent of annual military
+spending covering the annual cost of adaptation in developing countries; and a deteriorating
+military-emissions reporting picture — **US and Chinese military emissions disappeared from
+UNFCCC reporting last year, and COP31's host Türkiye reported its own military emissions as
+"not occuring" while spending about $25bn on its military in 2024**, with no government
+addressing military emissions in its NDC. Its senior climate advocacy officer is **Ellie
+Kinney** (the organisation's own attribution). It co-hosted a COP31 side event on **14
+November** with SIPRI and the University of Wisconsin-Madison's Klinger Lab, with a
+**Government of Nepal** representative among the speakers. No coordinate is recorded for it in
+the map's institute layer because none was sourced this week; add one when it is.
+
+**The UK special representative for climate security.** A new standing actor, and the first
+post of its kind anywhere.
+
+### Roles verified this week from a primary document
+
+- **Andy Burnham** — Prime Minister of the United Kingdom, from the government's own published
+  transcript of his COP31 speech of **12 November 2026**. He states in it that he spent his
+  first three weeks in office responding to the worst wildfires Britain has experienced and
+  that he was the only G7 leader present, so the premiership is new as of roughly late
+  October 2026. **This file had no entry for a British prime minister at all and should have
+  had one.**
+- **Dame Madeleine Alessandri** — appointed in that speech as **"the first UK special
+  representative for climate security"**. *Spelling conflict, and it matters for searching:
+  the government's own transcript gives **"Madeline"**, while the encyclopaedia article and
+  the wire coverage give **"Madeleine"**. Carry Madeleine and note the transcript's form.* Her
+  prior roles are taken from the encyclopaedia rather than from a government page and are
+  therefore secondary: chair of the **Joint Intelligence Committee** from May 2023 to the end
+  of a three-year term in 2026, succeeded by Adrian Bird; **deputy national security adviser**
+  2018 to early 2020; **permanent secretary, Northern Ireland Office** January 2020 to June
+  2023. **Verify the JIC dates against a government source before building an argument on
+  them.**
+- **Katie White** — British climate minister, attending COP31, from the same wire coverage.
+  Previously recorded here as co-chair of the climate and nature security taskforce.
+
+### Roles reported but not verified against an institution's own page
+
+Carry these with the hedge attached.
+
+- **Murat Kurum** — Türkiye's environment minister and **COP31 President-Designate**, whose
+  pricing of climate finance against the alliance's defence commitment is the strongest
+  security framing of the year. Widely reported, no official transcript read this week.
+- **Han Zheng** — given in a specialist briefing as China's **vice-president**, attending COP31
+  as Xi Jinping's special representative and meeting the UN Secretary-General on 11 November.
+  **Li Gao** is given as the environment vice-minister heading the delegation and **Huang
+  Runqiu** as environment minister, both now on a second independent attribution, which makes
+  the earlier caption-only sourcing for Huang less exposed but still not official.
+- **Shisir Khanal** (Foreign Minister), **Swarnim Wagle** (Finance Minister) and **Geeta
+  Chaudhary** (Environment Minister) of Nepal — from the country's own press of 13 November.
+  **This corrects an open item on this page:** **Maheshwar Dhakal** is given by the same
+  report as the environment ministry's **alternate member on the loss and damage fund's
+  board**, which is a cleaner and more checkable role than the divisional title a specialist
+  outlet gave him on 6 November, and it does not depend on the disputed ministry name. Name
+  the role, not the division.
+- **Maesela Kekana** — South Africa's chief negotiator, credited by **David Maynier**,
+  reported as South Africa's environment minister, with keeping the tripling commitment alive
+  at COP31.
+- **Tasneem Essop** (Executive Director, Climate Action Network International), **Pooja Dave**
+  (its adaptation lead), **Oscar Soria** (co-chief executive, The Common Initiative) and
+  **Cosima Cassel** (E3G) — all quoted this week, all roles the publication's own.
+
+### A method correction, and it retires one of this file's standing instructions
+
+**Stop asking whether a security institution has spoken about the El Niño forecast.** This
+file and the digest have asked it for six weeks and recorded six nulls as findings. The
+question measures vocabulary. An institution did respond to this forecast with a graded
+internal emergency, a dated twelve-month response period and a published preparedness plan —
+the **WHO**, a health agency. The humanitarian financing system has anticipatory windows. The
+defence and alliance apparatus has no published instrument that a seasonal forecast can
+trigger at all, which is a structural finding and not a neglect finding.
+
+**The replacement instruction: ask which institutions hold a trigger a forecast can pull, and
+record the instrument rather than the statement.** When this page next reports a null on a
+security institution, say whether the institution has an instrument and declined to use it or
+has none to use. Those are different findings and only the second has been true so far.
+
+### A second method correction, on the index
+
+**The El Niño record question is adjudicated on the relative index, not the absolute one.**
+This file carried a puzzle about two indices in circulation giving different answers. There is
+no puzzle. The US prediction centre's 12 November discussion states the threshold explicitly:
+**"a historic event exceeding previous El Niños dating back to 1950 (+2.5°C or more for a
+3-month RONI value)"**, and RONI subtracts the tropical mean, so it reads lower than the
+traditional ONI as the whole tropics warm. The centre made RONI its official measure in 2026.
+The figure of up to 3.8°C that this file and the digest were tracking belongs to the absolute
+anomaly and was never comparable. On 12 November: eastern Pacific anomalies above 4.0°C,
+relative Niño-3.4 at **+2.5**, Niño-3 at +3.6, Niño-1+2 at +4.4, a strong-to-very-strong event
+through January-March 2027 at **>79 per cent**, and the historic-event chance **down to about
+60 per cent** for both October-December and November-January from 83 and 70 per cent in
+October. Next discussion **10 December 2026**.
+
+### Risk multiplier is not threat multiplier, and the difference is the number
+
+Two institutions used the multiplier formula this week and both said **risk**: the WMO's
+Secretary-General about El Niño in the annual update of 9 November, and the AU Peace and
+Security Council, which was expected to reaffirm that climate change acts as a **risk
+multiplier** intensifying existing political, socio-economic and governance vulnerabilities
+rather than causing conflict. **Threat multiplier** has a conflict coefficient under it that
+three of the four authors of the 2013 meta-analysis cut by about three quarters in 2024.
+**Risk multiplier has nothing under it.** **Instruction: when this page records multiplier
+language, record which word was used as well as which number is under it.** A switch from
+threat to risk is the claim shedding the part that can be checked, not a softening of tone.
+
+### Roster checks run 2026-11-15
+
+- **Council on Strategic Risks / CCS.** Publishing and present at COP31. Its director posted a
+  conference preview on **10 November** under her own newsletter, and is speaking at
+  *Geopolitics of Food Security* on **12 November** (German Climate Pavilion; Council on
+  Foreign Relations with CCS and the Istanbul Policy Center at Sabancı University; with
+  Michael Werz, Maximo Torero, Vera Songwe and Zafer Yenal) and at *Securing Resilience* on
+  **16 November** (America Is All In Pavilion; Foreign Policy for America with CCS; US members
+  of Congress). The preview is the week's single most useful source on security presence at
+  the conference and is cited as a participant's account, not as an institutional finding.
+- **SIPRI.** Publishing. The Somalia climate, peace and security fact sheet dated November
+  remains the most recent item on the publications listing, and it co-hosted the 14 November
+  military-spending side event. The curated climate topic page is still unusable as a silence
+  detector; the publications listing is the route.
+- **Planetary Security Initiative / Clingendael.** Loaded. Three items inside the window: the
+  French solar geoengineering report (**12 November**), the NUPI-SIPRI Somalia fact sheet (**6
+  November**) and a guest policy paper on the Kura-Aras basin (**5 November**). Its
+  publications carousel also carries *Climate Ready: The Netherlands Defence Strategy for
+  Climate Change and Security* and **the CCASCOE Brief, issue 2, on climate, NATO and naval
+  power** — the alliance centre's own product surfacing through a Dutch platform rather than
+  through the centre. Still **no funding information anywhere on the site**.
+- **IMCCS.** Eleventh week of silence on the World Climate and Security Report, and the
+  evidence is now stronger than silence: its own site's recent-news list runs to three items,
+  **the most recent dated 23 October 2025**, and the most recent report displayed is the 2024
+  edition. **Thirteen months without a site update is not a gap between publications.** The
+  chair is still given on the site as General Tom Middendorp (ret.) and the secretary general
+  as Sherri Goodman; neither re-verified.
+- **CCASCOE.** Nothing in November. Most recent item **22 October** (memorandum of
+  understanding with a Ukrainian centre); the whole 2026 news stream is four items. A month
+  after its own Montréal summit the only published account of that summit is a **1 November**
+  commentary by the Dutch platform.
+- **HCSS.** Its own site **refused** on the route tried. The parliamentary observable stands
+  and is still unmet: the defence committee asked the minister on **10 September 2026** to
+  respond to Birkman's critique of the defence climate strategy by the end of September; no
+  response found.
+- **UN Climate Security Mechanism.** Nothing since **15 October**, four and a half weeks, in
+  the week the climate conference is running and the unit maintains its own COP events list.
+- **AOSIS.** No new statement; most recent still **21 September**, now eight weeks, in the week
+  its members' adaptation needs were the central argument on the floor.
+- **World Weather Attribution.** Publishing. **12 November**: the first attribution study of any
+  impact of this El Niño — El Niño-driven fire weather across degrading Indonesian peatlands.
+  No author list on the publication page. No study of the Florida record of 2 November.
+- **African Union Peace and Security Council.** The climate session was programmed as the
+  **1378th meeting for 11 November** and **no communiqué or record of it had been published by
+  15 November**. **Route note: peaceau.org's communiqué listing returned an empty page this
+  week**, while the same site published the 6 November joint communiqué with the EUPSC on the
+  day — so the route works when there is something on it, and Amani Africa remains the usable
+  route for programmes and previews. The subject was the **CAP-CPS**, which reached the session
+  as an unendorsed draft with member state comments attached. The documented trail: study
+  requested 2018 (774th), risk assessment and common position called for 2021 (1051st) and
+  2022 (35th Assembly), consolidated 2023 (1184th), Commission consultation Nairobi August
+  2024, data-driven process called for October 2024 (1240th), **member state validation
+  workshop Nairobi November 2025 ended without adopting the draft and produced a five-step
+  roadmap**, February 2026 communiqué required validation by national experts from all member
+  states, then the draft was circulated digitally rather than through further consultations.
+  The continental evidence base is the **Africa Climate Security Risk Assessment**, produced by
+  the Commission's PAPS department with **adelphi** and presented from COP28 — which makes it
+  the live test of the risk-multiplier instruction above.
+- **UNFCCC agenda.** Checked as a route for the first time. The adopted agenda is the
+  instrument that decides what the field's main annual venue may decide, and it is published;
+  **read it against the requests filed under rule 12 rather than against the preview
+  coverage.**
+
+### The Dutch file
+
+- **COP31.** The delegation is led in the second week by climate minister **Stientje van
+  Veldhoven-van der Meer**, with climate envoy **Jan Versteeg** present (both reported, not
+  re-verified). Stated priorities: convincing more countries to produce national fossil-fuel
+  phase-out strategies, and a global 2035 electrification target with a group of ambitious
+  states. **No adaptation, water-safety or climate-security priority is stated.** Sources
+  disagree on whether prime minister **Rob Jetten** attended the first week; not resolved
+  here, and no Dutch leader-level climate-security statement was found either way.
+- **The water file.** Unchanged from last week's record. Next dated checkpoint remains the
+  **water legislative session on 23 November 2026**.
+- **A date correction.** The Klos motion asking for a first national briefing on climate,
+  nature and security was **filed on 12 February 2026 during the Klimaat en Groene Groei
+  budget debate** and modified on 3 March (nr. 53). This page gave only the modified date.
+  Six weeks of 2026 left and no briefing.
+- **Three documents still promised for December:** the National Climate Adaptation Strategy
+  2026, the National Security Risk Assessment 2026, and the defence climate strategy's action
+  plan, which is now four and a half months overdue.
+
+### Two things that are now the right questions
+
+- **Where the displaced capacity goes — answered twice, same direction.** October: an American
+  institute's director takes a seat on a British government taskforce. November: a British
+  prime minister creates the first national climate security post anywhere and fills it with
+  the former chair of his own intelligence assessment committee, announcing it at a conference
+  the American government did not attend. The destination is **British public bodies** and the
+  currency is **individual appointments**. The unanswered half stands and has now failed three
+  times: **not one of these bodies or posts has a budget line.** Apply the money test to the
+  envoy and the premise test to the EU's resilience law, as this page already instructs.
+- **Whether the convention's machinery can be turned on the security sector.** Military
+  emissions reporting is the only place where a security institution has a reporting
+  obligation that a climate body can audit, and it is getting worse rather than better, with a
+  host government filing its own military emissions as not occurring. **Watch for the first
+  party that challenges another's military-emissions return, or the first government that
+  restores one.** That would be the field's first instance of climate machinery constraining
+  defence rather than borrowing its vocabulary.

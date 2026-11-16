@@ -582,6 +582,73 @@
       "expansion": "European Union Political and Security Committee",
       "gloss": "The Council's standing ambassadorial body for foreign and security policy — the Union's counterpart to the African Union's Peace and Security Council, with which it holds an annual joint consultative meeting. Not a council in its own right, and easily confused with the African body's abbreviation.",
       "wikipedia": "Political and Security Committee"
+    },
+    "CFWP": {
+      "expansion": "Climate Finance Work Programme",
+      "gloss": "The two-year work programme on implementing article 9.1 of the Paris Agreement, the provision obliging developed countries to provide climate finance. It became a standing agenda item at the Antalya conference over the EU's objection, which is why the acronym suddenly matters."
+    },
+    "RONI": {
+      "expansion": "Relative Oceanic Nino Index",
+      "gloss": "The El Nino index that subtracts the tropical mean before measuring the Pacific anomaly, so it reads lower than the traditional absolute index as the whole tropics warm. The US prediction centre made it its official measure in 2026, and the record threshold of plus 2.5 degrees is defined on it — which is why 'strongest since 1950' is true or false depending on which index a claim uses."
+    },
+    "ONI": {
+      "expansion": "Oceanic Nino Index",
+      "gloss": "The traditional absolute El Nino index, superseded as the US prediction centre's official measure in 2026 by the relative index. Figures of 3 degrees and above for this event generally belong to this index, not to the one the record is adjudicated on."
+    },
+    "CAP-CPS": {
+      "expansion": "Common African Position on Climate Change, Peace and Security",
+      "gloss": "The African Union's intended continental position, requested in 2018 and still an unendorsed draft in November 2026. Not to be confused with the African Union's 2022-2032 climate strategy, which exists and is separate."
+    },
+    "ACRA": {
+      "expansion": "Africa Climate Security Risk Assessment",
+      "gloss": "The continental risk assessment the African Union Commission produced with a German institute, presented from 2023, and the evidence base the common position is meant to rest on."
+    },
+    "CEOBS": {
+      "expansion": "Conflict and Environment Observatory",
+      "gloss": "The British organisation that tracks the environmental dimensions of armed conflict and is the main source of figures on military emissions reporting under the climate convention."
+    },
+    "IRIS": {
+      "expansion": "Institut de relations internationales et strategiques",
+      "gloss": "The Paris strategic affairs institute, which publishes with the French defence ministry's defence and climate observatory. The initials are heavily overloaded — they also belong to an EU space programme, a telescope array and much else — so take this one as the French institute only where the context is French strategic research.",
+      "wikipedia": false
+    },
+    "ODC": {
+      "expansion": "Observatoire Defense et Climat",
+      "gloss": "The French defence and climate observatory, which publishes defence-facing climate research with the Paris strategic affairs institute."
+    },
+    "JIC": {
+      "expansion": "Joint Intelligence Committee",
+      "gloss": "The British body that produces the agreed intelligence assessment for ministers. Its former chair was appointed the United Kingdom's first special representative for climate security in November 2026, which locates that brief in assessment rather than in diplomacy.",
+      "wikipedia": "Joint Intelligence Committee (United Kingdom)"
+    },
+    "UNU-INWEH": {
+      "expansion": "United Nations University Institute for Water, Environment and Health",
+      "gloss": "The United Nations University's water institute, hosted by Canada and based in Ontario.",
+      "wikipedia": "United Nations University Institute for Water, Environment and Health"
+    },
+    "AGN": {
+      "expansion": "African Group of Negotiators",
+      "gloss": "Africa's negotiating bloc at the climate convention, chaired in 2026 by Ghana. Distinct from the African Union, whose peace and security organs are separate actors."
+    },
+    "LMDC": {
+      "expansion": "Like-Minded Developing Countries",
+      "gloss": "The negotiating bloc that includes China and India and insists climate finance is a treaty obligation of developed countries. Not the same as the Group of 77, which is larger, nor as the four-country bloc.",
+      "wikipedia": "Like-Minded Developing Countries"
+    },
+    "BASIC": {
+      "expansion": "Brazil, South Africa, India and China",
+      "gloss": "The four-country negotiating bloc, formed in 2009. Nothing to do with the BRIC grouping or with FEMA's grant programme of the same letters.",
+      "wikipedia": "BASIC countries"
+    },
+    "SBSTA": {
+      "expansion": "Subsidiary Body for Scientific and Technological Advice",
+      "gloss": "One of the climate convention's two permanent subsidiary bodies, which meets at the Bonn intersessionals. Where the Antalya conference sent the mountain question instead of giving it an agenda item.",
+      "wikipedia": "Subsidiary Body for Scientific and Technological Advice"
+    },
+    "VPD": {
+      "expansion": "vapour pressure deficit",
+      "gloss": "The measure of how dry the air is relative to saturation, and the variable that actually governs fire ignition and spread. Attribution studies of fire weather report it rather than temperature alone.",
+      "wikipedia": "Vapour-pressure deficit"
     }
   }
 }
