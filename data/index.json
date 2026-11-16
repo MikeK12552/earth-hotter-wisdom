@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "generated": "2026-11-09T05:02:53.078Z",
+  "generated": "2026-11-16T04:57:22.042Z",
   "digests": [
+    {
+      "id": "2026-11-15",
+      "week_start": "2026-11-09",
+      "week_end": "2026-11-15",
+      "week_number": 12,
+      "standfirst": "The conference that opened in Antalya spent its first day deciding what it would be allowed to discuss, and the two things it excluded were the two the African group had asked for: tripling adaptation finance, and climate-related trade measures. In the same week Britain appointed the first national envoy anywhere whose brief is climate security, and the first attribution study of this El Nino found that its fire season had already put haze over 12.5 million people in four countries.",
+      "counts": {
+        "developments": 8,
+        "moves": 5,
+        "open_threads": 47
+      }
+    },
     {
       "id": "2026-11-08",
       "week_start": "2026-11-02",

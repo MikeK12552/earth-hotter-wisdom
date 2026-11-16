@@ -273,13 +273,54 @@ digest's verification note.
   been cut by about three quarters by its own authors (see the 2024 handbook chapter
   below), so the board report can be read against what the number it helped make
   respectable actually became.
-- Kelley et al., *PNAS*, 2015, against Selby, Dahi, Fröhlich and Hulme, "Climate change
-  and the Syrian civil war revisited", *Political Geography*, 2017. Both unverified; see
-  `next_reading` in the digest for the week ending 2026-11-08 for what has to be checked.
-  One difference from the pair just read, worth planning around: the 2014 comment attacked
-  a statistical aggregation, while the 2017 critique attacks a historical and empirical
-  account of one country. The openable-substitute habit matters less here; what the Syrian
-  drought and migration data actually show matters more.
+- Kelley, Mohtadi, Cane, Seager and Kushnir, "Climate change in the Fertile Crescent and
+  implications of the recent Syrian drought", *PNAS*, 2015, 112(11), 3241-3246, doi
+  10.1073/pnas.1421533112, against Selby, Dahi, Fröhlich and Hulme, "Climate change and the
+  Syrian civil war revisited", *Political Geography*, 2017, 60, 232-244, doi
+  10.1016/j.polgeo.2017.05.007. Read as a pair in the week ending 2026-11-15. *Both verified
+  2026-11-16 against the publishers' deposited records. Four corrections this file needed.
+  (1) "Kelley et al." is five authors, in the order given, and the paper has a real page
+  range rather than an article number; the date is 2 March 2015. (2) The 2017 critique is
+  four authors in the order given and the surname is printed Fröhlich. (3) The 2017 article
+  does not stand alone: the same issue carries a comment by Cullen S. Hendrix at 251-252,
+  doi 10.1016/j.polgeo.2017.06.010, and the authors' rejoinder at 253-255, doi
+  10.1016/j.polgeo.2017.08.001. This file did not record that the exchange exists and
+  whoever reads the pair should read all three. (4) Access: both publisher pages refused on
+  2026-11-16 and both articles were read in full from repository deposits of the published
+  versions — Europe PMC for the 2015 paper, a university repository for the 2017 one, which
+  is open access under CC-BY that the publisher's own site did not make usable. Nothing in
+  the digest's account of either rests on a summary.*
+  *Two notes for whoever returns to this pair. The most damaging objection in the 2017
+  article is geographical rather than statistical: the 2015 rainfall trend is computed over a
+  Fertile Crescent domain reaching from Armenia to Iran, from 25 stations of which only one
+  of the five showing a significant drying trend is in Syria, while the migration claim is
+  about northeast Syria. And the 2017 article is the cleanest available bridge to the
+  phase's next item — it names the 2007 military advisory board report twice as the source
+  of the phrase "threat multiplier", citing p. 44 for the phrase itself.*
+  *A follow-up exists and is not yet read: Selby, "Climate change and the Syrian civil war,
+  Part II: The Jazira's agrarian crisis", Geoforum, 2019, 101, 260-274, doi
+  10.1016/j.geoforum.2018.06.010, verified 2026-11-16 against the deposited record. It is the
+  positive account the 2017 demolition withheld, and it is the obvious companion for anyone
+  who finds the pair unsatisfyingly negative.*
+- **Added to the phase 2026-11-15, out of period and read in the same week as the 2015-2017
+  pair, as its recent item:** von der Kammer, Dinc and Eklund, *The Drought-Migration-Conflict
+  Nexus: Was the Syrian Civil War Really Caused by Climate Change?*, United Nations University
+  Institute for Water, Environment and Health, Richmond Hill, Ontario, 2025, 34 pp., doi
+  10.53328/INR25LER002. *Verified 2026-11-16 against the deposited record and read in full
+  from the institute's posted copy; dated 18 December 2025; funded through Global Affairs
+  Canada. Two discrepancies worth carrying: the deposited title misspells migration as
+  "mirgration" where the published report does not, and the deposit gives the first author as
+  Rupert Kammer where the report's own recommended citation gives von der Kammer.* It belongs
+  recorded here because it is the first adjudication of this dispute on land-surface and
+  farmer-level evidence rather than on rainfall station series: 19 per cent of cropland
+  abandoned 2001-2016 with high rates predating the 2008 drought, cropland fallowness spiking
+  during the drought but agriculture rebounding quickly, high cropland activity in 2010,
+  pre-2011 movement mostly internal and adaptive, and the war rather than the weather
+  converting mobility into forced displacement. It also concedes and re-specifies the hazard
+  trend the critics doubted: Syrian droughts are becoming more frequent and intense, with
+  rising temperature rather than falling precipitation increasingly the driver. Not peer
+  reviewed, and two of its three authors wrote the prior work it consolidates, so it is not an
+  independent test of itself.
 - Then WBGU 2007, Mach et al., *Nature*, 2019, Daoudy 2020.
 - **Added to the phase 2026-11-08, out of period and read in the same week as the 2013
   pair:** Burke, Ferguson, Hsiang and Miguel, "New evidence on the economics of climate
@@ -581,15 +622,46 @@ antagonist in the 2024 chapter — and five co-authors of the 2014 comment are a
 group whose archive supplied this literature's earlier texts. **Say so when it recurs
 rather than presenting the same people as independent confirmations of each other.**
 
-*Due next:* phase 3's second pair, Kelley and others 2015 in *PNAS* against Selby, Dahi,
-Fröhlich and Hulme 2017 in *Political Geography*, both **unverified** as this file stands:
-author lists, exact titles, volumes, issues, article numbers, pagination and dates all need
-checking against the publishers' deposited records before either is presented. Verify both in
-one pass and test access in the same pass. Two things to settle before that week. First,
-apply lesson one above: look for a later revision or retrospective by Kelley's authors or by
-Selby's, and if one exists make it the recent item. Second, expect this pair to behave
-differently from the one just read — the dispute is over the history and the data of one
-country rather than over an aggregation method, so the week's effort should go into the
-drought and migration figures themselves rather than into finding an openable statement of a
-method. Then the phase's third item, the 2007 military advisory board report, for which the
-preparation is described in the phase 3 list above.
+*Lesson four, added 2026-11-15, and it worked.* Lesson one said to look for a later
+revision or retrospective by the disputing authors and, if one exists, to make it the recent
+item. For the 2015-2017 Syria pair one existed and nobody in the field had pointed to it: a
+2025 United Nations University research report by two of the authors of the underlying
+land-abandonment work, which adjudicates the dispute on satellite land-use data and farmer
+interviews rather than on rainfall series. **Run that search on every pair from now on, and
+run it on the pair's critics as well as on its targets** — the useful retrospective here came
+from neither camp's principals but from researchers who had done the primary measurement the
+argument was about. One more thing it taught: a verdict that concedes the hazard trend while
+rejecting the causal chain is harder and more useful than either of the positions the field
+argues between, and it is the shape to look for.
+
+*Lesson five, added 2026-11-15, on citing a deposited record.* Two of this week's three items
+had errors in their own publishers' deposits — a title misspelled in one, an author's surname
+truncated in the other — where the published document was right. **Where the deposit and the
+document disagree, carry the document and record the disagreement.** A deposit is evidence
+about a publication, not the publication.
+
+*Due next:* phase 3's third item, the **CNA Military Advisory Board**, *National Security and
+the Threat of Climate Change*, 2007, still **unverified** — year, exact title and the board's
+composition all unchecked. It is now overdue twice and three pairings are banked, so use all
+three rather than reading it alone. First, the demand side is documented from inside phase 2:
+the October 2003 report commissioned by the American defence office's net assessment shop,
+quoted in Kahl's chapter 1. Second, the number: the 2013 coefficient this report helped make
+respectable was cut by about three quarters by three of its own four authors in 2024. Third,
+and the most direct, new from the week ending 2026-11-15: **the 2017 Syria critique names this
+report twice as the source of the phrase "threat multiplier", citing p. 44 for the phrase
+itself and the report as a whole as the exemplar of discourse that is "neither cautious nor
+rigorous".** Read it as the document under attack rather than as a period piece, and check
+whether the phrase is on p. 44 as cited.
+
+Then **WBGU 2007**, *World in Transition: Climate Change as a Security Risk*, everything
+unverified — the German edition's year against the English translation's, the exact title, the
+publisher, the pagination. The pairing worth writing is institutional: a retired-officers'
+report and a government advisory council's report making the same move in the same year.
+Test access early; the council's own archive is the likeliest route.
+
+Then **Mach and others**, "Climate as a risk factor for armed conflict", *Nature*, 2019,
+unverified, as the phase's closing item, with a specific question available to put to it: the
+expert elicitation was run before the 2024 revision of the coefficient, so ask whether the
+experts were ranking climate against other drivers using a number that has since been cut by
+three quarters. **Daoudy 2020** follows and should be read against the 2025 United Nations
+University report rather than against the 2015 paper.
