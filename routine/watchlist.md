@@ -2080,3 +2080,319 @@ threat to risk is the claim shedding the part that can be checked, not a softeni
   party that challenges another's military-emissions return, or the first government that
   restores one.** That would be the field's first instance of climate machinery constraining
   defence rather than borrowing its vocabulary.
+
+## Checks and corrections, 2026-11-22
+
+The conference's closing week. Recorded so the next run knows what was tried, and it opens
+with two corrections because two of this file's recent silence findings were route failures
+rather than findings.
+
+### The correction that matters most, and it is about where the climate referent is
+
+**Stop searching only the products of bodies with security in their names.** This file and
+the digest have asked for three weeks whether a Union security body would ever use the
+climate referent about Europe rather than about Africa, and recorded three weekly nulls as
+findings. The answer had been on the public record since **20 October 2026**. The joint
+communication **JOIN(2026) 100 final, *Europe's Northern Neighbourhood: A New Strategy for
+the Arctic***, read from the official publications service, states:
+
+- *"Climate change and environmental degradation are significant risk multipliers in the
+  Arctic"*
+- *"climate resilience is a precondition for security"*
+- *"The EU will treat this climate and security nexus as a central consideration in its
+  Arctic engagement"*
+- *"Climate change amplifies security risks, reshapes economic opportunities"*
+- and, on the lineage, *"In line with 2025 Preparedness Union Strategy and 2026 Council
+  Conclusions on EU energy and climate diplomacy, climate resilience is considered a
+  precondition to security."*
+
+**It uses "risk multipliers" and never "threat multiplier."** The High Representative's own
+presentation of it led on drone incursions, satellite navigation jamming and undersea cable
+sabotage, with a maritime security hub proposed. Secondary summaries already disagree about
+whether it has four or five priority areas, so take the structure from the document.
+
+**Three instructions.** One: **add the Commission and EEAS joint communications to the
+weekly routes**, alongside Council conclusions and the Council's standing security
+committee. The referent is in foreign-policy and neighbourhood instruments. Two: the
+geography argument this file carried — that the Union applies the referent to Africa and not
+to itself — **is withdrawn**, and any sentence on this page resting on it should be read as
+void. Three: the lineage is checkable and should be worked. The **Council conclusions on EU
+energy and climate diplomacy of 21 April 2026**, titled *strengthening sovereignty and
+advancing the global clean transition*, describe severe climate impacts as imperilling
+international peace and security and note that hostile actors can exploit climate-driven
+fragility and displacement in vulnerable regions; the Council's press release of **12 October
+2026** repeats that climate resilience is a prerequisite for safe, sustainable and prosperous
+societies and economies. Note the wording difference: the Arctic strategy says *precondition
+for security*, the Council texts say *prerequisite for societies and economies*. The first is
+the stronger claim and is the one to quote.
+
+### The second correction, and it has the same shape as the SIPRI error in October
+
+**CCASCOE did publish an account of its own Montréal summit.** This file recorded on
+2026-11-01 and again on 2026-11-15 that a month after the summit the centre had published
+nothing from it and that its whole 2026 news stream ran to four items. Both are wrong. Its
+news listing at **ccascoe.org/news** carries **six** 2026 items, and the one dated **19
+October 2026** — the day after the summit ended — is an account of it:
+
+- Fifth edition, **15 and 16 October 2026**, Montréal, convened with the **Conference of
+  Defence Associations Institute**.
+- Title: ***Resilient Defence: Climate-Smart Investments on the Road to 5%***, on how climate
+  considerations should shape defence spending under the alliance's 5 per cent investment
+  commitment.
+- About **300 participants**: military leaders, alliance and government officials, diplomats,
+  scientists, industry, civil society, northern and Indigenous voices.
+- Day one on policy, governance and industrial capacity; day two on people, capabilities and
+  delivery. Sessions on procurement, critical minerals, megafires, Arctic infrastructure,
+  energy resilience, hybrid threats and wargaming.
+- Director **Mathieu Bussières** (role from the centre's own post): *"Done properly,
+  climate-smart investment is defence money that works harder."*
+- Outputs: photos, recordings, and **a fuller report promised**. Watch for it.
+- The same listing shows **CCASCOE and Institut AdapT launching a research chair on northern
+  infrastructure resilience on 20 October 2026**, which this file had not recorded at all.
+
+**Two instructions.** One: the route is **ccascoe.org/news**, not the site root, which refused
+once on 2026-11-23 while the news path worked. Two, and it is now a standing rule rather than
+a one-off: **this is the third time in eight weeks that an absence from an assumed route has
+been reported here as institutional silence** — SIPRI's curated topic page in October, this
+centre's summit, and the Union's Arctic strategy. Every absence recorded on this page must
+name its route, and a negative finding about an institution must say whether the institution
+was silent or the route was wrong. The November silence finding for this centre does survive:
+nothing published since 22 October.
+
+**And it bears on the budget-line question this file keeps asking.** The summit's entire
+premise is the climate-relevant share of a rising defence commitment, argued inside a defence
+structure to people who control it. That is closer to a budget-line argument than anything a
+government has produced, and this file was recording the venue as having produced nothing.
+
+### Added to the roster, 2026-11-22
+
+**The UN Security Council's Informal Expert Group on Climate, Peace and Security**, reported
+as co-chaired by **Latvia, Colombia and Panama**. Reported in coverage of Latvia's November
+presidency and **not verified against a UN page**, so name the group rather than the
+co-chairs until it is. It is worth a route of its own: Latvia held the presidency in November
+and programmed no climate, water, food-security, environment or natural-resources item of any
+kind, which makes a presidency that co-chairs the climate group and schedules no climate item
+the sharpest available measure of the subject's standing in that body. Check whether the
+group met during the month.
+
+**The India–Bangladesh Joint Rivers Commission and its joint committee on the 1996 Ganges
+treaty.** Never on this page, and it carries the field's only hard deadline this quarter. The
+committee has met 91 times since 1997, alternating countries; 2026's meetings were Dhaka on 8
+April (89th), Kolkata on 22 May (90th) and Dhaka on 22 November (91st), which finalised the
+2026 annual implementation report. **The treaty expires 12 December 2026.** Roles, all from
+newspaper reporting and none from a government page: **Shahid Uddin Chowdhury Anee**,
+Bangladesh's water resources minister (one report spells the surname *Chowdhury Anee* and
+another *Uddin Chowdhury Anee*; carry the fuller form); **Rashed Al Mahmud Titumir**, the
+prime minister's finance and planning adviser and head of Bangladesh's ten-member technical
+committee, formed June 2026; **Humaiun Kobir**, state minister for foreign affairs;
+**Randhir Jaiswal**, India's foreign ministry spokesperson; delegation leads **Md Anwar
+Kadir** (Bangladesh) and **Sharad Chandra** (India), both commission members. Indian domestic
+opposition is on the record: **Sanjay Kumar Jha**, Rajya Sabha member and national president
+of the Janata Dal (United), has posted that the treaty must not be renewed in its present
+form, and Bihar is reported as opposed. **The substantive point to carry:** Bangladesh wants
+the 1977 guarantee clause restored — no less than 80 per cent of its share in any ten-day
+period when flows at Farakka fall short — where the 1996 treaty only triggers emergency
+consultations below 50,000 cusecs. The Ganges is the only one of 54 shared rivers with a
+bilateral sharing agreement.
+
+**The British special representative for climate security now has a published remit**, which
+is new since 15 November. See the roles section below.
+
+### Roles verified this week from a primary document
+
+- **Dame Madeleine Alessandri** — **UK Special Representative for Climate Security**, from a
+  government page for the post. It gives a **reporting line to the Foreign Secretary** and
+  four objectives: embed consideration of climate change and nature loss as national security
+  risks into the UK system, including engagement with the **National Security Council**;
+  stimulate and support contingency planning; champion UK expertise and leadership
+  internationally; and raise international awareness of the national security consequences of
+  climate change for all countries. **No budget, no term, no reporting date, and no mention of
+  the climate and nature security taskforce.** The page carries **no publication date**, so
+  when the remit was posted is not established and it should not be dated to the 12 November
+  announcement. Her prior roles are now from the same government page rather than from an
+  encyclopaedia: chair of the **Joint Intelligence Committee 2023 to July 2026** (which
+  settles the end date this file flagged as needing a government source), permanent secretary
+  of the **Northern Ireland Office 2020-2023**, **deputy national security adviser 2018-2020**
+  and the Prime Minister's adviser on national resilience and security, in government service
+  since 1988. *Spelling: the government page uses **Madeleine**, so carry it; the 12 November
+  speech transcript's "Madeline" is the outlier.*
+  **A distinction to keep, because the "world first" claim turns on it:** the United Kingdom
+  already has a **Special Representative for Climate** (reported as Rachel Kyte since 2024).
+  Alessandri's post is the first for **climate security**. Anyone comparing the two posts
+  should not treat them as the same office.
+- **CNA Corporation Military Advisory Board, 2007** — read in full for section A, and it
+  settles a piece of this page's own continuity. The report was **approved for distribution by
+  Sherri Goodman**, then executive director of the Military Advisory Board and general counsel
+  of the corporation. The international military council's site currently gives Sherri Goodman
+  as its secretary general. The body that gave the field "threat multiplier" and the body whose
+  annual report has not appeared for thirteen months share a principal, which is worth stating
+  whenever either is cited. The board's chairman was **General Gordon R. Sullivan (ret.)**,
+  former Army chief of staff, with ten other signatories; the executive summary says "a dozen"
+  and the letter of transmittal lists eleven, unresolved.
+- **Center for Climate and Security staffing**, from the institute's own page: Erin Sikorsky
+  director of both the Center and the international military council, **Tom Ellison senior
+  fellow** — this page previously had him as **deputy director**, so correct it — John Conger
+  director emeritus, Noah Fritzhand and Katherine Yusko research fellows, and 23 non-resident
+  fellows listed by name.
+- **Mathieu Bussières** — director, NATO Climate Change and Security Centre of Excellence,
+  from the centre's own post of 19 October 2026. This page had no name for the centre's
+  director.
+- **Mathilde Jourde** — co-director of the Observatoire Défense et Climat and research fellow
+  at IRIS, with **Smilla Guillaume** and **Arthur Vidal** as research assistants in IRIS's
+  climate, environment and security programme. Roles from the publication's own credits, not
+  from staff pages.
+
+### Roles reported but not verified against an institution's own page
+
+Carry these with the hedge attached.
+
+- **Murat Kurum** — Türkiye's environment minister and president of the thirty-first
+  conference, who declared the proposed Antalya Pact and its cover decision not adopted on 22
+  November. Widely reported; no official transcript read.
+- **Darragh O'Brien** — Ireland's environment minister, speaking for the Union's member states
+  at the closing plenary.
+- **Maheshwor Dhakal** — **Nepal's chief negotiator and joint secretary at the Ministry of
+  Forests and Environment**, from the country's own press of 17 November. **This supersedes the
+  loss-and-damage-board-alternate role this page recorded on 15 November** and the divisional
+  title a specialist outlet gave on 6 November; the three may all be true of the same person,
+  but chief negotiator is the one that was load-bearing at Antalya. Note the name collision:
+  **Manjit Dhakal** is a separate person, adviser to the chair of the least developed countries
+  group. Nepal's environment minister is given in the same report as **Gita Chaudhary**, which
+  this page previously recorded as **Geeta Chaudhary** — the spelling is unsettled and both
+  forms are in circulation.
+- **Kate Hughes** — the United Kingdom's lead negotiator, who called the final text a lowest
+  common denominator.
+- **Juan Carlos Navarro** — Panama's environment minister, who said the conference had been
+  hijacked by petroleum and called for a cap on oil production at current levels and an end to
+  single-country blocking.
+- **Chris Bowen** — Australia's president of negotiations at the conference.
+- **Bhupender Yadav** — India's environment minister, who delivered the national statement and
+  ruled out support for a fossil-fuel phase-out.
+- **Prince Abdulaziz bin Salman** — Saudi energy minister, who pressed for later assessment
+  reports while saying his country was not seeking to delay climate science. Relevant to the
+  climate panel's timetable question, not only to the fossil-fuel one.
+- A **Solomon Islands prime minister**, named in one outlet's coverage, who put recurring
+  climate costs at about five per cent of national output a year. **The name as given was not
+  verified and should not be repeated until it is**; the figure is reportable as a reported
+  national estimate.
+
+### A naming trap worth recording, because it fails silently
+
+Resolving abbreviations against the encyclopaedia caught one this week that would have
+produced a wrong link. **"Standing Committee on Finance" is an article about India's
+parliamentary committee**, not the climate convention's finance committee — and the climate
+convention's body has no article of that title. The same check cleared **"Subsidiary Body for
+Implementation"**, which is the convention's body. Neither acronym was used in the digest in
+the end, so nothing was added; the trap is recorded because the next run will reach for SCF
+the moment the adaptation-finance baseline moves.
+
+### Roster checks run 2026-11-22
+
+- **Council on Strategic Risks / CCS.** Publishing, and **nothing inside the week**. Most
+  recent item **9 November**, *A New US Congress Means a New Conversation about Climate and
+  Security* — in the week its director was scheduled to speak at *Securing Resilience* on 16
+  November with members of Congress. The pivot to the legislature is the live American
+  indicator.
+- **IMCCS.** **Twelfth** week of silence. Three recent-news items, the most recent **23 October
+  2025**; most recent report the 2024 edition. Chair still given as General Tom Middendorp
+  (ret.), secretary general as Sherri Goodman; neither re-verified.
+- **SIPRI.** Publishing; nothing new on climate inside the week. Newest items are a November
+  Sahel humanitarian-development-peace research report and the November Somalia climate, peace
+  and security fact sheet. The **publications listing** is the route; the curated climate topic
+  page remains unusable as a silence detector.
+- **Planetary Security Initiative / Clingendael.** Loaded. **Three items inside the window:**
+  the French observatory's Russia analysis (**20 November**), a Chatham House Arctic commentary
+  (**16 November**, originally 23 October) and a water-diplomacy piece drawing on Tobias von
+  Lossow (**16 November**, originally 4 November, published by The Hague and Partners). Still
+  **no funding information anywhere on the site**, a twelfth week.
+- **HCSS.** Site **loaded** after refusing last week, and publishing heavily: three grey-zone
+  guest papers on 17 November, undersea-infrastructure items 17 and 18 November, a column on
+  energy as a strategic instrument 18 November, energy-crisis podcasts 9, 10 and 16 November.
+  **Last climate-security research still 15 July 2026.** The register changed four months ago
+  and has not changed back. The parliamentary observable is still unmet.
+- **CCASCOE.** Nothing in November; most recent item **22 October**. See the correction above
+  for what it did publish in October.
+- **UN Climate Security Mechanism.** Nothing since **15 October**, five and a half weeks,
+  across both conference weeks. Its own pages **refused** on the route tried.
+- **AOSIS.** **Broke eight weeks of silence** with a closing statement at the conference: many
+  members unable to adopt the proposed cover decision for want of sufficient guarantees on the
+  crisis and on financial support, with a call for a pathway to deliver results by end-2027 and
+  support pledged to both presidencies. **Its own site produced nothing on the route tried**, so
+  the wording is from press coverage and should be checked before quoting. Note the discrepancy:
+  a European news agency describes the bloc as rejecting the declaration, the alliance's own
+  statement describes members as unable to adopt it.
+- **World Weather Attribution.** Nothing inside the week; the Indonesian fire weather study of
+  12 November stands, with Typhoon Dujuan (28 October) and Hurricane Polo (15 October) before it.
+- **CEOBS.** Nothing since **6 November**, including nothing from the 14 November side event it
+  co-hosted. Its October output is the useful material: the **Military Emissions Gap dataset (7
+  October)** and ***Militaries and conflict: critical gaps in climate action* (13 October)**. A
+  coordinate has now been sourced for the map layer — registered office The Chapel, Scout Road,
+  Mytholmroyd, Hebden Bridge HX7 5HZ, charity 1174115 — so that gap is closed.
+- **Observatoire Défense et Climat / IRIS.** **Two reports into the field's feed in nine days.**
+  Its publications listing carries no dates, which is why the curation feed's posting date is the
+  only datable handle. Standing instruction from 15 November — ask of each big European defence
+  establishment whether it has such a vehicle — is now urgent rather than optional.
+- **African Union Peace and Security Council.** The 11 November climate session still has **no
+  published communiqué** twelve days later and peaceau.org's communiqué listing again returned
+  nothing readable. Amani Africa remains the usable route; its preview anticipated the council
+  reaffirming climate change as a **risk multiplier**, the third institution in five weeks to use
+  that formula.
+- **UNFCCC presidency draft texts.** **Checked as a route for the first time, and it produced the
+  week's hardest finding.** Both published drafts — `dt_cop31_cover_decision.pdf` (16 November
+  12:40) and `Upload_dt_cop31_cover_decision.pdf` (19 November 14:10) — downloaded and searched
+  whole. Zero occurrences of conflict, fragility, military, displacement, peace, migration,
+  refugee or armed in either. Nine occurrences of "security" between them, all energy or food.
+  The 120 billion dollar adaptation figure and the Oxfam grant-equivalent baseline methodology
+  are in the 16 November draft (paras 73-74) and absent from the 19 November draft (para 43). The
+  mountain work programme moves from a dedicated programme plus a standing COP agenda item (paras
+  31-32) to a programme under the Nairobi Work Programme "using support through existing channels"
+  with no agenda item (paras 22-23). **Standing instruction: read a conference's own drafts
+  against each other, every time. Previews and statements cannot produce findings of this kind.**
+
+### The Dutch file
+
+- **The conference.** Climate minister **Stientje van Veldhoven-van der Meer** called the absent
+  final declaration disappointing, said Europe worked constructively to the last moment but that
+  the consensus lacked balance and ambition, and criticised the weight on carbon capture. **She
+  had left Antalya before the close** (NOS) — one agency account says she attended for several
+  days, which is compatible — and **prime minister Rob Jetten cancelled his visit entirely**,
+  which settles the question this page left open on 15 November about whether he attended.
+  Stated Dutch achievements: the 35 per cent electrification goal and more than thirty countries
+  working on fossil-fuel phase-out roadmaps. **No adaptation, water-safety or climate-security
+  priority was stated at the venue at all.** EU climate commissioner **Wopke Hoekstra** called
+  the conference evidently failed.
+- **The water file.** Unchanged inside the week, and the next checkpoint is immediate: the
+  **water legislative session of 23 November 2026**, the day after this week closed. Expect the
+  file to move and read any Dutch silence in 16-22 November as the timetable, not a finding.
+- **Three documents still promised for December:** the National Climate Adaptation Strategy
+  2026 (draft adopted 29 May 2026, final due end of year), the National Security Risk Assessment
+  2026, and the defence climate strategy's action plan, now about five months overdue. A fourth
+  to add: the **national approach to wateroverlast**, which a June 2026 water letter says is due
+  with the Kamer at the end of 2026. Treat that one as crisis management rather than
+  priority-setting when it lands.
+- **The money.** No new Dutch number of any kind inside the week. The live indicators stand: the
+  284 million euro reduction to the delta programme's freshwater line and the lapse of national
+  co-financing from 2027.
+
+### Two things that are now the right questions
+
+- **Where the referent goes, not whether a security body says it.** The week's correction
+  reframes this file's central European question. The climate referent is leaving the
+  multilateral climate venue — measurably, at the level of vocabulary, with zero conflict or
+  fragility words in the conference's own political text — and arriving in national and regional
+  **foreign-policy** instruments, where it is called a *risk multiplier* and carries no number.
+  Three institutions in five weeks have used that formula and none has attached an estimate. The
+  two tests to apply from now on: **who is named accountable for which risk, and what number are
+  they obliged to plan against.** Applied to the Union's Arctic strategy, the answers are nobody
+  and none, and the proposed maritime security hub is where to look for the first of them.
+- **Where the capacity goes — revised, and the roster was built wrong.** British public bodies
+  and individual appointments remain a real destination, and the newly published British remit
+  shows what it comes with: four objectives, a reporting line, no money, three failures in a row
+  on the budget test. But the week identifies a second destination this page had missed
+  entirely: **defence establishments' own research and convening vehicles.** A French defence
+  ministry's observatory has produced two of the quarter's most consequential European analyses;
+  the alliance's climate centre runs the only venue where the climate share of a defence budget
+  is argued, and has launched a research chair as well. This roster was assembled from think
+  tanks, the alliance headquarters and multilateral bodies. **Rebuild it around defence
+  ministries' internal vehicles**, and treat a think tank's silence as less informative than it
+  has been treated here.

@@ -264,15 +264,66 @@ digest's verification note.
   working-paper version, which gives the figure under attack as 11.1 per cent where the
   2013 paper's own summary gives 14 per cent as a median. Note the discrepancy if
   quoting.*
-- CNA Military Advisory Board, *National Security and the Threat of Climate Change*, 2007.
-  **Due next, as the phase's third item.** Still unverified. Read it against the October
-  2003 report commissioned by the American defence office's net assessment shop urging
-  that abrupt climate change be treated as a national security concern, which Kahl's
-  chapter 1 quotes — so the demand side of this document is already documented from
-  inside phase 2. A second and better pairing is now available: the 2013 coefficient has
-  been cut by about three quarters by its own authors (see the 2024 handbook chapter
-  below), so the board report can be read against what the number it helped make
-  respectable actually became.
+- CNA Corporation Military Advisory Board, *National Security and the Threat of Climate
+  Change*, The CNA Corporation, Alexandria, Virginia, 2007, 68 pp. **Read** in the week
+  ending 2026-11-22, as the phase's third item. *Verified 2026-11-22 from the document
+  itself, read in full, and this entry was wrong or silent on five things.*
+  *(1) The author is the board, not an individual, and the corporate form matters: the
+  title page gives **The CNA Corporation**, Alexandria, Virginia, copyright 2007, with the
+  banner SecurityAndClimate.cna.org. Approved for distribution by **Sherri Goodman**, then
+  executive director of the Military Advisory Board and general counsel of the corporation
+  — the same person the international military council's site currently gives as its
+  secretary general, which is a useful piece of continuity and is worth stating when either
+  body is cited.*
+  *(2) Eleven retired three- and four-star officers signed the letter of transmittal, with
+  **General Gordon R. Sullivan (ret.)**, former Army chief of staff, as chairman, and then
+  Admiral Frank "Skip" Bowman, Lt Gen Lawrence P. Farrell Jr., Vice Adm Paul G. Gaffney II,
+  Gen Paul J. Kern, Adm T. Joseph Lopez, Adm Donald L. Pilling, Adm Joseph W. Prueher, Vice
+  Adm Richard H. Truly, Gen Charles F. "Chuck" Wald and Gen Anthony C. "Tony" Zinni. **The
+  executive summary says "a dozen" where the letter lists eleven.** That discrepancy is
+  internal to the document, is not resolved, and anyone quoting a membership count should
+  quote the list rather than the summary. The named study team is David M. Catarious Jr.,
+  Ronald Filadelfo, Henry Gaffney, Sean Maybee and Thomas Morehouse.*
+  *(3) Date: the file's embedded creation date is 4 April 2007 and the press launch is
+  reported as 17 April 2007. Give the month, not a day, unless a primary source for the
+  launch date is in hand.*
+  *(4) **"Threat multiplier" occurs three times** — the letter of transmittal (printed p. 1),
+  the executive summary, and **Finding 2 on printed p. 44**. That confirms the page citation
+  Selby, Dahi, Fröhlich and Hulme 2017 give for the phrase, which this file recorded as
+  their claim and can now record as checked.*
+  *(5) Structure: four findings and five recommendations. Findings — a serious threat to
+  American national security; the threat-multiplier claim; added tensions even in stable
+  regions, via migration into Europe and the United States and via domestic disaster
+  missions; and climate, security and energy dependence as one set of challenges.
+  Recommendations — integrate the consequences into the national security and national
+  defence strategies and the intelligence community's national estimate; commit to a
+  stronger national and international role in stabilising climate change; commit to
+  capacity-building partnerships with less developed nations; accelerate energy efficiency
+  as combat power; and assess every installation worldwide against sea-level rise and
+  extreme weather over thirty to forty years.*
+  *Where to read it: the corporation's own site would not open on 2026-11-22. A complete
+  68-page scan with a usable text layer is held by a law-school climate archive at
+  biotech.law.lsu.edu/climate/docs/SecurityandClimate_Final.pdf, and that is what was read.*
+  *The thing the field gets wrong about it, and the digest said so:* the report is not an
+  empirical argument and does not pretend to be. It states that it is **"moving beyond the
+  arguments of cause and effect"** — the question phases 1 and 2 of this file spend thirty
+  years on — and Finding 2 asserts the multiplier chain with no coefficient, threshold or
+  test attached to any link in it. Threat multiplier was built to convert contested causal
+  literature into a reason to begin planning, and the board says so: **"we know we cannot
+  wait for certainty. Failing to act because a warning isn't precise is unacceptable."**
+  Read it as the clearest statement in the field of the *demand* side of climate security.
+  *Pairings used in the week ending 2026-11-22, and the second is the one to keep.* The
+  October 2003 report commissioned by the American defence office's net assessment shop,
+  quoted in Kahl's chapter 1, documents the demand side from inside phase 2. Better: the
+  2013 coefficient has been cut by about three quarters by three of its own four authors
+  (see the 2024 handbook chapter below), so the board report reads against what the number
+  it helped make respectable actually became — and against Deudney 1990, whose objection
+  applies to Finding 4's fusion of climate with energy independence almost line by line.
+  *Note for whoever returns to it:* the migration claim in Finding 3 carries no citation at
+  all and is the construction phase 6 of this file treats as the field's characteristic
+  error. Also worth settling: whether the board's membership was eleven or twelve, which the
+  biographies in Appendix 1 (printed pp. 50-55) should decide and which was not counted on
+  2026-11-22.
 - Kelley, Mohtadi, Cane, Seager and Kushnir, "Climate change in the Fertile Crescent and
   implications of the recent Syrian drought", *PNAS*, 2015, 112(11), 3241-3246, doi
   10.1073/pnas.1421533112, against Selby, Dahi, Fröhlich and Hulme, "Climate change and the
@@ -321,7 +372,17 @@ digest's verification note.
   rising temperature rather than falling precipitation increasingly the driver. Not peer
   reviewed, and two of its three authors wrote the prior work it consolidates, so it is not an
   independent test of itself.
-- Then WBGU 2007, Mach et al., *Nature*, 2019, Daoudy 2020.
+- WBGU (Wissenschaftlicher Beirat der Bundesregierung Globale Umweltveränderungen), *World
+  in Transition: Climate Change as a Security Risk*, 2007. **Due next, as the phase's fourth
+  item.** Still unverified: the author body's full name, the year, the publisher, and whether
+  the English and German editions differ in pagination all have to be settled before it is
+  presented. Read it against the 2007 American military advisory board report read in the
+  week ending 2026-11-22 — same year, same claim, one written by retired officers for a
+  defence readership and one by a government science council for a policy readership — and
+  ask which of the two attaches anything checkable to the multiplier formula. Then Mach et
+  al., *Nature*, 2019, then Daoudy 2020, which closes the phase and should be read against
+  the 2015-2017 Syria pair and the 2025 land-surface adjudication already covered rather
+  than alone.
 - **Added to the phase 2026-11-08, out of period and read in the same week as the 2013
   pair:** Burke, Ferguson, Hsiang and Miguel, "New evidence on the economics of climate
   and conflict", chapter 6 of the *Handbook of the Economics of Conflict*, Elsevier, 2024,
@@ -534,6 +595,42 @@ Ullman, Mathews and Deudney appear twice on the site by intent rather than by er
   of that slot. Chosen because it is the same literature's own twelve-year audit of the
   pair above and revises its headline coefficient downwards by about three quarters. *Read
   in full from the corresponding author's posted copy.*
+- Phase 3, Kelley, Mohtadi, Cane, Seager and Kushnir 2015 — week ending 2026-11-15. *Full
+  text read from a Europe PMC deposit after the publisher refused.* **Added to this list
+  2026-11-22: the week ending 2026-11-15 did not log its own items here, and a list that is
+  not kept current stops being a position record.**
+- Phase 3, Selby, Dahi, Fröhlich and Hulme 2017 (critique, read as a pair with Kelley) —
+  week ending 2026-11-15. *Read in full from a university repository deposit. Note that the
+  exchange does not stop here: the same issue carries a Hendrix comment at 251-252 and the
+  authors' rejoinder at 253-255.*
+- Outside the sequence, von der Kammer, Dinc and Eklund 2025, *The Drought-Migration-
+  Conflict Nexus*, UNU-INWEH, doi 10.53328/INR25LER002 — week ending 2026-11-15. The recent
+  item, chosen as the first adjudication of the Syria dispute on land-surface and
+  farmer-level evidence. *Read in full from the institute's posted copy. Not peer reviewed,
+  and two of its three authors wrote the prior work it consolidates.*
+- Phase 3, CNA Corporation Military Advisory Board 2007 — week ending 2026-11-22. Third
+  item of phase 3, no critique pair falls due with it, so the week took the usual two items.
+  *Read in full, 68 pages, from a law-school climate archive's scan after the
+  corporation's own site refused. Five corrections to this file's entry are recorded against
+  it above; the load-bearing ones are that the author is the board and not an individual,
+  that the executive summary's "a dozen" contradicts the letter of transmittal's eleven
+  signatories, and that "threat multiplier" is at printed p. 44 as Finding 2, which confirms
+  the page citation Selby et al. 2017 give for it.*
+- Outside the sequence, Yu, Shi, Lee, Zhao and Li 2026, "Climate finance as a catalyst for
+  peace", *Climate Policy*, published online 23 April 2026, 1-15, doi
+  10.1080/14693062.2026.2645656 — week ending 2026-11-22. The recent item, chosen because
+  the week's section B ran on the deletion of an adaptation finance figure and this is the
+  only recent peer-reviewed work found that treats climate finance itself as the security
+  variable. *Citation verified against the deposited record, which puts all five authors at
+  the Southwestern University of Finance and Economics, Chengdu. **The article could not be
+  opened** — the publisher refused and no repository deposit was found — so the account
+  published rests on the deposited record and the publisher's own press release of 23 April
+  2026, which carry the method (two-stage least squares), the sample (85 developing
+  countries, "more than two decades") and the direction but no coefficients, no confidence
+  intervals and no sample years. Nobody should quote a magnitude from this digest's account,
+  and the press release's claim that the study is the first to systematically prove a direct
+  link is stronger than an instrumented panel can support. Note for whoever next has library
+  access: settle the instrument and the sample years.*
 
 ## Standing note on cadence
 
