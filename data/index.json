@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "generated": "2026-11-16T04:57:22.042Z",
+  "generated": "2026-11-23T05:01:04.308Z",
   "digests": [
+    {
+      "id": "2026-11-22",
+      "week_start": "2026-11-16",
+      "week_end": "2026-11-22",
+      "week_number": 13,
+      "standfirst": "The annual United Nations climate conference closed in Antalya on 22 November without an overarching political decision, the first such failure in years, and the two draft texts the presidency published during the week contain not one instance of the words conflict, fragility, displacement, peace, migration, refugee or military: between them the word security appears nine times and every occurrence means energy or food supply. What the collapse destroyed was therefore not a security frame but a number — the 120 billion dollar figure for tripling adaptation finance, deleted between the drafts of 16 and 19 November. The security frame itself had surfaced five weeks earlier in a European Union strategy for the Arctic, which calls climate change a risk multiplier and climate resilience a precondition for security.",
+      "counts": {
+        "developments": 7,
+        "moves": 5,
+        "open_threads": 50
+      }
+    },
     {
       "id": "2026-11-15",
       "week_start": "2026-11-09",

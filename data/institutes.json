@@ -1,234 +1,242 @@
 [
-  {
-    "name": "Clingendael / Planetary Security Initiative",
-    "city": "The Hague",
-    "lat": 52.095,
-    "lon": 4.297,
-    "role": "Dutch flagship climate-security platform",
-    "note": "clingendael.org refused retrieval for a seventh consecutive week on 2026-10-25, so whether the institute published is unknown rather than negative — a hole in the observation, not a finding. The sister-site route was worked as instructed: planetarysecurityinitiative.org/news carried two items in the week, a commentary on climate and Indian warfare (posted 19 October) and an American institute's report on Gulf energy infrastructure (posted 23 October), both other institutions' work, so neither counts as the institute's output. Its head of EU and global affairs, Louise van Schaik, was on the Montreal summit speaker list. Team details as confirmed on 2026-09-27 stand. The last publicly datable funding phase for the platform is still December 2019."
-  },
-  {
-    "name": "HCSS",
-    "city": "The Hague",
-    "lat": 52.079,
-    "lon": 4.312,
-    "role": "Strategic studies centre",
-    "note": "Still publishing, and not on climate. In the week to 2026-10-11 its output was a paper arguing Europe needs a credible alternative when the alliance cannot act (8 October), a policy brief on polysilicon supply chains by Ron Stoop and Irina Patrahau (6 October), and a podcast on Chinese development cooperation (5 October) co-hosted by Laura Birkman, director of its climate, water and food security programme. Under the split rule that is lead time from a research institute rather than a finding about priorities — but what it did publish is itself a priority signal, and it is raw materials and alliance contingency. One correction made 2026-10-11: the July 2026 analysis of the Dutch defence climate strategy is by Birkman, dated 15 July, not by another researcher on the 16th, and its load-bearing point is that the strategy has no plan for the climate, weather and ocean data infrastructure anticipation depends on."
-  },
-  {
-    "name": "KNMI",
-    "city": "De Bilt",
-    "lat": 52.101,
-    "lon": 5.177,
-    "role": "National meteorological institute; attribution capability, and now a seat in another state’s security machinery",
-    "note": "Dutch researchers sit in the attribution network's Caribbean drought team. Added 2026-10-25: the institute's director-general, Maarten van Aalst — in post since 1 February 2023 by the institute's own board page, also its Chief Science Officer, previously head of the Red Cross Red Crescent Climate Centre — is one of sixteen members of the British climate and nature security taskforce whose membership was published on 21 October 2026. The first person responsible for an operational observing system to hold a formal seat in a national security-risk body, which is the configuration the radio-spectrum question has been waiting for."
-  },
-  {
-    "name": "Red Cross Red Crescent Climate Centre",
-    "city": "The Hague",
-    "lat": 52.086,
-    "lon": 4.328,
-    "role": "Humanitarian climate risk",
-    "note": "Reporting on Caribbean drought-hit farmers."
-  },
-  {
-    "name": "World Weather Attribution",
-    "city": "London (Imperial College)",
-    "lat": 51.499,
-    "lon": -0.175,
-    "role": "Rapid event attribution",
-    "note": "Publishing again. On 12 November 2026 it released the first attribution study of any impact of this El Nino: El Nino-driven fire weather across degrading Indonesian peatlands and forests, about 1.9 million hectares burned by September, about 12.5 million people exposed to haze across Indonesia, Malaysia, Singapore and Timor-Leste, and more than 400,000 linked respiratory infections. It separates the drivers rather than averaging them - climate change dominates the temperature anomaly, El Nino the rainfall deficit, the two about equal for the fire-weather measure - and ends in a foreseeability recommendation rather than a causation finding, which is now this group's house style and the thing to track. The event-papers listing is still the route; no author list is given on the publication page. No study of the Florida record daily rainfall of 2 November has appeared."
-  },
-  {
-    "name": "adelphi",
-    "city": "Berlin",
-    "lat": 52.52,
-    "lon": 13.405,
-    "role": "Climate diplomacy and security",
-    "note": "Correction, 2026-10-04, and it reverses what this file said for three weeks. The Berlin Climate and Security Conference does have a 2026 edition: 6 October 2026, hosted by the German Federal Foreign Office with adelphi, theme 'A climate for security, freedom and prosperity', in person by invitation and streamed, with side events alongside the Climate for Peace Initiative and the Climate Security Expert Network. Confirmed against the conference's own site, which is a different host from adelphi's publications index — and the three checks of that index that produced the earlier conclusion were one observation repeated, not three pieces of evidence. The rule that follows: for a dated fixture, score only a disconfirmation."
-  },
-  {
-    "name": "MERICS",
-    "city": "Berlin",
-    "lat": 52.51,
-    "lon": 13.39,
-    "role": "China analysis",
-    "note": "2022 analysis of China's refusal to securitise climate; no current replacement found."
-  },
-  {
-    "name": "SIPRI",
-    "city": "Stockholm",
-    "lat": 59.348,
-    "lon": 18.07,
-    "role": "Climate, peace and security research",
-    "note": "Published a Climate, Peace and Security Fact Sheet: Somalia (2026), dated November 2026, by Katongo Seyuba (SIPRI Climate Change and Risk Programme) and Dr Thor Olav Iversen (NUPI, Climate, Peace and Security Risks project) with Jules Duhamel as cartographer and geospatial analyst; the page gives no exact day. It sets livelihood erosion, humanitarian deterioration and local resource conflict against political fragmentation and continued fighting with al-Shabab, records the national drought emergency declared in November 2025 after four failed seasons, and carries the strong El Nino forecast of wetter-than-usual conditions and high flood risk in central and southern Somalia for the October-December 2026 deyr. This was the standing roster's only climate-security research output in the week to 8 November 2026. Standing instruction from the 2026-11-01 method correction: check the main publications and commentary streams, not the curated climate-change-and-security topic page, which is a selection and cannot detect silence."
-  },
-  {
-    "name": "NUPI",
-    "city": "Oslo",
-    "lat": 59.917,
-    "lon": 10.75,
-    "role": "Training for Peace; climate and peacekeeping",
-    "note": "Co-author of 'Beyond the blue line' on UNISFA."
-  },
-  {
-    "name": "Danish Refugee Council",
-    "city": "Copenhagen",
-    "lat": 55.676,
-    "lon": 12.568,
-    "role": "Displacement modelling",
-    "note": "Projected up to 3 million displaced by East African flooding."
-  },
-  {
-    "name": "NATO HQ / Science and Technology Organization",
-    "city": "Brussels",
-    "lat": 50.879,
-    "lon": 4.425,
-    "role": "Military climate-security assessment",
-    "note": "On 15 September 2026 NATO issued the 2026 Resilience Baseline Requirements, the first substantial revision of the seven baseline requirements since Warsaw 2016 and the first public release of them, announced 17 September. Extreme weather, natural disasters, space weather and changing environmental conditions appear among the cross-cutting risks; requirement 4 now obliges exercised contingency plans for food and water supply against all threats and hazards; the phrase 'climate change' appears nowhere in the document and the announcement mentions neither climate nor extreme weather. The Secretary-General's annual Climate Change and Security Impact Assessment is still listed for 2022, 2023 and 2024 with nothing since and no statement about it. Read official texts, not only the topic page: checking the topic page alone produced a wrong finding of silence in the week to 2026-09-20. SAS-182 (January 2026) is a research-task-group output and does not substitute."
-  },
-  {
-    "name": "EEAS",
-    "city": "Brussels",
-    "lat": 50.843,
-    "lon": 4.383,
-    "role": "EU climate-and-security nexus",
-    "note": "The service appeared in a climate-referent security text for the first time in this record on 6 November 2026: Patricia Llombart, EEAS Managing Director for Africa, attended the 17th Annual Joint Consultative Meeting between the AU Peace and Security Council and the EU Political and Security Committee in Addis Ababa, whose adopted joint communique names 'the adverse impacts of climate change' among the drivers of insecurity in the Sahel and commits both bodies to addressing them in the Lake Chad basin, with prolonged drought, desertification and the shrinking of the lake as stated mechanisms. Hold that beside the earlier entry on this body: the climate-and-security nexus page is stale to 28 June 2023, and the 24 September 2026 UNGA ministers' dialogue with the UK and Kenya produced no institutional follow-through in six weeks. The pattern to test from here is geographic: the Union's security machinery uses the referent about Africa and has not used it about Europe."
-  },
-  {
-    "name": "IMCCS / Council on Strategic Risks / Center for Climate and Security",
-    "city": "Washington DC",
-    "lat": 38.907,
-    "lon": -77.037,
-    "role": "Military and advocacy climate-security research",
-    "note": "Nothing new on the institute's own climate-change tag since the Landscape Assessment: EU Food Security and Climate Resilience of 29 October 2026, checked again on 2026-11-08 — eleven days, and no second European-subject product and no European citation of the first. Its homepage is reported to carry a 2 November 2026 blog post on artificial intelligence under the Center for Climate and Security heading, credited to the Converging Risks Lab; that item does not appear on the climate tag and should not be counted as climate research without checking. The climate tag is the route to use. The World Climate and Security Report remains unpublished and unmentioned for a tenth week, and nothing has appeared from the Montreal summit its secretary general was listed to speak at."
-  },
-  {
-    "name": "UN Climate Security Mechanism",
-    "city": "New York",
-    "lat": 40.749,
-    "lon": -73.968,
-    "role": "DPPA / UNDP / UNEP / DPO joint programme",
-    "note": "Nothing found since the UNOWAS item of 15 October 2026 — three and a half weeks by 8 November, through the loudest pre-conference publishing week of the year. The standing funding question is unchanged and its route untaken: the consolidated annual and financial reports for 2025 have not been opened. Denominator for any comparison: US$18.27m deposited to the joint programme from 2016 to 2024, thirteenth of fifteen funds in the trust fund office's climate and environment portfolio, about US$2m a year, fourteen contributing governments of which eleven European and not the Netherlands; a third phase runs 2026-2028 with ten advisers deployed."
-  },
-  {
-    "name": "Security Council Report",
-    "city": "New York",
-    "lat": 40.752,
-    "lon": -73.978,
-    "role": "Council monitoring",
-    "note": "Tracks Council activity under a natural-resource governance frame."
-  },
-  {
-    "name": "UNEP",
-    "city": "Nairobi",
-    "lat": -1.286,
-    "lon": 36.817,
-    "role": "UN Environment Programme",
-    "note": "Published the Adaptation Gap Report 2026, Ready? Not, on 4 November 2026, five days before the Antalya conference: about US$305bn/yr of developing-country need by 2035 against US$28.2-31.7bn of international public adaptation finance in 2024 (up ~US$1bn), tripling reaching US$85-120bn or 20-29% of need after inflation and 49-83% of LDC and SIDS need, South-South and MDB flows US$3.8bn (2019) to US$9.6bn (2024), private flows closing 15-20% of the publicly oriented gap, and the US$305bn excluding private-sector adaptation needs. Two standing instructions. (1) unep.org still refused retrieval on 2026-11-08, as it has since October; use the UN news service, the executive director's media statement and the UNEP Copenhagen Climate Centre's summary, which agree. (2) A LESSON ABOUT THIS BODY'S PUBLICATION LISTING, which cost this routine a wrong finding: the listing carried '28 October' for a report that launched on 4 November. A catalogue date is not a release date. Do not infer burial from absent launch materials until the listed date has passed by at least a week. The report itself contains no conflict, fragility, security, displacement or migration axis on any route that opened, which is the finding that survived."
-  },
-  {
-    "name": "ICIMOD",
-    "city": "Kathmandu",
-    "lat": 27.65,
-    "lon": 85.32,
-    "role": "Hindu Kush Himalaya cryosphere monitoring",
-    "note": "Called the Langtang-Lirung event an ice-and-rock avalanche cascade, not a GLOF, and on 11 September 2026 its Saswata Sanyal called hazard-specific disaster planning obsolete."
-  },
-  {
-    "name": "UNFCCC secretariat",
-    "city": "Bonn",
-    "lat": 50.7353,
-    "lon": 7.1022,
-    "role": "Climate convention secretariat",
-    "note": "Added 2026-09-13. Executive Secretary Simon Stiell argued climate as a 'continent-wide economic security emergency' to the European Parliament on 10 September — the economic register, not this field's. The US withdrew from the convention on 7 January 2026. Coordinate is the city of Bonn, not the UN Campus."
-  },
-  {
-    "name": "UK Climate and Nature Security Taskforce",
-    "city": "London",
-    "lat": 51.507,
-    "lon": -0.128,
-    "role": "British standing ministerial advisory body on climate and nature security risk, now flanked by a national special representative",
-    "note": "Formally the National Security and Resilience Risks of a Changing Climate and Nature Loss Taskforce. Convened by the Department for Energy Security and Net Zero with the Cabinet Office; sixteen-member membership published 21 October 2026 and inaugural meeting held the same week, co-chaired by Katie White, Minister for Climate Transition, and Baroness Twycross. Its membership is the best public map of the field's usable expertise and much of it is not British: Erin Sikorsky of the Center for Climate and Security, Maarten van Aalst of the Royal Netherlands Meteorological Institute, Janani Vivekananda of adelphi, David Obura as IPBES chair, Comfort Ero of the International Crisis Group, Gen. Richard Nugee, and the Bank of England among others. Terms: identify key climate and nature risks to UK security and resilience, review and challenge the government's own work, recommend how to strengthen resilience and shape international outcomes. It has up to two meetings in 2026, no published reporting date, no budget and no measurable target. Score it on whether a recommendation of its reaches a spending document. Updated 2026-11-15: the taskforce has published nothing twenty-five days after its inaugural meeting, and on 12 November 2026 the prime minister announced at the Antalya climate conference the appointment of Dame Madeleine Alessandri as the first United Kingdom special representative for climate security - the first national post of its kind anywhere. She chaired the Joint Intelligence Committee from May 2023 to the end of her three-year term in 2026. Neither the speech nor the coverage mentions the taskforce, so the relationship between the two bodies is unstated. No terms of reference, reporting date or budget accompanies the post. Note the spelling conflict: the government's own published transcript gives 'Madeline', the encyclopaedia article and the wire coverage give 'Madeleine'; the latter is carried here."
-  },
-  {
-    "name": "NATO Climate Change and Security Centre of Excellence",
-    "city": "Montréal",
-    "lat": 45.50888889,
-    "lon": -73.55416667,
-    "role": "Alliance climate-security centre of excellence; a distinct body from NATO HQ and the Science and Technology Organization",
-    "note": "Twenty-four days after the fifth Montreal climate security summit of 15 and 16 October 2026 — Resilient Defence: Climate-Smart Investments on the Road to 5%, by invitation, nine tracks naming climate throughout — neither the centre nor its Canadian co-host has published any account of it; checked again 2026-11-08. The centre's whole 2026 news stream remains two items: a spring course in May and a welcome to its 2026 fellows on 6 October. The comparators make this a contrast and not a silence: a recap of the 2024 edition on 30 October 2024, one of the 2025 edition on 15 October 2025, and a Canadian defence minister's speech for the 2025 edition. Watch for a climate-resilience metric for defence procurement, not for a communique. One external comparison from 2026-11-06 sharpens the alliance reading: the EU's own Political and Security Committee will put the climate referent in a signed text, so the alliance's omission from its binding baselines looks like particular drafting discipline rather than a bloc-wide convention."
-  },
-  {
-    "name": "ITU",
-    "city": "Geneva",
-    "lat": 46.20166667,
-    "lon": 6.14694444,
-    "role": "Spectrum allocation; the forum in which the observing system's frequency bands are contested",
-    "note": "Added 2026-10-04. On 28 September the ITU and WMO Secretaries-General, Doreen Bogdan-Martin and Celeste Saulo, issued a joint appeal to protect the radio-frequency bands weather and climate observation depends on — satellite sounding, weather radar, lightning location, aircraft and marine observations, hydrological monitoring — at a joint seminar in Geneva, 28 to 30 September, pointing at the 2027 World Radiocommunication Conference. Saulo's point is why it belongs here: the bands are fixed by atmospheric physics rather than chosen, so meteorology cannot trade out of them. Note the institutional coincidence: the ITU is also the COP31 presidency's partner on the Antalya artificial-intelligence pledge of 21 September."
-  },
-  {
-    "name": "FEWS NET",
-    "city": "Washington DC",
-    "lat": 38.9047,
-    "lon": -77.0164,
-    "role": "Famine early warning; produces the field's inputs rather than its arguments",
-    "note": "Added 2026-10-11. The Famine Early Warning Systems Network published a global special report on the food security impacts of the 2026-27 El Niño on 6 October 2026, naming unimodal East Africa and Southern Africa at highest concern. In the week the strongest El Niño on record was put on the record, this network and three UN agencies made the argument and no ministry, alliance body or council said anything about it. Two findings in its own report cut against the alarm around it: global maize, wheat and rice output has changed little on balance across strong and very strong El Niño years, and the severe outcomes arrive in the following lean season rather than during the rains — which is the whole case for anticipatory action and the whole reason it keeps failing. Check the global special reports index and the country outlook pages separately."
-  },
-  {
-    "name": "WMO",
-    "city": "Geneva",
-    "lat": 46.2017,
-    "lon": 6.1469,
-    "role": "World Meteorological Organization; the observing system, and host of the climate panel's secretariat",
-    "note": "Carried the Global Ocean Observing System Status Report 2026 on 5 November 2026: 67 contributing countries, 17 monitored networks, 9,221 platforms, 890 observatories, sustained implementation concentrated among the G7 and Australia, thinnest coverage over the Southern Ocean, polar regions, boundary systems, marginal seas, the deep ocean and developing-country and SIDS coasts. Secretary-General Celeste Saulo: without ocean observations we are flying blind; IOC Executive Secretary Vidar Helgesen asked for a system countries can sustain. Framed as funding and governance, never as security or strategic dependency. GOOS is co-sponsored by the IOC, WMO, UNEP and the International Science Council, with OceanOPS as its operational centre; the report itself is hosted at ocean-ops.org and was not opened. Note for the COP slot: the provisional State of the Global Climate update for the conference was not found by 2026-11-08, against 6 November 2025 for COP30 and 11 November 2024 for COP29, so expect it in the conference's first days rather than before it."
-  },
-  {
-    "name": "Anticipation Hub",
-    "city": "Berlin",
-    "lat": 52.52,
-    "lon": 13.405,
-    "role": "Anticipatory action community of practice; holds the only public annual count of the field's central operational doctrine",
-    "note": "Hosted by the German Red Cross with the international federation and the Red Cross Red Crescent climate centre as co-initiators, its coordination team drawn from all three and its primary office in Berlin. Added to the roster 2026-10-18 after its annual global overview was found to contain the anticipatory-disbursement figure this routine had reported for three weeks as not existing in public: for 2025, 146 activations across 54 countries, almost US$120 million released and 9.6 million people reached."
-  },
-  {
-    "name": "Conference of Defence Associations Institute",
-    "city": "Ottawa",
-    "lat": 45.42472,
-    "lon": -75.695,
-    "role": "Canadian defence research institute; co-host of the Montreal climate security summit with the alliance's climate centre",
-    "note": "Added to the roster 2026-10-18. Its published summit speaker list is currently the most complete public map of who works on defence and climate across the alliance, and is the route by which the 2026 edition's participation was established when neither host published an account of it. Treat titles on that list as the host's own rather than as verified: it gives the European external action service's climate envoy a role title no European source confirms."
-  },
-  {
-    "name": "Institute of Peace and Conflict Studies",
-    "city": "New Delhi",
-    "lat": 28.6139,
-    "lon": 77.2089,
-    "role": "Indian security research institute; the route into the Indian file this routine spent nine weeks failing to find",
-    "note": "Director Ruhee Neog. Co-published Special Report 227, Shared Vulnerability, Divided Action: South Asia's Climate Paradox, with Clingendael on 12 October 2026, from a track 1.5 workshop at Kochi in May 2026. Its argument — that shared climate vulnerability in South Asia does not produce collective action, because governance stays national and siloed and proposals are designed for political feasibility rather than for the risk — is the best explanation this routine has found for the Indian file's emptiness. Naming trap: in these digests IPCS is this institute, IPCC is the climate panel and IPC is the food-security classification scale. Where to look: ipcs.org's issue listing."
-  },
-  {
-    "name": "African Union Peace and Security Council",
-    "city": "Addis Ababa",
-    "lat": 9.035833333,
-    "lon": 38.7525,
-    "role": "Continental security council; the field's only standing security body with an annual climate item",
-    "note": "Added to the standing roster on 2026-11-01 and to this layer on 2026-11-08, because its monthly programme of work had never been checked while the UN Security Council's was checked weekly. November 2026 is chaired by Ambassador Antonin B. Bieke, Permanent Representative of Cote d'Ivoire, and carries eight substantive sessions including, on 11 November, 'Climate, Peace and Security in Africa: Emerging Challenges, Institutional Responses and Future Priorities'. That session is to report on implementation of decisions of the 1331st meeting (February 2026) — expediting the African Humanitarian Agency and the Continental Civil Capacity Mechanism, finalising a study on climate-related security risks, implementing the threat matrix adopted in August 2025 — and may update on the development of a common African position on climate, peace and security. Two cautions: a September 2026 session on the same theme was postponed, and the mapping study of climate impacts in the Sahel and Lake Chad basin tasked to the Commission at the 1344th meeting in May 2026 has not appeared. The Council has committed to annual deliberation on this theme since its 585th session in March 2016. Amani Africa publishes the provisional programme at the start of each month and is the usable route. Updated 2026-11-15: its climate, peace and security session was programmed as the 1378th meeting for 11 November 2026 and no communique or record of it had been published by 15 November on either working route. The subject was the common African position on climate change, peace and security, which reached the session as an unendorsed draft with member state comments attached, eight years after a study was first requested and four years after the assembly called for the position. The peace and security department's own communique listing returned an empty page on the route tried, while the same site published the 6 November joint communique with the Union's security committee on the day; the independent Addis monitor remains the usable route for programmes and previews."
-  },
-  {
-    "name": "EU Political and Security Committee",
-    "city": "Brussels",
-    "lat": 50.8425,
-    "lon": 4.38083333,
-    "role": "The Council's standing security body; the Union's counterpart to the AU Peace and Security Council",
-    "note": "Added 2026-11-08. On 6 November 2026 it held its 17th Annual Joint Consultative Meeting with the AU Peace and Security Council in Addis Ababa, co-chaired by its permanent chair Ambassador Lene Mandel Vensild, preceded by the 9th AU-EU PSC Joint Retreat on 5 November on maritime security, countering terrorism and violent extremism in Africa, AI governance and peace and security, and women, peace and security — four tracks and no climate track. The adopted communique nonetheless names 'the adverse impacts of climate change' as a driver of insecurity in the Sahel and commits both bodies to addressing them in the Lake Chad basin. That is the first climate referent this record has found inside a signed EU security text, and it is about Africa; the Commission's climate resilience law of 27 October 2026 contains no security or defence institution at all. Also note what was proposed and dropped from the agenda by both sides: the role of natural resource exploitation in conflicts, peace support operations and resolution 2719, Somalia and the Horn of Africa as separate items, and Ukraine as a standalone item — yet the resource-exploitation formulation appears in the final text's eastern DRC paragraph anyway. The coordinate is the Europa building, the Council's seat, from its Wikipedia coordinate property. Check peaceau.org for the communique; the consilium and EEAS routes carried nothing by 2026-11-08."
-  },
-  {
-    "name": "Observatoire Defense et Climat / IRIS",
-    "city": "Paris",
-    "lat": 48.8567,
-    "lon": 2.3522,
-    "role": "French defence-facing climate research; the defence ministry's climate observatory, run with the Paris strategic affairs institute",
-    "note": "Added to the roster 2026-11-15, and the addition is an admission: this is a national defence ministry's own climate research vehicle and it has never been tracked here. It reached this publication through the Dutch curation platform on 12 November 2026, a month after publishing, with 'From a climate tool to an instrument of power: the geostrategic and defence implications of solar geoengineering' by Sofia Kabbej with Antoine Diacre and Sami Nakib - an industrial-base and detection analysis of stratospheric aerosol injection that ends by recommending the Union build independent research, detection and monitoring capacity, and that argues securitising climate change itself creates conditions for appropriating the technique as a security measure. Roles are the publication's own attribution and are not verified against the institute's staff pages. Track it weekly: it is the second defence-adjacent research community to take solar radiation modification up in 2026 and it works the register that produces procurement rather than scenarios."
-  }
+ {
+  "name": "Clingendael / Planetary Security Initiative",
+  "city": "The Hague",
+  "lat": 52.095,
+  "lon": 4.297,
+  "role": "Dutch flagship climate-security platform",
+  "note": "Checked 2026-11-22. The platform's own domain loaded and is working as a curation feed: three items inside the week, a French defence ministry observatory's analysis of Russian climate opportunism (posted 20 November), a Chatham House commentary comparing the British and Union Arctic frameworks (posted 16 November) and a water diplomacy piece drawing on Clingendael's Tobias von Lossow (posted 16 November). The second of those is how the Union's Arctic strategy of 20 October reached this publication, five weeks late. Still **no funding information anywhere on the site**, a twelfth week, so the open question about the platform's current funding phase is unchanged in substance and the route is not the obstacle. The site states 'PSI is powered by Clingendael Institute' and gives a Clingendael address."
+ },
+ {
+  "name": "HCSS",
+  "city": "The Hague",
+  "lat": 52.079,
+  "lon": 4.312,
+  "role": "Strategic studies centre",
+  "note": "Checked 2026-11-22: the site **loaded** after refusing last week, and the register finding now has four months behind it. Publishing heavily and not on climate security: three grey-zone guest papers on 17 November (China Coast Guard patterns around Taiwan, South Korean responses to North Korean coercion, Estonian preparedness against Russian hybrid threats), undersea-infrastructure items on 17 and 18 November, a column on energy as a strategic instrument on 18 November, and energy-crisis podcasts on 9, 10 and 16 November. Its last climate-security research remains **15 July 2026**. The parliamentary observable stands and is still unmet: the defence committee asked the minister on 10 September 2026 to respond to Birkman's critique of the defence climate strategy by the end of September; no response found."
+ },
+ {
+  "name": "KNMI",
+  "city": "De Bilt",
+  "lat": 52.101,
+  "lon": 5.177,
+  "role": "National meteorological institute; attribution capability, and now a seat in another state’s security machinery",
+  "note": "Dutch researchers sit in the attribution network's Caribbean drought team. Added 2026-10-25: the institute's director-general, Maarten van Aalst — in post since 1 February 2023 by the institute's own board page, also its Chief Science Officer, previously head of the Red Cross Red Crescent Climate Centre — is one of sixteen members of the British climate and nature security taskforce whose membership was published on 21 October 2026. The first person responsible for an operational observing system to hold a formal seat in a national security-risk body, which is the configuration the radio-spectrum question has been waiting for."
+ },
+ {
+  "name": "Red Cross Red Crescent Climate Centre",
+  "city": "The Hague",
+  "lat": 52.086,
+  "lon": 4.328,
+  "role": "Humanitarian climate risk",
+  "note": "Reporting on Caribbean drought-hit farmers."
+ },
+ {
+  "name": "World Weather Attribution",
+  "city": "London (Imperial College)",
+  "lat": 51.499,
+  "lon": -0.175,
+  "role": "Rapid event attribution",
+  "note": "Publishing again. On 12 November 2026 it released the first attribution study of any impact of this El Nino: El Nino-driven fire weather across degrading Indonesian peatlands and forests, about 1.9 million hectares burned by September, about 12.5 million people exposed to haze across Indonesia, Malaysia, Singapore and Timor-Leste, and more than 400,000 linked respiratory infections. It separates the drivers rather than averaging them - climate change dominates the temperature anomaly, El Nino the rainfall deficit, the two about equal for the fire-weather measure - and ends in a foreseeability recommendation rather than a causation finding, which is now this group's house style and the thing to track. The event-papers listing is still the route; no author list is given on the publication page. No study of the Florida record daily rainfall of 2 November has appeared."
+ },
+ {
+  "name": "adelphi",
+  "city": "Berlin",
+  "lat": 52.52,
+  "lon": 13.405,
+  "role": "Climate diplomacy and security",
+  "note": "Correction, 2026-10-04, and it reverses what this file said for three weeks. The Berlin Climate and Security Conference does have a 2026 edition: 6 October 2026, hosted by the German Federal Foreign Office with adelphi, theme 'A climate for security, freedom and prosperity', in person by invitation and streamed, with side events alongside the Climate for Peace Initiative and the Climate Security Expert Network. Confirmed against the conference's own site, which is a different host from adelphi's publications index — and the three checks of that index that produced the earlier conclusion were one observation repeated, not three pieces of evidence. The rule that follows: for a dated fixture, score only a disconfirmation."
+ },
+ {
+  "name": "MERICS",
+  "city": "Berlin",
+  "lat": 52.51,
+  "lon": 13.39,
+  "role": "China analysis",
+  "note": "2022 analysis of China's refusal to securitise climate; no current replacement found."
+ },
+ {
+  "name": "SIPRI",
+  "city": "Stockholm",
+  "lat": 59.348,
+  "lon": 18.07,
+  "role": "Climate, peace and security research",
+  "note": "Checked 2026-11-22 on the publications listing, which is the route; the curated climate topic page remains unusable as a silence detector. Publishing and nothing new on climate inside the week: the newest items are a November research report on humanitarian-development-peace programming in the Sahel and the November Somalia climate, peace and security fact sheet, with the August Abyei study still the other climate item. It co-hosted the 14 November conference side event on the climate costs of military spending, which produced no published output."
+ },
+ {
+  "name": "NUPI",
+  "city": "Oslo",
+  "lat": 59.917,
+  "lon": 10.75,
+  "role": "Training for Peace; climate and peacekeeping",
+  "note": "Co-author of 'Beyond the blue line' on UNISFA."
+ },
+ {
+  "name": "Danish Refugee Council",
+  "city": "Copenhagen",
+  "lat": 55.676,
+  "lon": 12.568,
+  "role": "Displacement modelling",
+  "note": "Projected up to 3 million displaced by East African flooding."
+ },
+ {
+  "name": "NATO HQ / Science and Technology Organization",
+  "city": "Brussels",
+  "lat": 50.879,
+  "lon": 4.425,
+  "role": "Military climate-security assessment",
+  "note": "On 15 September 2026 NATO issued the 2026 Resilience Baseline Requirements, the first substantial revision of the seven baseline requirements since Warsaw 2016 and the first public release of them, announced 17 September. Extreme weather, natural disasters, space weather and changing environmental conditions appear among the cross-cutting risks; requirement 4 now obliges exercised contingency plans for food and water supply against all threats and hazards; the phrase 'climate change' appears nowhere in the document and the announcement mentions neither climate nor extreme weather. The Secretary-General's annual Climate Change and Security Impact Assessment is still listed for 2022, 2023 and 2024 with nothing since and no statement about it. Read official texts, not only the topic page: checking the topic page alone produced a wrong finding of silence in the week to 2026-09-20. SAS-182 (January 2026) is a research-task-group output and does not substitute."
+ },
+ {
+  "name": "EEAS",
+  "city": "Brussels",
+  "lat": 50.843,
+  "lon": 4.383,
+  "role": "EU climate-and-security nexus",
+  "note": "The service appeared in a climate-referent security text for the first time in this record on 6 November 2026: Patricia Llombart, EEAS Managing Director for Africa, attended the 17th Annual Joint Consultative Meeting between the AU Peace and Security Council and the EU Political and Security Committee in Addis Ababa, whose adopted joint communique names 'the adverse impacts of climate change' among the drivers of insecurity in the Sahel and commits both bodies to addressing them in the Lake Chad basin, with prolonged drought, desertification and the shrinking of the lake as stated mechanisms. Hold that beside the earlier entry on this body: the climate-and-security nexus page is stale to 28 June 2023, and the 24 September 2026 UNGA ministers' dialogue with the UK and Kenya produced no institutional follow-through in six weeks. The pattern to test from here is geographic: the Union's security machinery uses the referent about Africa and has not used it about Europe."
+ },
+ {
+  "name": "IMCCS / Council on Strategic Risks / Center for Climate and Security",
+  "city": "Washington DC",
+  "lat": 38.907,
+  "lon": -77.037,
+  "role": "Military and advocacy climate-security research",
+  "note": "Checked 2026-11-22, and the two bodies at this address are now diverging sharply. The American institute is publishing but published nothing inside the week: its most recent item is **9 November**, 'A New US Congress Means a New Conversation about Climate and Security', in the week its director was scheduled to speak at a conference side event on resilience with members of Congress on 16 November. Its staff page gives Erin Sikorsky as director of both the Center for Climate and Security and the international military council, **Tom Ellison as senior fellow** (previously recorded here as deputy director), John Conger as director emeritus, and Noah Fritzhand and Katherine Yusko as research fellows, with twenty-three non-resident fellows listed by name. The military council, by contrast, is in a twelfth week of silence: three recent-news items with the most recent dated **23 October 2025** and the 2024 edition as its latest report. Its secretary general is given as Sherri Goodman, who was executive director of the military advisory board that produced the 2007 CNA report — the document that gave the field 'threat multiplier' — and approved it for distribution."
+ },
+ {
+  "name": "UN Climate Security Mechanism",
+  "city": "New York",
+  "lat": 40.749,
+  "lon": -73.968,
+  "role": "DPPA / UNDP / UNEP / DPO joint programme",
+  "note": "Checked 2026-11-22: nothing since **15 October 2026**, five and a half weeks, spanning both weeks of the climate conference for which the unit maintained its own events list. Its own pages refused retrieval on the route tried this week, so this is an absence from a named route plus the absence of any new dated item surfacing elsewhere."
+ },
+ {
+  "name": "Security Council Report",
+  "city": "New York",
+  "lat": 40.752,
+  "lon": -73.978,
+  "role": "Council monitoring",
+  "note": "Tracks Council activity under a natural-resource governance frame."
+ },
+ {
+  "name": "UNEP",
+  "city": "Nairobi",
+  "lat": -1.286,
+  "lon": 36.817,
+  "role": "UN Environment Programme",
+  "note": "Published the Adaptation Gap Report 2026, Ready? Not, on 4 November 2026, five days before the Antalya conference: about US$305bn/yr of developing-country need by 2035 against US$28.2-31.7bn of international public adaptation finance in 2024 (up ~US$1bn), tripling reaching US$85-120bn or 20-29% of need after inflation and 49-83% of LDC and SIDS need, South-South and MDB flows US$3.8bn (2019) to US$9.6bn (2024), private flows closing 15-20% of the publicly oriented gap, and the US$305bn excluding private-sector adaptation needs. Two standing instructions. (1) unep.org still refused retrieval on 2026-11-08, as it has since October; use the UN news service, the executive director's media statement and the UNEP Copenhagen Climate Centre's summary, which agree. (2) A LESSON ABOUT THIS BODY'S PUBLICATION LISTING, which cost this routine a wrong finding: the listing carried '28 October' for a report that launched on 4 November. A catalogue date is not a release date. Do not infer burial from absent launch materials until the listed date has passed by at least a week. The report itself contains no conflict, fragility, security, displacement or migration axis on any route that opened, which is the finding that survived."
+ },
+ {
+  "name": "ICIMOD",
+  "city": "Kathmandu",
+  "lat": 27.65,
+  "lon": 85.32,
+  "role": "Hindu Kush Himalaya cryosphere monitoring",
+  "note": "Called the Langtang-Lirung event an ice-and-rock avalanche cascade, not a GLOF, and on 11 September 2026 its Saswata Sanyal called hazard-specific disaster planning obsolete."
+ },
+ {
+  "name": "UNFCCC secretariat",
+  "city": "Bonn",
+  "lat": 50.7353,
+  "lon": 7.1022,
+  "role": "Climate convention secretariat",
+  "note": "Added 2026-09-13. Executive Secretary Simon Stiell argued climate as a 'continent-wide economic security emergency' to the European Parliament on 10 September — the economic register, not this field's. The US withdrew from the convention on 7 January 2026. Coordinate is the city of Bonn, not the UN Campus."
+ },
+ {
+  "name": "UK Climate and Nature Security Taskforce",
+  "city": "London",
+  "lat": 51.507,
+  "lon": -0.128,
+  "role": "British standing ministerial advisory body on climate and nature security risk, now flanked by a national special representative",
+  "note": "Formally the National Security and Resilience Risks of a Changing Climate and Nature Loss Taskforce. Convened by the Department for Energy Security and Net Zero with the Cabinet Office; sixteen-member membership published 21 October 2026 and inaugural meeting held the same week, co-chaired by Katie White, Minister for Climate Transition, and Baroness Twycross. Its membership is the best public map of the field's usable expertise and much of it is not British: Erin Sikorsky of the Center for Climate and Security, Maarten van Aalst of the Royal Netherlands Meteorological Institute, Janani Vivekananda of adelphi, David Obura as IPBES chair, Comfort Ero of the International Crisis Group, Gen. Richard Nugee, and the Bank of England among others. Terms: identify key climate and nature risks to UK security and resilience, review and challenge the government's own work, recommend how to strengthen resilience and shape international outcomes. It has up to two meetings in 2026, no published reporting date, no budget and no measurable target. Score it on whether a recommendation of its reaches a spending document. Updated 2026-11-15: the taskforce has published nothing twenty-five days after its inaugural meeting, and on 12 November 2026 the prime minister announced at the Antalya climate conference the appointment of Dame Madeleine Alessandri as the first United Kingdom special representative for climate security - the first national post of its kind anywhere. She chaired the Joint Intelligence Committee from May 2023 to the end of her three-year term in 2026. Neither the speech nor the coverage mentions the taskforce, so the relationship between the two bodies is unstated. No terms of reference, reporting date or budget accompanies the post. Note the spelling conflict: the government's own published transcript gives 'Madeline', the encyclopaedia article and the wire coverage give 'Madeleine'; the latter is carried here."
+ },
+ {
+  "name": "NATO Climate Change and Security Centre of Excellence",
+  "city": "Montréal",
+  "lat": 45.50888889,
+  "lon": -73.55416667,
+  "role": "Alliance climate-security centre of excellence; a distinct body from NATO HQ and the Science and Technology Organization",
+  "note": "Correction, 2026-11-22, and it reverses a finding this roster carried for a month. The centre did publish an account of its own Montreal summit, dated 19 October 2026, the day after the summit ended: the fifth edition, 15 and 16 October, convened with the Conference of Defence Associations Institute under the title 'Resilient Defence: Climate-Smart Investments on the Road to 5%', about three hundred participants including military leaders, alliance and government officials, diplomats, scientists, industry and northern and Indigenous voices; day one on policy, governance and industrial capacity, day two on people, capabilities and delivery; sessions on procurement, critical minerals, megafires, Arctic infrastructure, energy resilience, hybrid threats and wargaming; and the centre's director **Mathieu Bussieres** quoted that 'Done properly, climate-smart investment is defence money that works harder'. A fuller report is promised. The same listing shows a research chair on northern infrastructure resilience launched with Institut AdapT on 20 October. The 2026 news stream runs to six items, not four. What survives of the earlier finding is November: nothing published since 22 October, the memorandum of understanding with a Ukrainian centre. Route note: ccascoe.org/news carries the full listing; the site root refused once on 2026-11-23 and the news path worked."
+ },
+ {
+  "name": "ITU",
+  "city": "Geneva",
+  "lat": 46.20166667,
+  "lon": 6.14694444,
+  "role": "Spectrum allocation; the forum in which the observing system's frequency bands are contested",
+  "note": "Added 2026-10-04. On 28 September the ITU and WMO Secretaries-General, Doreen Bogdan-Martin and Celeste Saulo, issued a joint appeal to protect the radio-frequency bands weather and climate observation depends on — satellite sounding, weather radar, lightning location, aircraft and marine observations, hydrological monitoring — at a joint seminar in Geneva, 28 to 30 September, pointing at the 2027 World Radiocommunication Conference. Saulo's point is why it belongs here: the bands are fixed by atmospheric physics rather than chosen, so meteorology cannot trade out of them. Note the institutional coincidence: the ITU is also the COP31 presidency's partner on the Antalya artificial-intelligence pledge of 21 September."
+ },
+ {
+  "name": "FEWS NET",
+  "city": "Washington DC",
+  "lat": 38.9047,
+  "lon": -77.0164,
+  "role": "Famine early warning; produces the field's inputs rather than its arguments",
+  "note": "Added 2026-10-11. The Famine Early Warning Systems Network published a global special report on the food security impacts of the 2026-27 El Niño on 6 October 2026, naming unimodal East Africa and Southern Africa at highest concern. In the week the strongest El Niño on record was put on the record, this network and three UN agencies made the argument and no ministry, alliance body or council said anything about it. Two findings in its own report cut against the alarm around it: global maize, wheat and rice output has changed little on balance across strong and very strong El Niño years, and the severe outcomes arrive in the following lean season rather than during the rains — which is the whole case for anticipatory action and the whole reason it keeps failing. Check the global special reports index and the country outlook pages separately."
+ },
+ {
+  "name": "WMO",
+  "city": "Geneva",
+  "lat": 46.2017,
+  "lon": 6.1469,
+  "role": "World Meteorological Organization; the observing system, and host of the climate panel's secretariat",
+  "note": "Carried the Global Ocean Observing System Status Report 2026 on 5 November 2026: 67 contributing countries, 17 monitored networks, 9,221 platforms, 890 observatories, sustained implementation concentrated among the G7 and Australia, thinnest coverage over the Southern Ocean, polar regions, boundary systems, marginal seas, the deep ocean and developing-country and SIDS coasts. Secretary-General Celeste Saulo: without ocean observations we are flying blind; IOC Executive Secretary Vidar Helgesen asked for a system countries can sustain. Framed as funding and governance, never as security or strategic dependency. GOOS is co-sponsored by the IOC, WMO, UNEP and the International Science Council, with OceanOPS as its operational centre; the report itself is hosted at ocean-ops.org and was not opened. Note for the COP slot: the provisional State of the Global Climate update for the conference was not found by 2026-11-08, against 6 November 2025 for COP30 and 11 November 2024 for COP29, so expect it in the conference's first days rather than before it."
+ },
+ {
+  "name": "Anticipation Hub",
+  "city": "Berlin",
+  "lat": 52.52,
+  "lon": 13.405,
+  "role": "Anticipatory action community of practice; holds the only public annual count of the field's central operational doctrine",
+  "note": "Hosted by the German Red Cross with the international federation and the Red Cross Red Crescent climate centre as co-initiators, its coordination team drawn from all three and its primary office in Berlin. Added to the roster 2026-10-18 after its annual global overview was found to contain the anticipatory-disbursement figure this routine had reported for three weeks as not existing in public: for 2025, 146 activations across 54 countries, almost US$120 million released and 9.6 million people reached."
+ },
+ {
+  "name": "Conference of Defence Associations Institute",
+  "city": "Ottawa",
+  "lat": 45.42472,
+  "lon": -75.695,
+  "role": "Canadian defence research institute; co-host of the Montreal climate security summit with the alliance's climate centre",
+  "note": "Added to the roster 2026-10-18. Its published summit speaker list is currently the most complete public map of who works on defence and climate across the alliance, and is the route by which the 2026 edition's participation was established when neither host published an account of it. Treat titles on that list as the host's own rather than as verified: it gives the European external action service's climate envoy a role title no European source confirms."
+ },
+ {
+  "name": "Institute of Peace and Conflict Studies",
+  "city": "New Delhi",
+  "lat": 28.6139,
+  "lon": 77.2089,
+  "role": "Indian security research institute; the route into the Indian file this routine spent nine weeks failing to find",
+  "note": "Director Ruhee Neog. Co-published Special Report 227, Shared Vulnerability, Divided Action: South Asia's Climate Paradox, with Clingendael on 12 October 2026, from a track 1.5 workshop at Kochi in May 2026. Its argument — that shared climate vulnerability in South Asia does not produce collective action, because governance stays national and siloed and proposals are designed for political feasibility rather than for the risk — is the best explanation this routine has found for the Indian file's emptiness. Naming trap: in these digests IPCS is this institute, IPCC is the climate panel and IPC is the food-security classification scale. Where to look: ipcs.org's issue listing."
+ },
+ {
+  "name": "African Union Peace and Security Council",
+  "city": "Addis Ababa",
+  "lat": 9.035833333,
+  "lon": 38.7525,
+  "role": "Continental security council; the field's only standing security body with an annual climate item",
+  "note": "Checked 2026-11-22. The climate, peace and security session programmed as the 1378th meeting for **11 November 2026** still has **no published communique or record** twelve days later, and peaceau.org's communique listing again returned nothing readable on the route tried. Amani Africa remains the usable route for programmes and previews and gives the session's subject as the Common African Position on Climate Change, Peace and Security, which reached it as an unendorsed draft with member state comments attached, and anticipated that the council would reaffirm climate change as a **risk multiplier** — the third institution in five weeks to use that formula rather than threat multiplier."
+ },
+ {
+  "name": "EU Political and Security Committee",
+  "city": "Brussels",
+  "lat": 50.8425,
+  "lon": 4.38083333,
+  "role": "The Council's standing security body; the Union's counterpart to the AU Peace and Security Council",
+  "note": "Added 2026-11-08. On 6 November 2026 it held its 17th Annual Joint Consultative Meeting with the AU Peace and Security Council in Addis Ababa, co-chaired by its permanent chair Ambassador Lene Mandel Vensild, preceded by the 9th AU-EU PSC Joint Retreat on 5 November on maritime security, countering terrorism and violent extremism in Africa, AI governance and peace and security, and women, peace and security — four tracks and no climate track. The adopted communique nonetheless names 'the adverse impacts of climate change' as a driver of insecurity in the Sahel and commits both bodies to addressing them in the Lake Chad basin. That is the first climate referent this record has found inside a signed EU security text, and it is about Africa; the Commission's climate resilience law of 27 October 2026 contains no security or defence institution at all. Also note what was proposed and dropped from the agenda by both sides: the role of natural resource exploitation in conflicts, peace support operations and resolution 2719, Somalia and the Horn of Africa as separate items, and Ukraine as a standalone item — yet the resource-exploitation formulation appears in the final text's eastern DRC paragraph anyway. The coordinate is the Europa building, the Council's seat, from its Wikipedia coordinate property. Check peaceau.org for the communique; the consilium and EEAS routes carried nothing by 2026-11-08."
+ },
+ {
+  "name": "Observatoire Defense et Climat / IRIS",
+  "city": "Paris",
+  "lat": 48.8567,
+  "lon": 2.3522,
+  "role": "French defence-facing climate research; the defence ministry's climate observatory with the Paris strategic affairs institute, and the most productive European vehicle in this field this quarter",
+  "note": "Upgraded 2026-11-22 from a new addition to one of the most productive actors on this page. A second report reached the field's main curation feed on **20 November**, nine days after the first: 'Russian Climate Opportunism: Geopolitical and Security Implications' by **Mathilde Jourde** (co-director of the observatory and research fellow at IRIS) with **Smilla Guillaume** and **Arthur Vidal** (research assistants in IRIS's climate, environment and security programme) — roles from the publication's own credits, not verified against staff pages. Its load-bearing finding is negative and quotable: 'Despite these various impacts, Russian doctrinal documents do not explicitly link climate change to the defence apparatus', with no coordinated policy on permafrost thaw damaging military infrastructure. The observatory's publications listing also carries 'HADR Operations in the Insular Caribbean in an Era of Climate Change' by Laurent Giacobbi and two undated notes, on an Amazonian tipping point and on the strategic use of climate vulnerabilities in conflict. **The listing carries no publication dates**, which is why the curation feed's posting date is the only datable handle on these items."
+ },
+ {
+  "name": "Conflict and Environment Observatory (CEOBS)",
+  "city": "Mytholmroyd, West Yorkshire",
+  "lat": 53.73,
+  "lon": -1.981,
+  "role": "Conflict and environment research; holds the field's hardest numbers about military emissions reporting",
+  "note": "Added to the map layer 2026-11-22, with the coordinate the roster asked for on 15 November. Registered office and operational address, from the England and Wales charity register (charity number 1174115, registered 3 August 2017 as a charitable incorporated organisation): The Chapel, Scout Road, Mytholmroyd, Hebden Bridge, West Yorkshire HX7 5HZ. Coordinate from Wikidata P625 for Mytholmroyd (Q2342234), so it is settlement precision for a village rather than a point for the building. Note for anyone searching the register: the 2022 accounts spell the village 'Mitholmroyd' and the 2023 accounts spell it correctly. Publishing: the Military Emissions Gap dataset launched 7 October 2026, 'Militaries and conflict: critical gaps in climate action' on 13 October, a wartime environmental-harm dataset for Ukraine on 6 November, and a conference preview by senior climate advocacy officer Ellie Kinney on 5 November. Nothing since 6 November, including nothing from the 14 November side event it co-hosted."
+ }
 ]
