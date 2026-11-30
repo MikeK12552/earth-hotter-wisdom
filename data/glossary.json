@@ -649,6 +649,11 @@
       "expansion": "vapour pressure deficit",
       "gloss": "The measure of how dry the air is relative to saturation, and the variable that actually governs fire ignition and spread. Attribution studies of fire weather report it rather than temperature alone.",
       "wikipedia": "Vapour-pressure deficit"
+    },
+    "WBGU": {
+      "expansion": "Wissenschaftlicher Beirat der Bundesregierung Globale Umweltveraenderungen",
+      "gloss": "The German Advisory Council on Global Change: an independent scientific body, nine members appointed by the federal cabinet, that advises the German government and publishes a flagship report every two years. Its 2007 report is the European counterpart to the American retired-officers' report of the same year, and it argued the opposite prescription — that climate policy, not defence policy, is the instrument.",
+      "wikipedia": "German Advisory Council on Global Change"
     }
   }
 }

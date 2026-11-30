@@ -5,7 +5,7 @@
   "lat": 52.095,
   "lon": 4.297,
   "role": "Dutch flagship climate-security platform",
-  "note": "Checked 2026-11-22. The platform's own domain loaded and is working as a curation feed: three items inside the week, a French defence ministry observatory's analysis of Russian climate opportunism (posted 20 November), a Chatham House commentary comparing the British and Union Arctic frameworks (posted 16 November) and a water diplomacy piece drawing on Clingendael's Tobias von Lossow (posted 16 November). The second of those is how the Union's Arctic strategy of 20 October reached this publication, five weeks late. Still **no funding information anywhere on the site**, a twelfth week, so the open question about the platform's current funding phase is unchanged in substance and the route is not the obstacle. The site states 'PSI is powered by Clingendael Institute' and gives a Clingendael address."
+  "note": "Checked 2026-11-29. The platform loaded and carried two items inside the window, **neither published inside it**: a conflict and environment observatory's Ukraine wartime-environmental-harm database, posted 26 November and originally published 6 November, and a United Nations environment programme and German research institute assessment of conflict, climate and gender around Sudan's Dinder National Park, posted 24 November and originally published 3 November. The lag is six and twenty-three days. Still **no funding information anywhere on the site**, a thirteenth week. Standing instruction, now twice-proven: record the original publication date as well as the feed date, because the feed date is an arrival date and treating it as a publication date manufactures findings."
  },
  {
   "name": "HCSS",
@@ -13,7 +13,7 @@
   "lat": 52.079,
   "lon": 4.312,
   "role": "Strategic studies centre",
-  "note": "Checked 2026-11-22: the site **loaded** after refusing last week, and the register finding now has four months behind it. Publishing heavily and not on climate security: three grey-zone guest papers on 17 November (China Coast Guard patterns around Taiwan, South Korean responses to North Korean coercion, Estonian preparedness against Russian hybrid threats), undersea-infrastructure items on 17 and 18 November, a column on energy as a strategic instrument on 18 November, and energy-crisis podcasts on 9, 10 and 16 November. Its last climate-security research remains **15 July 2026**. The parliamentary observable stands and is still unmet: the defence committee asked the minister on 10 September 2026 to respond to Birkman's critique of the defence climate strategy by the end of September; no response found."
+  "note": "Checked 2026-11-29 and the route failed: hcss.nl/publications/ and hcss.nl/news-and-publications/ both returned not-found. **No judgement is offered on whether the centre published this week.** The last climate-security research recorded here remains 15 July 2026 and that date is carried from the check of 22 November, not from this one. Find the working path before the next run; the site loaded on 22 November, so the listing has moved rather than gone."
  },
  {
   "name": "KNMI",
@@ -109,7 +109,7 @@
   "lat": 40.749,
   "lon": -73.968,
   "role": "DPPA / UNDP / UNEP / DPO joint programme",
-  "note": "Checked 2026-11-22: nothing since **15 October 2026**, five and a half weeks, spanning both weeks of the climate conference for which the unit maintained its own events list. Its own pages refused retrieval on the route tried this week, so this is an absence from a named route plus the absence of any new dated item surfacing elsewhere."
+  "note": "Checked 2026-11-29. Its own pages refused again, a second consecutive week, and nothing from it has been found on any route since 15 October - seven weeks across both conference weeks and the fortnight after. The silence finding stands on seven weeks of absence from every route tried; the funding question cannot be answered because the one place the figure would be published cannot be read. Report the two separately."
  },
  {
   "name": "Security Council Report",
@@ -141,7 +141,7 @@
   "lat": 50.7353,
   "lon": 7.1022,
   "role": "Climate convention secretariat",
-  "note": "Added 2026-09-13. Executive Secretary Simon Stiell argued climate as a 'continent-wide economic security emergency' to the European Parliament on 10 September — the economic register, not this field's. The US withdrew from the convention on 7 January 2026. Coordinate is the city of Bonn, not the UN Campus."
+  "note": "Checked 2026-11-29 and the route failed completely. unfccc.int returned an automated-traffic challenge on every attempt, by two different clients, with a 200 status and a 212-byte body rather than the page. The consequence is specific and worth recording: the secretariat's own closing release on the Antalya conference, which is the primary record of how the presidency described the failure and of anything said about resuming, could not be read, so this publication's account of the aftermath is entirely secondary. Do not record this as silence. The secretariat is the single most important unreadable route on this roster and an alternative needs finding - the document register, the negotiation portal or a mirror."
  },
  {
   "name": "UK Climate and Nature Security Taskforce",
@@ -157,7 +157,7 @@
   "lat": 45.50888889,
   "lon": -73.55416667,
   "role": "Alliance climate-security centre of excellence; a distinct body from NATO HQ and the Science and Technology Organization",
-  "note": "Correction, 2026-11-22, and it reverses a finding this roster carried for a month. The centre did publish an account of its own Montreal summit, dated 19 October 2026, the day after the summit ended: the fifth edition, 15 and 16 October, convened with the Conference of Defence Associations Institute under the title 'Resilient Defence: Climate-Smart Investments on the Road to 5%', about three hundred participants including military leaders, alliance and government officials, diplomats, scientists, industry and northern and Indigenous voices; day one on policy, governance and industrial capacity, day two on people, capabilities and delivery; sessions on procurement, critical minerals, megafires, Arctic infrastructure, energy resilience, hybrid threats and wargaming; and the centre's director **Mathieu Bussieres** quoted that 'Done properly, climate-smart investment is defence money that works harder'. A fuller report is promised. The same listing shows a research chair on northern infrastructure resilience launched with Institut AdapT on 20 October. The 2026 news stream runs to six items, not four. What survives of the earlier finding is November: nothing published since 22 October, the memorandum of understanding with a Ukrainian centre. Route note: ccascoe.org/news carries the full listing; the site root refused once on 2026-11-23 and the news path worked."
+  "note": "Checked 2026-11-29 on the route that works, ccascoe.org/news. Nothing in November; most recent item still 22 October, on a memorandum of understanding with a Ukrainian centre. Sixth week of silence. The **fuller report promised from the fifth Montreal climate security summit of 15 and 16 October has not appeared** six weeks on, which leaves the only venue where the climate share of a defence budget is argued to the people who control it having produced photographs, recordings and a promise. Director Mathieu Bussieres; the research chair on northern infrastructure resilience launched with Institut AdapT on 20 October has produced nothing further."
  },
  {
   "name": "ITU",
@@ -213,7 +213,7 @@
   "lat": 9.035833333,
   "lon": 38.7525,
   "role": "Continental security council; the field's only standing security body with an annual climate item",
-  "note": "Checked 2026-11-22. The climate, peace and security session programmed as the 1378th meeting for **11 November 2026** still has **no published communique or record** twelve days later, and peaceau.org's communique listing again returned nothing readable on the route tried. Amani Africa remains the usable route for programmes and previews and gives the session's subject as the Common African Position on Climate Change, Peace and Security, which reached it as an unendorsed draft with member state comments attached, and anticipated that the council would reaffirm climate change as a **risk multiplier** — the third institution in five weeks to use that formula rather than threat multiplier."
+  "note": "Checked 2026-11-29 and the November finding is reversed. The communique of the 1378th meeting of 11 November, on climate, peace and security in Africa, is retrievable: PSC/PR/COMM.1378 (2026), downloaded from the Council's own server at peaceau.org/uploads/1378.comm-en.pdf and read in full. The route that works is the news listing at peaceau.org/en/news, which also carries the 1379th communique on migration, peace and security (20 November) and the 1380th on the Somalia mission (25 November). The climate communique's page records a last update of 29 November, so it appeared some time after this roster recorded it missing on 22 November. Substance: climate change reaffirmed as a **threat multiplier** with no number; the continental position requested to be expedited with no deadline and an added committee-of-experts review step; the call for a Special Envoy for Climate Change, Peace and Security reiterated; and, at paragraph 15, an explicit instruction **advising against the creation of parallel, security-oriented arrangements**, with early warning directed at paragraph 5 to serve adaptation and disaster preparedness through existing national and regional mechanisms. Session chaired by Cote d'Ivoire's permanent representative Antonin Benjamin Bieke, with an introductory statement by commissioner Bankole Adeoye. Standing instruction: take the wording from the adopted communique and never from a preview - the best continental preview of this session predicted 'risk multiplier' and the Council said 'threat multiplier'."
  },
  {
   "name": "EU Political and Security Committee",
@@ -238,5 +238,13 @@
   "lon": -1.981,
   "role": "Conflict and environment research; holds the field's hardest numbers about military emissions reporting",
   "note": "Added to the map layer 2026-11-22, with the coordinate the roster asked for on 15 November. Registered office and operational address, from the England and Wales charity register (charity number 1174115, registered 3 August 2017 as a charitable incorporated organisation): The Chapel, Scout Road, Mytholmroyd, Hebden Bridge, West Yorkshire HX7 5HZ. Coordinate from Wikidata P625 for Mytholmroyd (Q2342234), so it is settlement precision for a village rather than a point for the building. Note for anyone searching the register: the 2022 accounts spell the village 'Mitholmroyd' and the 2023 accounts spell it correctly. Publishing: the Military Emissions Gap dataset launched 7 October 2026, 'Militaries and conflict: critical gaps in climate action' on 13 October, a wartime environmental-harm dataset for Ukraine on 6 November, and a conference preview by senior climate advocacy officer Ellie Kinney on 5 November. Nothing since 6 November, including nothing from the 14 November side event it co-hosted."
+ },
+ {
+  "name": "FAO and WFP, the Rome food agencies",
+  "city": "Rome",
+  "lat": 41.8827,
+  "lon": 12.4886,
+  "role": "Twice-yearly hunger hotspot analysis, and the only anticipatory instrument in the field that a seasonal forecast can actually trigger",
+  "note": "Added to the map layer and to the roster 2026-11-29, and the addition is a correction: this roster was built from think tanks, alliance bodies and multilateral security institutions, and the institutions that hold a forecast-triggerable instrument with a number on it turned out to be the two food agencies. Their hunger hotspots analysis of 27 November, covering December 2026 to May 2027, raised the count from thirteen to sixteen, named El Nino as the driver of three of four additions, named armed conflict as a primary driver in twelve of sixteen, and set against that a **62 per cent fall in humanitarian food and nutrition funding for the five highest-concern hotspots since 2022**, from 5.1 billion US dollars to 2.0 billion. They run a joint El Nino anticipatory-action appeal, June 2026 to March 2027, seeking 202 million dollars to reach up to 8.8 million people in 22 priority countries, and say the binding constraint is the financing rather than the forecast. Leadership from the release: QU Dongyu, director-general of the agriculture organisation, and Luke J. Lindberg, executive director of the food programme; neither re-verified against an organisational page. The coordinate is **the agriculture organisation's headquarters building**, from Wikipedia's prop=coordinates for FAO Headquarters, point precision. The food programme's own headquarters is elsewhere in Rome, at Parco dei Medici, and no sourced coordinate for it was found, so this is one pin for two bodies and should be read as 'the Rome food agencies' rather than as either address. Routes: fao.org/newsroom for the releases, wfp.org/publications for the appeals."
  }
 ]
