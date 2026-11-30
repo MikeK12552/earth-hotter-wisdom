@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "generated": "2026-11-23T05:01:04.308Z",
+  "generated": "2026-11-30T04:58:41.427Z",
   "digests": [
+    {
+      "id": "2026-11-29",
+      "week_start": "2026-11-23",
+      "week_end": "2026-11-29",
+      "week_number": 14,
+      "standfirst": "Daily global temperature stood more than 2 degrees above the pre-industrial average for seven consecutive days, 18 to 24 November, the first such run in the record, and peaked at about 2.25 degrees on 23 November. In the same week the two United Nations food agencies put El Nino on their hunger watchlist alongside war, raising the number of hotspots from thirteen to sixteen and naming armed conflict as a primary driver in twelve of them, while humanitarian food funding for the five worst has fallen 62 per cent since 2022. The African Union's security council, whose November communique became readable this week, calls climate change a threat multiplier and then advises against building any security machinery around it.",
+      "counts": {
+        "developments": 7,
+        "moves": 5,
+        "open_threads": 54
+      }
+    },
     {
       "id": "2026-11-22",
       "week_start": "2026-11-16",

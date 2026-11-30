@@ -2385,6 +2385,18 @@ the moment the adaptation-finance baseline moves.
   two tests to apply from now on: **who is named accountable for which risk, and what number are
   they obliged to plan against.** Applied to the Union's Arctic strategy, the answers are nobody
   and none, and the proposed maritime security hub is where to look for the first of them.
+  *Amended 2026-11-29. The vocabulary half of this entry is withdrawn: the African Union Peace
+  and Security Council's communique of 11 November says **threat multiplier**, so the "risk
+  multiplier" formula is not a trend in time but a function of venue and register — the softer
+  word in European foreign-policy instruments, the harder word in an African security
+  instrument. Any sentence on this page that reads the vocabulary as a thermometer of
+  securitisation should be read as void. **The two tests survive and are now the whole entry.**
+  The running tally, kept here so the next run does not rebuild it: Union Arctic strategy, 20
+  October — nobody, no number; African Union communique, 11 November — a commission, no
+  deadline, no number, and an explicit instruction not to create a structure; British special
+  representative — four objectives and a reporting line to the Foreign Secretary, no budget, no
+  term, no reporting date; Dutch third delta committee — a wide remit arriving early 2027, no
+  membership, no budget, no reporting date. Four institutions, zero numbers.*
 - **Where the capacity goes — revised, and the roster was built wrong.** British public bodies
   and individual appointments remain a real destination, and the newly published British remit
   shows what it comes with: four objectives, a reporting line, no money, three failures in a row
@@ -2396,3 +2408,316 @@ the moment the adaptation-finance baseline moves.
   tanks, the alliance headquarters and multilateral bodies. **Rebuild it around defence
   ministries' internal vehicles**, and treat a think tank's silence as less informative than it
   has been treated here.
+
+## Checks and corrections, 2026-11-29
+
+The fortnight after the conference. A short week for American institutions (United States
+Thanksgiving, 26 November) and a short week for think tanks generally. Two corrections, one
+roster rebuild, four route failures.
+
+### The correction that matters most: the vocabulary is not the indicator
+
+**Stop tracking which multiplier word an institution uses.** This page recorded on 15 and 22
+November that institutions were substituting *risk multiplier* for *threat multiplier* and
+that three had done so in five weeks. The African Union Peace and Security Council's
+communique of **11 November**, read in full this week from the Council's own text, reaffirms
+that the adverse impact of climate change **"constitutes a threat multiplier that may interact
+with existing vulnerabilities"** — the hard word, with the hedges, and with no number. The
+best-informed continental preview of that same session predicted *risk multiplier* and was
+wrong, which is a second lesson: **take the wording from the adopted communique, never from a
+preview.**
+
+So the pattern is venue and register, not time. The softer word belongs to European
+foreign-policy instruments addressed to governments and markets, which have to survive legal
+scrutiny. The harder word survives in an African security instrument addressed to member
+states, where it does political work — it is the warrant for asking a commission to finish a
+position and appoint an envoy. The "Two things that are now the right questions" entry of 22
+November has been amended in place and its vocabulary half withdrawn; the two tests it proposed
+(**who is accountable for which risk, what number must they plan against**) are now the whole
+entry, with a running four-institution tally kept there.
+
+### The second correction, and it is the fourth of its shape in nine weeks
+
+**An African security council's climate communique existed and this page said it did not.** On
+22 November this page recorded that the 11 November session had **no published communiqué
+twelve days later** and that peaceau.org's listing "again returned nothing readable." The
+communiqué is there now — **PSC/PR/COMM.1378 (2026)**, English PDF at
+`peaceau.org/uploads/1378.comm-en.pdf`, French at `1378.comm-fr.pdf`, reached from
+**peaceau.org/en/news**, which is the route that works. The page records a last update of **29
+November**, so it appeared some time in the intervening week; no archived snapshot of the
+listing exists for that fortnight, so the honest claim is *not retrievable on the route tried
+on 22 November, retrievable on 29 November* and nothing stronger.
+
+That is now the **fourth** time in nine weeks that an absence from an assumed route has been
+written down here as institutional silence — a Swedish institute's curated topic page, an
+alliance centre's summit account, the Union's Arctic strategy, and this. The standing rule
+adopted on 22 November held up and should be restated: **every absence recorded on this page
+names its route, and every negative finding about an institution says whether the institution
+was silent or the route was wrong.**
+
+### Added to the roster, 2026-11-29 — and this one is a rebuild, not an addition
+
+**The Food and Agriculture Organization and the World Food Programme.** Never on this page,
+and they turn out to hold the thing this page spent seven weeks asking security institutions
+for. Their **Hunger Hotspots** analysis of **27 November**, covering December 2026 to May 2027,
+raised the count from thirteen to sixteen; added southern Africa (Eswatini, Malawi,
+Mozambique, Zambia, Zimbabwe), the Central American Dry Corridor, north-eastern Uganda and
+Chad; removed Lebanon; named **El Niño as the driver of three of the four additions** and
+conflict spillover from Sudan as the fourth; put Sudan, South Sudan, Somalia, parts of Nigeria
+and Yemen at highest concern, four of them with populations in IPC Phase 5; named **armed
+conflict as a primary driver in twelve of sixteen**; and reported that humanitarian food and
+nutrition funding for the five worst **fell 62 per cent, from US$5.1 billion in 2022 to US$2.0
+billion in 2025**. They also run a **joint El Niño anticipatory-action appeal, June 2026 to
+March 2027, seeking US$202 million to reach up to 8.8 million people in 22 priority
+countries**, and state that the binding constraint is the financing rather than the forecast.
+
+**Three instructions.** One: **work fao.org/newsroom and wfp.org/publications weekly.** Two:
+this roster was assembled from think tanks, alliance bodies, multilateral security institutions
+and (since 15 November) defence ministries' own vehicles, and **the institution holding a
+forecast-triggerable instrument with a number on it was in none of those categories.** Rebuild
+around the question *who holds an instrument* rather than *who holds the subject*. Three:
+figures to keep straight. The **8.8 million / 22 countries / US$202 million** set belongs to
+the appeal; a **49 million by end-2027** figure in circulation belongs to a separate earlier
+analysis and is not in the 27 November release; a **US$125 million shortfall** appears only in
+secondary summaries. Do not merge them.
+
+**Liberia's Security Council presidency, December 2026.** Added because of what it may mean for
+the Council file. Its ambassador to Côte d'Ivoire presented the presidency at an outreach
+meeting in Abidjan on **25 November** under the theme "From Sustaining Peace at Home to
+Advancing Global Peace and Security," with six priorities: women, youth, natural resources,
+**climate-related security**, maritime security and Council reform. Britain's ambassador there
+noted both states belong to the Council's **joint pledges group on climate, peace and
+security**. Nothing else: no signature event, no product, no date. Note the sharpest contrast
+on this file — November's presidency *co-chairs the Council's informal expert group on climate,
+peace and security* and programmed no climate, water, food-security, environment or
+natural-resources item at all. **Check the December programme of work on the first working day
+of the month**, and watch whether any resource meeting is titled as illegal exploitation (a
+criminality frame) or as climate.
+
+**The UK Health Security Agency's heat mortality series.** Added as a route, not as a player.
+It publishes an annual England heat-mortality estimate with a confidence interval and a stable
+method back to 2016, which makes it the best public European heat mortality series that exists
+— better than the 30,000-plus excess-death figure this page has been carrying for the
+meteorological summer. Route: the interim and annual reports on gov.uk.
+
+### Roles verified this week from a primary document
+
+- **Vincent Karremans** — **Minister van Infrastructuur en Waterstaat**, from the Dutch
+  government's own bewindspersonen page, appointed **23 February 2026** in the kabinet-Jetten,
+  previously Minister of Economic Affairs 19 June 2025 to 23 February 2026. **This page had no
+  name for the Dutch water minister** and had been attributing the water file loosely to the
+  climate minister. They are different people and different ministries: Stientje
+  van Veldhoven-van der Meer holds climate, Karremans holds infrastructure and water, and the
+  freshwater cut is his.
+- **African Union Peace and Security Council, 1378th meeting** — roles from the communiqué
+  itself: chaired for November by **Antonin Benjamin Bieke**, Permanent Representative of Côte
+  d'Ivoire, with an introductory statement by **Bankole Adeoye**, AU Commissioner for Political
+  Affairs, Peace and Security, and statements from the RECs/RMs and UNOAU. Document symbol
+  **PSC/PR/COMM.1378 (2026)**. The communiqué cites its own lineage: Assembly/AU/Dec. 815
+  (XXXV) of 5-6 February 2022, the Addis Ababa Declaration of the Second Africa Climate Summit
+  (8-10 September 2025), and communiqués 1331 (19 February 2026), 1301 (17 September 2025),
+  1263 (6 March 2025) and 1240 (30 October 2024).
+- **German Advisory Council on Global Change (WBGU), 2007** — read in full for section A and it
+  corrects a bibliographic trap this page will meet again. The author is the **nine-member
+  council**, chaired by **Renate Schubert** with **Hans Joachim Schellnhuber** as vice chair,
+  membership as of 11 May 2007. Catalogue records naming Schellnhuber as author are wrong. The
+  German edition is **2007** (Springer, ISBN 978-3-540-73247-1, imprint dated 2008) and the
+  **Earthscan English edition is 2008** (ISBN 978-1-84407-536-2), so the year depends on which
+  object you are citing. Do not use the volume's own Library of Congress block: it carries a
+  2001 control number.
+
+### Roles reported but not verified against an institution's own page
+
+Carry these with the hedge attached.
+
+- **Shama Obaed Islam** — Bangladesh's **State Minister for Foreign Affairs**, who said at the
+  foreign ministry in Dhaka on 29 November that Bangladesh wants the 1996 Ganges treaty
+  **renewed** and ruled out a new agreement. Two newspaper accounts, no ministry transcript.
+- **Shahiduddin Chowdhury Anee** — Bangladesh's water resources minister. **A third spelling of
+  this surname is now in circulation**: this page has carried *Shahid Uddin Chowdhury Anee* and
+  *Uddin Chowdhury Anee*, and the current reporting gives *Shahiduddin Chowdhury Anee*. None is
+  from a government page. **Carry the office, not the spelling**, until a ministry page settles
+  it.
+- **Tarique Rahman** — reported as Bangladesh's prime minister in coverage of the Ganges file.
+  **Not verified against any government source and not used in the digest**; the office was
+  named and the person was not. Settle this before the treaty deadline, because a
+  leaders'-level meeting is the route both sides have left open.
+- **Balendra Shah** — Nepal's prime minister, who met Modi in New Delhi on 23 November. From
+  newspaper reporting only.
+- **Keiko Fujimori** — **President of Peru since 28 July 2026**, won the June 2026 runoff very
+  narrowly. From contemporaneous agency coverage of the inauguration, not a government page.
+  She postponed a trip to Colombia over the Piura floods and had secured a Chinese El Niño
+  package on 17 November.
+- **Andy Burnham** — Britain's prime minister, who announced the special representative for
+  climate security at Antalya on 12 November. **This page had the announcement and not the
+  name.** From trade-press coverage.
+- **Katie White** — Britain's climate minister, reported as having launched the climate and
+  nature security taskforce in **June 2026**; this page had the taskforce's membership
+  publication and inaugural meeting (21 October) and not its launch. The June date and the
+  October meeting are compatible and neither is from a government page.
+- **Willye-Mai Tolbert King** — Liberia's ambassador to Côte d'Ivoire and doyen of the African
+  diplomatic group there, who presented the December presidency's priorities. **John Marshall**
+  — Britain's ambassador to Côte d'Ivoire, who backed them. One national newspaper.
+- **QU Dongyu**, director-general of the agriculture organisation, and **Luke J. Lindberg**,
+  executive director of the food programme — quoted in the 27 November release. Roles from the
+  release, not from staff pages.
+- **Li Gao** — head of China's conference delegation, described in one briefing both as
+  vice-head of the Ministry of Ecology and Environment and, in a caption, as environment
+  vice-minister. Not verified.
+- **Samantha Burgess** — strategic climate lead at the European climate change service, quoted
+  on the temperature run. From press coverage; **the service's own news listing carried nothing
+  on the exceedances**.
+- **Luis Vásquez** — chief of Peru's national civil defence institute, source of the
+  "about 2,000 families" figure for Piura, via a Peruvian radio station via an agency.
+
+### A bibliographic trap worth recording, because it fails quietly
+
+Three of this week's four primary documents were mis-citable in a way no build step would
+catch. The German council's report has **two publication years and two titles** and a recycled
+Library of Congress record. The PNAS paper on cyclone debt has **an article number and no page
+range**, so any citation of it with page numbers against that venue is to a preprint. And the
+*Science* paper on surface water has **twenty-four authors** where coverage gives three and an
+"et al." — the senior author named in the institutional press release (Günter Blöschl, TU Wien)
+is not among the first three, so "Zhang et al." and "Blöschl's study" are the same paper and
+look like two. Resolve every citation against the publisher's deposited record before writing
+it, which is now four weeks running that this has caught something.
+
+### Roster checks run 2026-11-29
+
+- **FAO / WFP.** New to the roster. Published the week's most consequential climate-security
+  analysis on **27 November**. See above.
+- **African Union Peace and Security Council.** Communiqué of the 11 November climate session
+  **retrievable**, read in full. Route: peaceau.org/en/news. Also published the 1379th
+  communiqué on migration, peace and security (20 November) and the 1380th on the Somalia
+  mission (25 November). Amani Africa remains useful for previews and this week demonstrated
+  why it cannot substitute for the adopted text.
+- **UNFCCC secretariat.** **Route failed completely.** unfccc.int returned an automated-traffic
+  challenge on every attempt, by two clients, with a 200 status and a 212-byte body. The
+  secretariat's own closing release on Antalya could not be read, so the digest's account of
+  the aftermath is entirely secondary. **This is now the most important unreadable route on
+  this page** and an alternative needs finding before the next run: try the document register,
+  the negotiation portal, or a mirror.
+- **UN Climate Security Mechanism.** Pages refused again, a **second** consecutive week.
+  Nothing from it on any route since **15 October** — seven weeks. Silence finding stands,
+  funding question unanswerable, report the two separately.
+- **HCSS.** **Route failed:** hcss.nl/publications/ and hcss.nl/news-and-publications/ both
+  returned 404. No judgement offered on whether it published. The site loaded on 22 November,
+  so the listing has moved. **Find the working path.**
+- **Planetary Security Initiative / Clingendael.** Loaded. **Two items inside the window,
+  neither published inside it:** CEOBS's Ukraine wartime-environmental-harm database (posted 26
+  November, published **6 November**) and a UNEP/adelphi conflict-climate-gender assessment for
+  Sudan's Dinder National Park (posted 24 November, published **3 November**). Lags of six and
+  twenty-three days. Still **no funding information anywhere on the site**, a thirteenth week.
+  Recording both dates prevented two false findings, for the second week running.
+- **CEOBS.** Its Ukraine database is the substantive item: **WISEN-Ukraine**, published 6
+  November, 3,697 damaged facilities as of 24 February 2026, 2,692 verified incidents assessed
+  for environmental risk, 595 with detailed harm assessment, 65 per cent of damaged facilities
+  in occupied territory or within 25 km of the front, industry the largest sector at 836 (23
+  per cent), six nuclear facilities, 21 dams, nearly 20,000 evidence URLs from 3,400+ sources.
+  Authors Iryna Babanina, Eoghan Darbyshire, Jonathan Walsh, Linas Svolkinas and Leon Moreland;
+  partners Zoï Environment Network, Mnemonic's Ukrainian Archive, the Decentralized Damage
+  Mapping Group; funders the Norwegian MFA, UNEP, OSCE, UNDP and the Joseph Rowntree Charitable
+  Trust. **It makes no climate claim at all**, which is worth knowing before anyone cites it in
+  this field.
+- **CCASCOE.** Nothing in November; most recent item still **22 October**. Sixth week. The
+  **fuller report promised from the 15-16 October Montréal summit has not appeared** six weeks
+  on. Route ccascoe.org/news still works.
+- **NATO.** Nothing on climate inside the week. Fourth edition of the climate and security
+  impact assessment still unpublished, still unexplained.
+- **IMCCS.** **Thirteenth** consecutive week. Site read: most recent news item **23 October
+  2025** (a letter from European and UK defence leaders on counting clean-energy investment
+  towards alliance spending targets), most recent report the **2024** World Climate and
+  Security Report. Chair General Tom Middendorp (ret.), secretary general Sherri Goodman, from
+  the site's own page; neither re-verified elsewhere.
+- **Council on Strategic Risks / CCS.** Nothing since **9 November**. The congressional pivot
+  has produced one commentary and no follow-through. Thanksgiving accounts for part of it.
+- **SIPRI.** Publishing; nothing new on climate inside the week. Publications listing gives
+  months and not days, which is a standing limitation for a weekly check — note it rather than
+  rediscover it.
+- **World Weather Attribution.** Nothing since **12 November**. The gap that matters: **no
+  study of the South American floods of 26-28 November**, which is the week's obvious candidate
+  and the one that would have apportioned El Niño against warming.
+- **Observatoire Défense et Climat / IRIS.** Nothing new after two reports in nine days.
+  Publications listing still carries no dates.
+- **Copernicus Climate Change Service.** News listing **loaded** and carried **nothing** on the
+  week's 2 °C exceedances; most recent item 19 November. A working route with a real absence on
+  it: the confirmation went out through a news agency. Watch for the November monthly bulletin.
+- **Security Council Report.** Monthly forecast page checked 29 November and still carried the
+  **November** edition, so no independent December forecast was available before the month
+  began. Re-check in the first days of December.
+- **UK parliamentary committees.** Two committee pages refused (403). No judgement on whether
+  the High North or climate adaptation inquiries moved.
+
+### The Dutch file
+
+- **The water session landed and it is the clearest Dutch week since September.**
+  Wetgevingsoverleg Water, **23 November** (10:00-15:00) continued **24 November** (16:30-19:30),
+  on the cabinet's response to Deltaprogramma 2027. Minister **Karremans** confirmed the removal
+  of **€257 million** of national co-financing for regional freshwater measures from the
+  Deltafonds by reprioritisation, money needed elsewhere including the **IJmuiden gemaal**
+  replacement; told the waterschappen to raise it themselves; could not say which projects would
+  not proceed; said the budget leaves **"not one extra euro"**; and conceded that without
+  co-financing the Rijk has **less direct say over which measures are chosen**.
+- **A correction to this page's own number.** This file and the digest have carried **€284
+  million** as the freshwater reduction for ten weeks. The minister's own account gives **€257
+  million** of co-financing removed. The two are probably different quantities — a programme-line
+  reduction and the co-financing component of it — and this page has been quoting one figure as
+  the whole fact. **Use €257 million, sourced to the minister, and read the budget documents
+  before reconciling them.**
+- **The number this file has been waiting for: about €12 billion.** Asked by a member how the
+  future water task will be funded against an estimated **€12 billion** shortfall, Karremans
+  said the **third Deltacommissie** should advise on possible financing systems but that
+  political choices are ultimately necessary. He was **sceptical of private financing**,
+  especially for the HWBP: alternative financing "is not free money" and is often more
+  expensive.
+- **The third Deltacommissie is the thing to watch and its remit is the datable checkpoint.**
+  Available **early 2027**, with the Kamer able to comment on the draft. Scope promised: water
+  safety, freshwater availability, economic interests, implementation capacity, EU regulation,
+  financing, and the future replacement and renewal of large water works. **That is the first
+  Dutch instrument of this cycle wide enough to produce a cross-silo climate-security argument**
+  — and it has no membership, no budget and no reporting date. **Pieter Grinwis (ChristenUnie)
+  put the objection on the record during the session: the committee must not become a way to
+  postpone difficult financial decisions.** Members who spoke: Boelsma-Hoekstra (CDA), Heutink
+  (Groep Markuszower), Grinwis (CU), Bromet (GroenLinks-PvdA), Schut (VVD), Goudswaard (JA21).
+- **The private-sector datum, and it is the first the Dutch government has supplied.** Karremans
+  told the Kamer the **glastuinbouw sector narrowly avoided major economic damage** this year,
+  with late-August rain bringing relief, and that pumping from the Hollands Diep to the Westland
+  was examined. On the **Twentekanaal**, he admitted communication with businesses about
+  low-water shipping restrictions **fell short** and undertook to improve warnings. A near-miss,
+  not a loss, and the only private-sector exposure in the Dutch record so far.
+- **Not read, and it costs something.** The official record of 23 and 24 November was not read;
+  everything above comes from one specialist trade publication's reporting of both days. **No
+  motions are known**, and the second day's material on the Kaderrichtlijn Water, PFAS, water
+  safety and drinking water is uncovered. **Next run: read the Kamer's own verslag and the motion
+  list**, which will also settle whether anything was adopted on water safety.
+- **Three documents still promised for December, three weeks left:** the National Climate
+  Adaptation Strategy 2026, the National Security Risk Assessment 2026, and the defence climate
+  strategy's action plan (now about six months overdue). A fourth, the national approach to
+  wateroverlast, is due with the Kamer at the end of 2026 and is crisis management rather than
+  priority-setting.
+- **The KLOS briefing** asked for by the motion of 12 February 2026 has not been scheduled and
+  will not now be held in 2026. The water session ran for two days with members of six parties
+  pressing the minister and **no member raised climate as a security question**.
+
+### Two things that are now the right questions
+
+- **Who is accountable for which risk, and what number must they plan against.** This replaces
+  the multiplier-vocabulary question, which is retired (see the first correction above). The
+  tally stands at four institutions and zero numbers: the Union's Arctic strategy, the African
+  Union's communiqué, the British special representative, the Dutch third Deltacommissie. The
+  thread closes the moment any one of them acquires a figure it is obliged to plan against.
+  Nearest candidates in order of likelihood: the Dutch committee's draft remit (early 2027), the
+  Union's proposed maritime security hub, the Common African Position.
+- **Where the apparatus is refused, not just absent.** The roster has been built on the
+  assumption that climate security capacity is under-recognised and migrating — to British
+  posts, to defence ministries' research vehicles, to an alliance centre. This week supplies a
+  third category the page did not have: **jurisdictions where the apparatus is refused on
+  principle.** The African Union Peace and Security Council reaffirmed the diagnosis in the
+  hardest available language and, at paragraph 15, **advised against the creation of parallel,
+  security-oriented arrangements**, directing early warning at paragraph 5 to serve adaptation
+  and disaster preparedness through existing national and regional mechanisms, and requiring at
+  paragraph 3 that the continental position work through national adaptation plans and
+  complement rather than duplicate them. India has argued the same thing all year in different
+  words. **Treat refusal as a position to be mapped rather than as a failure to be counted**,
+  and ask of every new climate-security instrument for Africa whether it cites or contradicts
+  that paragraph.

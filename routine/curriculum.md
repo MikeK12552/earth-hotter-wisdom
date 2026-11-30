@@ -372,17 +372,107 @@ digest's verification note.
   rising temperature rather than falling precipitation increasingly the driver. Not peer
   reviewed, and two of its three authors wrote the prior work it consolidates, so it is not an
   independent test of itself.
-- WBGU (Wissenschaftlicher Beirat der Bundesregierung Globale Umweltveränderungen), *World
-  in Transition: Climate Change as a Security Risk*, 2007. **Due next, as the phase's fourth
-  item.** Still unverified: the author body's full name, the year, the publisher, and whether
-  the English and German editions differ in pagination all have to be settled before it is
-  presented. Read it against the 2007 American military advisory board report read in the
-  week ending 2026-11-22 — same year, same claim, one written by retired officers for a
-  defence readership and one by a government science council for a policy readership — and
-  ask which of the two attaches anything checkable to the multiplier formula. Then Mach et
-  al., *Nature*, 2019, then Daoudy 2020, which closes the phase and should be read against
-  the 2015-2017 Syria pair and the 2025 land-surface adjudication already covered rather
-  than alone.
+- German Advisory Council on Global Change (WBGU, Wissenschaftlicher Beirat der
+  Bundesregierung Globale Umweltveränderungen), *World in Transition: Climate Change as a
+  Security Risk*, Earthscan, London and Sterling, Virginia, 271 pp., ISBN
+  978-1-84407-536-2. **Read** in the week ending 2026-11-29, as the phase's fourth item.
+  *Verified 2026-11-29 from the document itself, downloaded in full from the council's own
+  archive at wbgu.de and read. Five corrections and one warning.*
+  *(1) **The author is the body, not a person.** Nine members, membership given as of 11 May
+  2007, chaired by the economist **Renate Schubert** (ETH Zurich) with the physicist **Hans
+  Joachim Schellnhuber** as vice chair; the others are Nina Buchmann, Astrid Epiney, Rainer
+  Grießhammer, Margareta E. Kulessa, Dirk Messner, Stefan Rahmstorf and Jürgen Schmid.
+  Catalogue records that give Schellnhuber as the author — Google Books does — are wrong, and
+  so is any citation that names an individual.*
+  *(2) **The year needs two years.** The imprint page states that the German edition was
+  published in 2007 as *Welt im Wandel: Sicherheitsrisiko Klimawandel*, then gives
+  Springer-Verlag Berlin, Heidelberg, New York with a **2008** date and ISBN
+  978-3-540-73247-1; and states that the English translation was **first published by
+  Earthscan in the UK and USA in 2008**, copyright 2008. So: 2007 is right for the council's
+  flagship report and wrong for the Earthscan volume. Cite the report as WBGU 2007 and the
+  book as Earthscan 2008, and do not let a reviewer catch you asserting one as the other.*
+  *(3) **Two titles circulate.** The cover and the title page give the shorter *Climate
+  Change as a Security Risk*; the series title is *World in Transition*, volume 5, which is
+  where the long form comes from. Translation by Christopher Hay.*
+  *(4) **Do not use the volume's own Library of Congress block for anything.** It carries
+  call number QH77.G3 W57 2001 and control number 2001023313 — seven years before
+  publication. It is a recycled record.*
+  *(5) Pagination: the council's own PDF is 271 pages. A short English summary also exists at
+  wbgu.de (wbgu_jg2007_kurz_engl.pdf) and is not the report; the full text is
+  wbgu_hg2007_engl.pdf, about 20 MB, and it opened on the first attempt.*
+  *The substance, so the next run does not have to re-read 271 pages.* Four **conflict
+  constellations**, defined as typical causal linkages at the environment-society interface
+  whose dynamic can lead to destabilisation and in the end to violence: climate-induced
+  degradation of freshwater resources; climate-induced decline in food production;
+  climate-induced increase in storm and flood disasters; environmentally induced migration.
+  Then named **regional hotspots**: North Africa, the Sahel, southern Africa, Central Asia,
+  the India-Pakistan-Bangladesh region, China, the Caribbean and Gulf of Mexico, the Andes
+  and Amazonia. Then **six threats to international stability and security**, of which the
+  sixth is the one the field forgets: *overstretching of classic security policy*. Its words
+  are that the social impacts of unabated climate change **"are unlikely to trigger 'classic'
+  interstate wars"** and that **"classic, military-based security policy will be unable to
+  make any major contributions to resolving the impending climate crises."** The conclusion,
+  at the end of the summary for policy-makers: **"climate policy thus becomes preventive
+  security policy"**, conditional on holding warming to no more than 2 °C above
+  pre-industrial, at which level the council judges the climate-induced threat to
+  international security would likely be averted. It dates manifest risks to **around
+  2025-2040** if mitigation fails and gives the acting window as ten to fifteen years from
+  2007. Achim Steiner's cover endorsement puts it as "climate policy is preventative security
+  policy" — note the spelling differs from the report's own "preventive".
+  *The pairing this file asked for, and the answer.* Neither 2007 report attaches anything
+  checkable to the multiplier formula, and this one supplies the evidence against itself: at
+  its own **p. 35** it states that **"there has been no evidence that environmental problems
+  are the direct cause of war"**, that no evidence exists of unambiguous causal links between
+  environmental change and violent interstate conflict, and that efforts to solve
+  environmental problems have produced cooperation between hostile parties (Israeli-Palestinian
+  water use, Egyptian-Israeli cooperation under the Mediterranean Action Plan). The headline
+  risk analysis proceeds as if that concession were not there. The institutional reading is the
+  one to keep: a retired-officers' report and a government science council's report, in one
+  year, with the same diagnosis and opposite prescriptions — defence planning in one, mitigation
+  in the other. The field took the diagnosis from both and the prescription from one.
+  *Questions left open.* The council's own count of weak and fragile states — "currently about
+  30" — is unsourced in the summary and should be chased in the body before it is quoted. And
+  the report has **no account of what its framework implies once the 2 °C condition fails**,
+  which became the live question in the week it was read: daily global temperature exceeded
+  2 °C for seven consecutive days, 18 to 24 November 2026.
+- **Added to the phase 2026-11-29 as the critique of the phase's two 2007 reports, read the
+  week after the first of them:** Michael Brzoska, "The securitization of climate change and
+  the power of conceptions of security", *Sicherheit und Frieden / Security and Peace*, 2009,
+  **27(3), 137-145**, doi 10.5771/0175-274x-2009-3-137. *Verified 2026-11-29 against the
+  publisher's deposited record, which gives the volume, issue, pages and the single author,
+  and read in full from the open copy held by the Hamburg climate and security group at
+  clisec.uni-hamburg.de.* It is the right critique for this pair because it examines **four**
+  2007 studies together — the German council, International Alert (Smith and Vivekananda),
+  the CNA Corporation board (Sullivan et al.) and the Center for a New American Security
+  (Campbell et al.) — so it reads the European and American halves of 2007 against each
+  other, which no single-report critique can. Its charge: the framing of climate change as a
+  security issue in all four **"is not based on well founded analysis but is rather largely
+  driven by ad hoc theories on the links between environmental degradation and violent
+  conflict"**, and the authors reach it by three devices — **prediction without stated
+  probabilities** ("almost impossible to contradict"), an appeal to **statehood** (weak states
+  assumed to convert small environmental degradations into violence), and an appeal to
+  **non-linearity** (the unprecedented pace declared to make the historical record
+  irrelevant). On the German report specifically he grants it the most detail of the four and
+  notes it is the **only one whose scenarios include countermeasures and adaptation at all**,
+  and still concludes **"determinism dominates"**. He also makes the comparison this file
+  wanted: both reports largely agree on mitigation and diverge in recommendations, because
+  **the German council explicitly rules out a military-based security policy** where the
+  American board does not. Keep one more of his findings, which is the subtlest: mixing
+  conceptions of security raises a study's attention-grabbing power and **muddles its
+  message**, and a diagnosis of climate change as a security issue pushes the discourse
+  towards traditional security instruments **whatever the authors recommend**. That is the
+  mechanism by which a report arguing for mitigation became a European source for climate
+  militarisation. *Unread and worth the next run's time if the phase is revisited: Angela
+  Oels, "From 'securitization' of climate change to 'climatization' of the security field"
+  (2012), which this paper's successors cite and which was not opened on 2026-11-29.*
+- Then **Mach and others**, "Climate as a risk factor for armed conflict", *Nature*, 2019,
+  **due next as the phase's closing item**, everything unverified — volume, pages, full author
+  list and date. A specific question is already available to put to it: the expert elicitation
+  was run before the 2024 revision that cut the pooled coefficient by about three quarters, so
+  ask whether the experts were ranking climate against other drivers using a number that no
+  longer stands. Then **Daoudy 2020**, which closes the phase and should be read against the
+  2015-2017 Syria pair and the 2025 land-surface adjudication already covered rather than
+  alone.
 - **Added to the phase 2026-11-08, out of period and read in the same week as the 2013
   pair:** Burke, Ferguson, Hsiang and Miguel, "New evidence on the economics of climate
   and conflict", chapter 6 of the *Handbook of the Economics of Conflict*, Elsevier, 2024,
@@ -616,6 +706,15 @@ Ullman, Mathews and Deudney appear twice on the site by intent rather than by er
   that the executive summary's "a dozen" contradicts the letter of transmittal's eleven
   signatories, and that "threat multiplier" is at printed p. 44 as Finding 2, which confirms
   the page citation Selby et al. 2017 give for it.*
+  *Its critique was read the following week and is recorded in phase 3 above: Brzoska 2009
+  examines this report alongside the German council's and two other 2007 studies. Two
+  findings to carry back here. The board report's "moving beyond the arguments of cause and
+  effect" is, in Brzoska's reading, prediction without stated probabilities, and of the four
+  2007 studies this one is **the most cursory on the conflict literature**. And he quotes
+  chairman Gordon Sullivan's position directly — that military leaders read a range of
+  estimates as varying degrees of risk and "don't see the range of possibility as
+  justification for inaction" — which is the clearest statement of the demand side this file
+  has.*
 - Outside the sequence, Yu, Shi, Lee, Zhao and Li 2026, "Climate finance as a catalyst for
   peace", *Climate Policy*, published online 23 April 2026, 1-15, doi
   10.1080/14693062.2026.2645656 — week ending 2026-11-22. The recent item, chosen because
@@ -631,6 +730,33 @@ Ullman, Mathews and Deudney appear twice on the site by intent rather than by er
   and the press release's claim that the study is the first to systematically prove a direct
   link is stronger than an instrumented panel can support. Note for whoever next has library
   access: settle the instrument and the sample years.*
+- Phase 3, German Advisory Council on Global Change (WBGU) 2007 — week ending 2026-11-29.
+  Fourth item of phase 3, read in full (271 pages) from the council's own archive, which
+  opened on the first attempt. Five corrections to this file's entry are recorded against it
+  above; the load-bearing ones are that the author is the nine-member council and not
+  Schellnhuber, and that the German report is 2007 while the Earthscan English edition is
+  2008.
+- Phase 3 critique, Brzoska 2009 — week ending 2026-11-29, read in the same week as the
+  German council's report and the week after the American board's. It is a critique of both,
+  which is why it was taken here rather than paired with only one; the cadence note below
+  applies, and this week absorbed it without a third item because the recent slot went to a
+  paper that section B made unusually live.
+- Outside the sequence, Choi, Jing, Callahan, Burke and Diffenbaugh 2026, "The debt burden of
+  tropical cyclones and climate change", *PNAS*, 123(47), article e2603924123, doi
+  10.1073/pnas.2603924123, published 17 November 2026 — week ending 2026-11-29. The recent
+  item, chosen because the week's section B carried a 1.63 billion dollar recovery package
+  that is roughly three quarters credit, and this is the paper that prices recovery lending:
+  20 per cent of debt-to-output ratios in cyclone-exposed countries attributable to cyclones
+  1980-2019, output 12 per cent lower across all countries from baseline cyclones plus
+  anthropogenic warming, persistent credit risk premiums in 64 countries, estimates for 181.
+  *Citation verified against the deposited record, which gives the five authors in that order
+  and confirms that the journal assigns an article number rather than a page range — a
+  citation to this paper with page numbers against this venue is to a preprint. **Only the
+  abstract was read**; the main text was not opened, so the construction of the debt
+  counterfactual is unexamined and nobody should quote the 20 per cent figure from this
+  digest's account without checking the method. Note for continuity: Burke and Callahan are
+  both already on this site's reading record, from the 2013/2024 conflict-economics pair and
+  from the 2026 attribution review respectively.*
 
 ## Standing note on cadence
 
