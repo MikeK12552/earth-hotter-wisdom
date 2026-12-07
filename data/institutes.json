@@ -5,7 +5,7 @@
   "lat": 52.095,
   "lon": 4.297,
   "role": "Dutch flagship climate-security platform",
-  "note": "Checked 2026-11-29. The platform loaded and carried two items inside the window, **neither published inside it**: a conflict and environment observatory's Ukraine wartime-environmental-harm database, posted 26 November and originally published 6 November, and a United Nations environment programme and German research institute assessment of conflict, climate and gender around Sudan's Dinder National Park, posted 24 November and originally published 3 November. The lag is six and twenty-three days. Still **no funding information anywhere on the site**, a thirteenth week. Standing instruction, now twice-proven: record the original publication date as well as the feed date, because the feed date is an arrival date and treating it as a publication date manufactures findings."
+  "note": "Checked 2026-12-06. The platform loaded and carried one item inside the window, posted **4 December** and published **10 November**: a European energy-security initiative's report on recycling for security and defence. A lag of twenty-four days, and recording both dates prevented a false finding for the third consecutive week. Still **no funding information anywhere on the site**, a fourteenth week. The more consequential correction this week is not on the feed at all: the institute is **one of six members of the Dutch national security analysts' network** that writes the state's own risk analysis, alongside the public health institute, the applied-research organisation, an economic research bureau and both intelligence services — a role this roster had tracked for fifteen weeks without noticing. Check the network's output, not only the institute's publication feed."
  },
  {
   "name": "HCSS",
@@ -13,7 +13,7 @@
   "lat": 52.079,
   "lon": 4.312,
   "role": "Strategic studies centre",
-  "note": "Checked 2026-11-29 and the route failed: hcss.nl/publications/ and hcss.nl/news-and-publications/ both returned not-found. **No judgement is offered on whether the centre published this week.** The last climate-security research recorded here remains 15 July 2026 and that date is carried from the check of 22 November, not from this one. Find the working path before the next run; the site loaded on 22 November, so the listing has moved rather than gone."
+  "note": "Checked 2026-12-06 and the route is found: hcss.nl/publications/ and /news-and-publications/ remain dead, and **hcss.nl/research/ is the working listing**. Read in full: three publications on 2 December, all on undersea infrastructure, plus a media round-up on 4 December. **The most recent climate-security publication is still 15 July 2026**, and that date now comes from a direct reading rather than being carried forward from an earlier check. Almost five months."
  },
  {
   "name": "KNMI",
@@ -37,7 +37,7 @@
   "lat": 51.499,
   "lon": -0.175,
   "role": "Rapid event attribution",
-  "note": "Publishing again. On 12 November 2026 it released the first attribution study of any impact of this El Nino: El Nino-driven fire weather across degrading Indonesian peatlands and forests, about 1.9 million hectares burned by September, about 12.5 million people exposed to haze across Indonesia, Malaysia, Singapore and Timor-Leste, and more than 400,000 linked respiratory infections. It separates the drivers rather than averaging them - climate change dominates the temperature anomaly, El Nino the rainfall deficit, the two about equal for the fire-weather measure - and ends in a foreseeability recommendation rather than a causation finding, which is now this group's house style and the thing to track. The event-papers listing is still the route; no author list is given on the publication page. No study of the Florida record daily rainfall of 2 November has appeared."
+  "note": "Checked 2026-12-06. Nothing since the Indonesian El Nino fire-weather study of mid-November, and still **no study of the late-November South American floods**, a second week. One standing correction recorded from this check, because it was needed: the consortium's **10 December 2025** study of the Sri Lanka and Malacca Strait cyclone rainfall **declines to give an overall attribution conclusion**, because high-resolution models do not reproduce the large observed trend, disagree on its direction and mostly miss the link to La Nina and the Indian Ocean Dipole. It does give intensification ranges — about 28 to 160 per cent for Sri Lankan five-day rainfall, about 9 to 50 per cent for the Malacca Strait — and anyone citing it as an attribution of those floods to climate change is misciting it."
  },
  {
   "name": "adelphi",
@@ -45,7 +45,7 @@
   "lat": 52.52,
   "lon": 13.405,
   "role": "Climate diplomacy and security",
-  "note": "Correction, 2026-10-04, and it reverses what this file said for three weeks. The Berlin Climate and Security Conference does have a 2026 edition: 6 October 2026, hosted by the German Federal Foreign Office with adelphi, theme 'A climate for security, freedom and prosperity', in person by invitation and streamed, with side events alongside the Climate for Peace Initiative and the Climate Security Expert Network. Confirmed against the conference's own site, which is a different host from adelphi's publications index — and the three checks of that index that produced the earlier conclusion were one observation repeated, not three pieces of evidence. The rule that follows: for a dated fixture, score only a disconfirmation."
+  "note": "Checked 2026-12-06. The publications listing loads and **carries years rather than dates**, so no weekly judgement is possible and none is offered; the most recent climate-security titles are 2025. The Berlin climate and security conference for this year remains unannounced. Record the year-only limitation rather than rediscovering it."
  },
  {
   "name": "MERICS",
@@ -61,7 +61,7 @@
   "lat": 59.348,
   "lon": 18.07,
   "role": "Climate, peace and security research",
-  "note": "Checked 2026-11-22 on the publications listing, which is the route; the curated climate topic page remains unusable as a silence detector. Publishing and nothing new on climate inside the week: the newest items are a November research report on humanitarian-development-peace programming in the Sahel and the November Somalia climate, peace and security fact sheet, with the August Abyei study still the other climate item. It co-hosted the 14 November conference side event on the climate costs of military spending, which produced no published output."
+  "note": "Checked 2026-12-06. Publishing: two December items, on nuclear escalation risk and on the arms-producing top 100. Nothing new on climate; the most recent climate item remains a **November** partner fact sheet on climate, peace and security in Somalia. The publications listing gives months and not days, which is a standing limitation for a weekly check and is recorded here so it is not rediscovered."
  },
  {
   "name": "NUPI",
@@ -85,7 +85,7 @@
   "lat": 50.879,
   "lon": 4.425,
   "role": "Military climate-security assessment",
-  "note": "On 15 September 2026 NATO issued the 2026 Resilience Baseline Requirements, the first substantial revision of the seven baseline requirements since Warsaw 2016 and the first public release of them, announced 17 September. Extreme weather, natural disasters, space weather and changing environmental conditions appear among the cross-cutting risks; requirement 4 now obliges exercised contingency plans for food and water supply against all threats and hazards; the phrase 'climate change' appears nowhere in the document and the announcement mentions neither climate nor extreme weather. The Secretary-General's annual Climate Change and Security Impact Assessment is still listed for 2022, 2023 and 2024 with nothing since and no statement about it. Read official texts, not only the topic page: checking the topic page alone produced a wrong finding of silence in the week to 2026-09-20. SAS-182 (January 2026) is a research-task-group output and does not substitute."
+  "note": "Checked 2026-12-06 from the alliance's own standing topic page on environment, climate change and security, which was **last updated 29 October 2024** and still gives the **2024** Climate Change and Security Impact Assessment as the most recent edition. Three editions in three years and none in two, with the explanatory page itself two years stale, is a decision rather than a delay. The news index would not render a dated list from here, so no judgement is offered on non-climate output."
  },
  {
   "name": "EEAS",
@@ -101,7 +101,7 @@
   "lat": 38.907,
   "lon": -77.037,
   "role": "Military and advocacy climate-security research",
-  "note": "Checked 2026-11-22, and the two bodies at this address are now diverging sharply. The American institute is publishing but published nothing inside the week: its most recent item is **9 November**, 'A New US Congress Means a New Conversation about Climate and Security', in the week its director was scheduled to speak at a conference side event on resilience with members of Congress on 16 November. Its staff page gives Erin Sikorsky as director of both the Center for Climate and Security and the international military council, **Tom Ellison as senior fellow** (previously recorded here as deputy director), John Conger as director emeritus, and Noah Fritzhand and Katherine Yusko as research fellows, with twenty-three non-resident fellows listed by name. The military council, by contrast, is in a twelfth week of silence: three recent-news items with the most recent dated **23 October 2025** and the 2024 edition as its latest report. Its secretary general is given as Sherri Goodman, who was executive director of the military advisory board that produced the 2007 CNA report — the document that gave the field 'threat multiplier' — and approved it for distribution."
+  "note": "Checked 2026-12-06, and the two bodies at this address diverged. The American institute is **publishing again** after four quiet weeks: an essay on 1 December, reposted from a legal-policy outlet, arguing about what the 2026 midterm results mean for climate in the new Congress, and a notice on 4 December carrying the British Atlantic-circulation exercise. The international military council is in its **fourteenth** consecutive silent week: most recent news item still 23 October 2025, most recent report still the 2024 annual, chair General Tom Middendorp (ret.) and secretary general Sherri Goodman from the body's own page and neither re-verified elsewhere."
  },
  {
   "name": "UN Climate Security Mechanism",
@@ -109,7 +109,7 @@
   "lat": 40.749,
   "lon": -73.968,
   "role": "DPPA / UNDP / UNEP / DPO joint programme",
-  "note": "Checked 2026-11-29. Its own pages refused again, a second consecutive week, and nothing from it has been found on any route since 15 October - seven weeks across both conference weeks and the fortnight after. The silence finding stands on seven weeks of absence from every route tried; the funding question cannot be answered because the one place the figure would be published cannot be read. Report the two separately."
+  "note": "Checked 2026-12-06, and a seven-week silence finding is **withdrawn**. The unit published on **13 November 2026**, updated 23 November, a roundup of pledges made at the climate conference; it is reported to record **Spain** joining as a new donor partner with **EUR 250,000**, **Austria** intending to continue support into 2027, and a **joint African Union and United Nations technical working group on climate, peace and security** — announced two days after the continental security council advised against creating parallel, security-oriented arrangements. None of that was read from the page, which refuses every direct route tried and is reachable only through search indexing. The route this roster carried, dppa.un.org, is the **wrong host**: the unit has its own section at un.org/climatesecuritymechanism, with /en/news. Fifth time in ten weeks that an absence from an assumed route has been written down as institutional silence."
  },
  {
   "name": "Security Council Report",
@@ -117,7 +117,7 @@
   "lat": 40.752,
   "lon": -73.978,
   "role": "Council monitoring",
-  "note": "Tracks Council activity under a natural-resource governance frame."
+  "note": "Checked 2026-12-06 and the **route failed completely**: every path returned a refusal from here, including the monthly forecast file itself. No independent December forecast could be read, so the account of the month's Security Council programme rests on one Liberian newspaper carried by an aggregator, on a specialist monitoring outlet, and on search summaries of this organisation's own pages. The United Nations' own programme-of-work pages render nothing from here either. **This is now the most important unreadable route on this layer and an alternative is needed.**"
  },
  {
   "name": "UNEP",
@@ -157,7 +157,7 @@
   "lat": 45.50888889,
   "lon": -73.55416667,
   "role": "Alliance climate-security centre of excellence; a distinct body from NATO HQ and the Science and Technology Organization",
-  "note": "Checked 2026-11-29 on the route that works, ccascoe.org/news. Nothing in November; most recent item still 22 October, on a memorandum of understanding with a Ukrainian centre. Sixth week of silence. The **fuller report promised from the fifth Montreal climate security summit of 15 and 16 October has not appeared** six weeks on, which leaves the only venue where the climate share of a defence budget is argued to the people who control it having produced photographs, recordings and a promise. Director Mathieu Bussieres; the research chair on northern infrastructure resilience launched with Institut AdapT on 20 October has produced nothing further."
+  "note": "Checked 2026-12-06. ccascoe.org/news works and carries nothing since **22 October 2026** — a seventh consecutive week — and the fuller report promised from the 15-16 October Montréal summit has still not appeared seven weeks on."
  },
  {
   "name": "ITU",
@@ -205,7 +205,7 @@
   "lat": 28.6139,
   "lon": 77.2089,
   "role": "Indian security research institute; the route into the Indian file this routine spent nine weeks failing to find",
-  "note": "Director Ruhee Neog. Co-published Special Report 227, Shared Vulnerability, Divided Action: South Asia's Climate Paradox, with Clingendael on 12 October 2026, from a track 1.5 workshop at Kochi in May 2026. Its argument — that shared climate vulnerability in South Asia does not produce collective action, because governance stays national and siloed and proposals are designed for political feasibility rather than for the risk — is the best explanation this routine has found for the Indian file's emptiness. Naming trap: in these digests IPCS is this institute, IPCC is the climate panel and IPC is the food-security classification scale. Where to look: ipcs.org's issue listing."
+  "note": "Checked 2026-12-06. One commentary inside the window, on 4 December, on a court judgment concerning Myanmar. **Nothing on climate, water or environmental security**; the institute's climate items on its front page are undated event notes. The route works and the file is thin."
  },
  {
   "name": "African Union Peace and Security Council",
@@ -229,7 +229,7 @@
   "lat": 48.8567,
   "lon": 2.3522,
   "role": "French defence-facing climate research; the defence ministry's climate observatory with the Paris strategic affairs institute, and the most productive European vehicle in this field this quarter",
-  "note": "Upgraded 2026-11-22 from a new addition to one of the most productive actors on this page. A second report reached the field's main curation feed on **20 November**, nine days after the first: 'Russian Climate Opportunism: Geopolitical and Security Implications' by **Mathilde Jourde** (co-director of the observatory and research fellow at IRIS) with **Smilla Guillaume** and **Arthur Vidal** (research assistants in IRIS's climate, environment and security programme) — roles from the publication's own credits, not verified against staff pages. Its load-bearing finding is negative and quotable: 'Despite these various impacts, Russian doctrinal documents do not explicitly link climate change to the defence apparatus', with no coordinated policy on permafrost thaw damaging military infrastructure. The observatory's publications listing also carries 'HADR Operations in the Insular Caribbean in an Era of Climate Change' by Laurent Giacobbi and two undated notes, on an Amazonian tipping point and on the strategic use of climate vulnerabilities in conflict. **The listing carries no publication dates**, which is why the curation feed's posting date is the only datable handle on these items."
+  "note": "Checked 2026-12-06. Nothing new. The publications listing still carries no dates, which is a standing limitation of this route."
  },
  {
   "name": "Conflict and Environment Observatory (CEOBS)",
@@ -245,6 +245,14 @@
   "lat": 41.8827,
   "lon": 12.4886,
   "role": "Twice-yearly hunger hotspot analysis, and the only anticipatory instrument in the field that a seasonal forecast can actually trigger",
-  "note": "Added to the map layer and to the roster 2026-11-29, and the addition is a correction: this roster was built from think tanks, alliance bodies and multilateral security institutions, and the institutions that hold a forecast-triggerable instrument with a number on it turned out to be the two food agencies. Their hunger hotspots analysis of 27 November, covering December 2026 to May 2027, raised the count from thirteen to sixteen, named El Nino as the driver of three of four additions, named armed conflict as a primary driver in twelve of sixteen, and set against that a **62 per cent fall in humanitarian food and nutrition funding for the five highest-concern hotspots since 2022**, from 5.1 billion US dollars to 2.0 billion. They run a joint El Nino anticipatory-action appeal, June 2026 to March 2027, seeking 202 million dollars to reach up to 8.8 million people in 22 priority countries, and say the binding constraint is the financing rather than the forecast. Leadership from the release: QU Dongyu, director-general of the agriculture organisation, and Luke J. Lindberg, executive director of the food programme; neither re-verified against an organisational page. The coordinate is **the agriculture organisation's headquarters building**, from Wikipedia's prop=coordinates for FAO Headquarters, point precision. The food programme's own headquarters is elsewhere in Rome, at Parco dei Medici, and no sourced coordinate for it was found, so this is one pin for two bodies and should be read as 'the Rome food agencies' rather than as either address. Routes: fao.org/newsroom for the releases, wfp.org/publications for the appeals."
+  "note": "Checked 2026-12-06 and working well; fao.org/newsroom/en gives dated items. Inside the window: the **2027 Global Emergency and Resilience Appeal** of 4 December, asking **2.99 billion US dollars for 80 million people in 54 countries and territories**, with **1.94 billion** for the most urgent priorities in 29 of them, and publishing beside the ask the three numbers that carry its argument — humanitarian food-sector funding down **59 per cent** between 2022 and 2025, agriculture's decade-long share of that funding at **3.5 per cent**, and the unprioritised acute-food-insecure caseload nearly tripled in five years to **124 million**. Also the November food price index (4 December, declining, led by maize and sugar). Fronted by deputy director-general **Beth Bechdol**, not the director-general, which is a change from the 27 November hunger-hotspots release. Nothing new from the food programme's own publications page inside the window."
+ },
+ {
+  "name": "Strategic Climate Risks Initiative",
+  "city": "London",
+  "lat": 51.50722,
+  "lon": -0.1275,
+  "role": "Scenario exercising of acute climate-security risk; holds no mandate, no budget line and no instrument, and runs serving officials through risks no national assessment contains",
+  "note": "Added 2026-12-06. With the University of Exeter's Global Systems Institute and University College London's Climate Action Unit it published *Gaming Overshoot* on 1 December, reporting exercises run in London, Vienna, Helsinki and Reykjavik in September and October 2026 plus a parallel Washington session, with about a hundred participants including officials from Iceland's environment ministry and the Austrian Red Cross. Scenario: the Atlantic circulation weakening 30 per cent by 2050 and an extreme cold snap in 2030-31. Findings: the greatest risk is societies losing the ability to act as cascading impacts erode fiscal capacity, cooperation and trust; the institutions in the room were not designed to act on a risk of that shape; and an imagination gap, in that an Atlantic shutdown is absent from the climate risk assessments major institutions use. Recommends a formal British, Nordic and Union dialogue on circulation risk. Executive director Laurie Laybourn, from the university partner's release. Routes: scri.org.uk/resilience-games and news.exeter.ac.uk; the report file itself is too large to download from here. Coordinate from Wikidata P625 for London (Q84). Note what this entry is for: this roster was built from think tanks, alliance bodies, multilateral security institutions, defence ministries' vehicles and, since 29 November, food agencies, and it had no category for a body whose whole output is a capability rather than a position."
  }
 ]

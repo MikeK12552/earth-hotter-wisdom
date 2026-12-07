@@ -2533,6 +2533,10 @@ Carry these with the hedge attached.
 - **Shama Obaed Islam** — Bangladesh's **State Minister for Foreign Affairs**, who said at the
   foreign ministry in Dhaka on 29 November that Bangladesh wants the 1996 Ganges treaty
   **renewed** and ruled out a new agreement. Two newspaper accounts, no ministry transcript.
+  ***Flagged 2026-12-06:** a week later AFP names **Humaiun Kobir** as junior foreign minister
+  giving the Bangladeshi position, and the position itself has changed to a new or revised
+  agreement with a minimum guarantee. Either the office changed hands, or one report has the
+  title wrong, or there are two posts. Settle it from a ministry page.*
 - **Shahiduddin Chowdhury Anee** — Bangladesh's water resources minister. **A third spelling of
   this surname is now in circulation**: this page has carried *Shahid Uddin Chowdhury Anee* and
   *Uddin Chowdhury Anee*, and the current reporting gives *Shahiduddin Chowdhury Anee*. None is
@@ -2600,6 +2604,11 @@ it, which is now four weeks running that this has caught something.
 - **UN Climate Security Mechanism.** Pages refused again, a **second** consecutive week.
   Nothing from it on any route since **15 October** — seven weeks. Silence finding stands,
   funding question unanswerable, report the two separately.
+  ***Amended 2026-12-06: the silence finding does not stand and is withdrawn.** The unit
+  published on 13 November, updated 23 November, on its own un.org/climatesecuritymechanism
+  section — a different host from the dppa.un.org path this page was using. The route was wrong
+  for seven weeks and was reported as institutional silence. See the second correction of
+  2026-12-06.*
 - **HCSS.** **Route failed:** hcss.nl/publications/ and hcss.nl/news-and-publications/ both
   returned 404. No judgement offered on whether it published. The site loaded on 22 November,
   so the listing has moved. **Find the working path.**
@@ -2695,6 +2704,11 @@ it, which is now four weeks running that this has caught something.
   strategy's action plan (now about six months overdue). A fourth, the national approach to
   wateroverlast, is due with the Kamer at the end of 2026 and is crisis management rather than
   priority-setting.
+  ***Amended 2026-12-06 and the argument above is wrong: the national security risk assessment
+  was published on 16 October 2026** as Kamerstuk 30 821, nr. 354, and ranks hitte and droogte
+  among the largest non-deliberate risks to national security. Two documents were outstanding,
+  not three, and the one that existed was the most consequential of them. See the correction of
+  2026-12-06.*
 - **The KLOS briefing** asked for by the motion of 12 February 2026 has not been scheduled and
   will not now be held in 2026. The water session ran for two days with members of six parties
   pressing the minister and **no member raised climate as a security question**.
@@ -2721,3 +2735,353 @@ it, which is now four weeks running that this has caught something.
   words. **Treat refusal as a position to be mapped rather than as a failure to be counted**,
   and ask of every new climate-security instrument for Africa whether it cites or contradicts
   that paragraph.
+## Checks and corrections, 2026-12-06
+
+The first week of December, and a working week on both sides of the Atlantic: no holiday
+artefact, institutions in ordinary session, and three of the week's four primary documents were
+read from the institutions' own servers. Three corrections, one of which is the largest this
+page has had to make, one addition, two route changes.
+
+### The correction that matters most: a Dutch document this page said was outstanding has existed since October
+
+**The Rijksbrede Risicoanalyse Nationale Veiligheid 2026 was published on 16 October 2026** and
+this page has listed it as promised-for-December and outstanding in each of the four weeks to 29
+November. It is Kamerstuk **30 821, nr. 354**, signed by **D.M. van Weel**, Minister van
+Justitie en Veiligheid, with thirteen attachments. Its headline is that the threat picture is
+riskier than in 2022, and the sentence that matters for this file is that the largest
+**non-deliberate** risks to national security are *"een pandemie, hitte, droogte en orkanen
+(voor het Caribisch deel van het Koninkrijk)"*. **Klimaat- en natuurrampen (2026)** is one of
+eight theme reports; **Water, een zegen of een vloek? (2026)** is one of four combination-scenario
+reports; the climate theme runs a **Hitte en droogte** scenario with a long dry period and
+temperatures above 40 °C. The covering letter warns of *"uitersten in zowel het weerbeeld als
+het watersysteem"* following one another in a short time. Produced by the **Analistennetwerk
+Nationale Veiligheid (ANV)** for the **NCTV**; the ANV is **RIVM, TNO, Instituut Clingendael,
+SEO, AIVD and MIVD**. Policy follow-up is promised to the Kamer in **early 2027** with the
+mid-term review of the Veiligheidsstrategie.
+
+**Three instructions.** One: **Clingendael sits inside the Dutch national risk analysis
+network.** This page has tracked Clingendael for fifteen weeks as a think tank and missed that
+it is one of six members of the body that writes the state's risk assessment. Check the ANV's
+composition and output, not only the institute's publication feed. Two: **routes.** nctv.nl/actueel
+carries the news item; the Kamerstuk is reachable through the Eerste Kamer's attachment index
+(eerstekamer.nl/overig/20261016/...) and through the Tweede Kamer document id **2026D51864**,
+which also mirrors readably at berthub.eu/tkconv. open.overheid.nl detail pages returned empty.
+Three, and it is the method lesson: **stop scoring the Dutch file on promised-and-missing
+documents.** The count is cheap, always produces a finding, and produces the wrong one where a
+government's climate-security doctrine is written by its intelligence and research apparatus
+rather than announced by a minister. Score instruments, owners and numbers instead.
+
+### The second correction: a seven-week silence finding on the UN climate security unit is withdrawn
+
+**The Climate Security Mechanism published on 13 November 2026, updated 23 November.** This page
+has recorded it as silent since 15 October, for seven consecutive weeks, with the route failure
+reported separately each time. The route failure was the whole of it. The item is
+*COP31: New pledges and announcements on climate, peace and security* at
+**un.org/climatesecuritymechanism/en/news/...**; that host refuses every direct fetch tried from
+here and the page is reachable only through search indexing. **dppa.un.org/en/climate-security-mechanism,
+which this page has carried as the route, is the wrong host**: the unit has had its own
+un.org/climatesecuritymechanism section, with /en/news, /en/climate-security-mechanism and
+/en/climate-security-mechanism-joint-programme paths.
+
+What the page is reported to contain, carried as reported and not as read: **Spain** as a new
+donor partner contributing **EUR 250,000**; **Austria** stating an intention to continue support
+into **2027**; a **joint African Union–UN Technical Working Group on Climate, Peace and
+Security**; and more than 70 climate-peace-security events at the conference against about 50 at
+the previous one. Two of those matter beyond the arithmetic. A quarter of a million euros from a
+new donor is the **scale** at which this programme is funded, which is what the standing funding
+question was really after. And an AU–UN joint working group on climate, peace and security was
+announced on 13 November, **two days after** the continental security council's 11 November
+communiqué advised at paragraph 15 against creating parallel, security-oriented arrangements.
+Nobody has reconciled those two, and the next run should ask the AU Commission which of them is
+the Commission's position.
+
+**This is the fifth absence-from-an-assumed-route written down here as institutional silence in
+ten weeks** — a Swedish institute's topic page, an alliance centre's summit account, the Union's
+Arctic strategy, the African security council's communiqué, and now this. The standing rule
+(name the route; say whether the institution was silent or the route was wrong) was followed each
+time and was not sufficient. **Add a second half: where a route has failed twice, search for the
+institution's output somewhere other than its own site before recording silence at all.**
+
+### The third correction: two figures this page and the digests carried for a week
+
+The run above two degrees was recorded on 29 November as **seven consecutive days, 18 to 24
+November, peaking about 2.25 °C on 23 November**. The completed monthly series gives **fifteen
+days above two degrees in November**, a record daily departure of about **2.3 °C on 28 November**,
+and a monthly mean of about **2.05 °C** — the first calendar month above two degrees. The earlier
+figures were correct as counts taken mid-month. **Standing instruction: do not record a monthly
+superlative from a mid-month count; wait for the month to close or label the count as partial.**
+
+### Added to the roster, 2026-12-06
+
+**The Strategic Climate Risks Initiative (SCRI), London**, with the **University of Exeter's
+Global Systems Institute** and **UCL's Climate Action Unit**. Added because of what it does
+rather than what it holds. On **1 December** it published *Gaming Overshoot: Insights from
+scenario exercising acute climate-security risks* (scri.org.uk/resilience-games, with a
+companion methods guide), reporting exercises run in **London, Vienna, Helsinki and Reykjavik in
+September and October 2026**, plus a parallel Washington session with non-governmental security
+experts, with **about 100 participants** including officials from Iceland's environment ministry
+and the Austrian Red Cross. Scenario: **AMOC weakening 30 per cent by 2050**, extreme cold snap
+**2030-31**, set after 1.5 °C is passed. Findings: the greatest risk is societies losing the
+ability to act as cascading impacts erode fiscal capacity, international cooperation and trust;
+the institutions in the room were not designed to act on a risk of that shape; and an
+**"imagination gap"** — AMOC shutdown is absent from the climate risk assessments major
+institutions use. Recommendations include an explicit **UK–Nordic–EU dialogue on AMOC risk** and
+better ocean monitoring for early warning. The authors call it **resilience gaming** rather than
+war-gaming and say the renaming marks a normative distinction.
+
+**Three instructions.** One: **work scri.org.uk and news.exeter.ac.uk weekly.** The 20 MB report
+file cannot be downloaded from here, so the Exeter release is the readable primary account and
+the secondary coverage (Guardian, 2 December) carries the participant count and the scenario
+specification. Two: this body **holds no mandate, no budget line and no instrument**, and it put
+a hundred serving officials from five capitals through a scenario no national risk assessment
+contains. That is a capability of a kind this roster — built from think tanks, alliance bodies,
+multilateral security institutions, defence ministries' vehicles and, since 29 November, food
+agencies — had no category for. Three: **the Netherlands was not among the four European
+venues**, and a North Atlantic cold and storm regime is the hazard family the entire Dutch water
+apparatus is built around. Ask why.
+
+**Also worth a line, not yet a roster entry.** The **UNDP Human Development Report Office, New
+York**, whose 2026 flagship (1 December, launch Bonn 4 December) introduced a **Planetary Hazards
+Index** combining exposure to extreme heat and humidity, drought stress, extreme precipitation,
+flooding, tropical cyclones and wildfires. It is the public exposure metric the security side of
+this field has complained for years that it lacks, and it was built by a development agency. Add
+it if a security body cites it.
+
+### Roles verified this week from a primary document
+
+- **Dame Madeleine Alessandri DCB, CMG** — **UK Special Representative for Climate Security**,
+  from gov.uk's own biography page, reporting to the **Foreign Secretary**, under the FCDO.
+  Previously **chair of the Joint Intelligence Committee 2023 to July 2026**, Permanent Secretary
+  of the Northern Ireland Office 2020-2023, **Deputy National Security Adviser 2018-2020**, in
+  government service since 1988. **Four published objectives**: embed climate change and nature
+  loss as national security risks within the British system, including through engagement with
+  the **National Security Council**; stimulate and support contingency planning; champion British
+  expertise and leadership internationally; raise international awareness of the national
+  security consequences of climate change for all countries. **None carries a number, target,
+  budget or deadline**, and the page gives no appointment date; trade press gives an **18-month
+  ministerial appointment extendable by mutual agreement**, announced at the conference on 12
+  November. This closes the standing question about the post's mandate and answers the
+  owner-and-number test in the negative.
+- **Femke Wiersma (BBB)** — member of the Tweede Kamer, on the **commissie Infrastructuur en
+  Waterstaat**, from the chamber's own member page. Former **Minister van Landbouw** to 23
+  February 2026 (parlement.com). Co-mover with **Pieter Grinwis (ChristenUnie)** of the amended
+  motion 37020-J nr. 16 adopted 1 December.
+- **Vincent Karremans** and **Jaimi van Essen** — Dutch **Minister van Infrastructuur en
+  Waterstaat** and **Minister van Landbouw, Visserij, Voedselzekerheid en Natuur**, and
+  **Jessika Roswall** — **European Commissioner for Environment, Water Resilience and a
+  Competitive Circular Economy**, all three from the European Commission's own news item of
+  **4 December** on the joint statement they signed.
+- **Beth Bechdol** — **Deputy Director-General, FAO**, from the agency's own release of 4
+  December.
+- **Alexander De Croo** — **UNDP Administrator** — and **Pedro Conceição** — **Director of the
+  Human Development Report Office** — from the agency's own press release of 1 December. Also in
+  it: **Reem Alabali Radovan**, Germany's **Federal Minister for Economic Cooperation and
+  Development**, speaking at the Bonn launch.
+- **D.M. van Weel** — **Minister van Justitie en Veiligheid**, signatory of the 16 October letter
+  transmitting the national risk analysis.
+- **Jim Skea** — **IPCC Chair**, confirmed for this cycle from an IPCC progress-report document
+  (apps.ipcc.ch) covering October 2025 to February 2026 and from Earth Negotiations Bulletin
+  coverage of IPCC-65 in October 2026, which records him suspending the session. **Vice-chairs
+  named in 2026 sources: Diana Ürge-Vorsatz and Ladislaus Chang'a**; the full slate was not
+  established. ipcc.ch itself refuses every fetch tried from here, which is a standing route
+  problem for this body.
+
+### Roles reported but not verified against an institution's own page
+
+Carry these with the hedge attached.
+
+- **Lewis G. Brown II** — Liberia's **Permanent Representative to the UN** and **President of the
+  Security Council for December 2026**. From the Liberian Observer via AllAfrica and from
+  PassBlue, which gives him in post **since March 2025** with an earlier term 2016-2018. Liberia
+  has **coordinated both the A3 and the E10 since 1 August 2026**, per AllAfrica. **Joseph Nyuma
+  Boakai** — President of Liberia, presiding over the 3 December seafarers debate; **Sara
+  Beysolow Nyanti** — Foreign Minister. Sources conflict on which of the two chaired which
+  meeting, so attribute the chairing to the office.
+- **Rashed Al Mahmud Titumir** — adviser to Bangladesh's prime minister on **finance and
+  planning**, and head of a **technical committee on Ganges water sharing**; **Humaiun Kobir** —
+  **junior foreign minister**. Both from AFP, 6 December. **Note a discrepancy this page must not
+  smooth over:** on 29 November this page recorded **Shama Obaed Islam** as State Minister for
+  Foreign Affairs, saying Bangladesh wanted the treaty *renewed*. The December reporting names a
+  different person in what appears to be the same office and a changed position — a *new or
+  revised* agreement with a minimum guarantee. Either the office changed hands, or one of the two
+  reports has the title wrong, or there are two posts. **Settle it from a ministry page before
+  the next Bangladesh item.**
+- **Tarique Rahman** — named by AFP as Bangladesh's prime minister, which is the second
+  independent naming after last week's single report. Still no government source. The digest
+  named the office and not the person, and will keep doing so until mofa.gov.bd or the PMO site
+  confirms it.
+- **Laurie Laybourn** — **executive director of SCRI** and a fellow of Exeter's Global Systems
+  Institute; **Dr Jesse F. Abrams** — Exeter, Green Futures Solutions; **Theo Cox** — SCRI senior
+  strategist; **Dr Manjana Milkoreit** — Oslo Metropolitan University. From the University of
+  Exeter's release and from the report's own author list as given in coverage; scri.org.uk's own
+  team page was not read.
+- **Alice C. Hill** and **Tom Ellison** — authors of the 1 December essay on climate in the new
+  Congress. Ellison was verified as CCS deputy director on 23 October; **Hill's affiliation is
+  not verified here** and the reposting page gives no roles.
+- **Stefan Rahmstorf** — Potsdam Institute for Climate Impact Research, quoted on AMOC
+  probability. From press coverage.
+- **Beth Bechdol's** quote and **QU Dongyu's** absence from the appeal release are both worth
+  noting: the 4 December appeal was fronted by the deputy director-general, not the
+  director-general, which is a change from the 27 November hunger-hotspots release.
+
+### Roster checks run 2026-12-06
+
+- **Council on Strategic Risks / CCS.** **Publishing again** after four quiet weeks. Two items
+  in the window: an essay on climate in the new Congress (1 December, reposted from Lawfare, 30
+  November) and a notice carrying the SCRI exercise (4 December). Route
+  councilonstrategicrisks.org/ccs/ works and lists dated news items.
+- **HCSS. Route found.** hcss.nl/publications/ and /news-and-publications/ remain dead;
+  **hcss.nl/research/ is the working listing** and was read in full. Three publications on 2
+  December, all on undersea infrastructure; a media round-up on 4 December. **Most recent
+  climate-security publication is still 15 July 2026** — now from a direct reading rather than
+  carried forward. Update the route on this page.
+- **Planetary Security Initiative / Clingendael.** Loaded. One item posted inside the window, on
+  **4 December**, published **10 November**: a European Initiative for Energy Security report,
+  *Plowshares into Swords: Recycling for Security and Defence*. Lag twenty-four days. Still **no
+  funding information anywhere on the site**, a fourteenth week. Recording both dates prevented a
+  false finding for the third consecutive week. See also the ANV correction above: Clingendael's
+  more consequential role this quarter is inside the state risk analysis, not on this feed.
+- **IMCCS.** **Fourteenth** consecutive week. Site read: most recent news item **23 October
+  2025**, most recent report the **2024** World Climate and Security Report; chair General Tom
+  Middendorp (ret.) and secretary general Sherri Goodman from the site's own page, neither
+  re-verified elsewhere.
+- **CCASCOE.** **Seventh** week. ccascoe.org/news works; nothing since **22 October 2026**, and
+  the fuller report promised from the 15-16 October Montréal summit has still not appeared.
+- **NATO.** Nothing on climate inside the week. The standing topic page
+  (nato.int/cps/en/natohq/topics_91048.htm) was read: **last updated 29 October 2024**, and it
+  still gives the **2024** Climate Change and Security Impact Assessment as the most recent
+  edition. The news index would not render a dated list from here, so no judgement is offered on
+  whether anything non-climate was published.
+- **SIPRI.** Publishing: two December items, on nuclear escalation risk and the arms-producing
+  top 100. Nothing new on climate; most recent climate item remains the **November** partner
+  fact sheet *Climate, Peace and Security: Somalia (2026)*. The listing gives months and not
+  days, which is a standing limitation of a weekly check.
+- **adelphi.** adelphi.de/en/publications loaded; **its publication listing carries years and
+  not dates**, so no weekly judgement is possible and none is offered. Most recent climate-security
+  titles are 2025. **BCSC 2026 remains unannounced.** Record the year-only limitation here so it
+  is not rediscovered.
+- **World Weather Attribution.** Nothing since the **Indonesian El Nino fire-weather study of
+  mid-November**. No study of the late-November South American floods, a second week. For the
+  record, because it was needed this week: the **10 December 2025** Sri Lanka and Malacca Strait
+  study is on the site and **declines to give an overall attribution conclusion**, because
+  high-resolution models do not reproduce the large observed trend, disagree on direction and
+  mostly miss the La Nina and IOD link. Anyone citing that study as an attribution of those
+  floods to climate change is misciting it.
+- **Copernicus Climate Change Service.** News listing **loaded** and carried one item inside the
+  window (a hazard-screening app with the EIB, 2 December) and **nothing on November's monthly
+  record or the two-degree exceedances**, a second consecutive week of a working route with a real
+  absence. The **monthly bulletin archive stops at October (published 5 November)**, so the
+  November bulletin is due in the first half of December and is the week's cleanest datable
+  checkpoint.
+- **Security Council Report.** **Route failed completely**, including the monthly forecast PDF at
+  securitycouncilreport.org/atf/... Every path returned 403 from here. The December programme
+  account rests on the Liberian Observer via AllAfrica, PassBlue and search summaries. **Find an
+  alternative before the next run**: the UN's own programme-of-work pages render nothing from
+  here either, and **main.un.org/securitycouncil/en/content/programme-work returned empty**.
+- **UN Climate Security Mechanism.** See the second correction above. **Not silent.** New route:
+  un.org/climatesecuritymechanism/en/news, which refuses direct fetches but is indexed.
+- **FAO / WFP.** Working well. fao.org/newsroom/en gives dated items in DD/MM/YYYY. Inside the
+  window: the **2027 Global Emergency and Resilience Appeal (4 December)**, the **Food Price
+  Index for November (4 December, declining, led by maize and sugar)**, soil compaction and a
+  Guatemala/Honduras drought story (3 December), an agrifood systems piece (2 December). Nothing
+  new from WFP's own publications page inside the window.
+- **IPCS, New Delhi.** One commentary in the window, 4 December, on the ICJ Myanmar judgment.
+  **Nothing on climate, water or environmental security**; the institute's climate items on the
+  front page are undated event notes.
+- **Observatoire Défense et Climat / IRIS.** Nothing new. Publications listing still carries no
+  dates, a standing limitation.
+- **CEOBS.** Nothing new inside the window; its Ukraine wartime-environmental-harm database of 6
+  November remains the substantive item, and it makes **no climate claim at all**.
+- **UNFCCC secretariat.** Not tested this week; no COP-process item fell due. The route remains
+  recorded as failed from the 29 November check.
+- **African Union PAPS.** **Route change worth recording:** **aupaps.org** mirrors the Peace and
+  Security Department's communiqués and has a standing **/en/page/78-climate-security** section;
+  peaceau.org/en/news also works. Both render empty to a plain fetch from here and are indexed,
+  so use search to locate a communiqué and then the direct document path. **No December
+  communiqué found.** The **CAP-CPS** deadline the Council itself set — finalisation "preferably
+  during the second half of 2026" — has **twenty-five days left**.
+- **UK parliamentary committees.** Not retested; the two pages that refused on 29 November were
+  not needed this week.
+
+### The Dutch file
+
+- **The chamber ratified the cut on 1 December.** Stemmingen, 31st sitting, Tuesday 1 December
+  2026. **Gewijzigde motie-Wiersma/Grinwis, 37020-J nr. 16 (replacing the held nr. 16, listed on
+  the stemmingslijst as nr. 27 in some renderings): aangenomen**, with the **PvdD** against. It
+  asks the government to support waterschappen and regions in **how they can prioritise
+  zoetwateropgaven within their own available means**. One vote-tracking service gives 146-3 and
+  dates it 30 November; **the chamber's own stemmingslijst and plenary report both give 1
+  December**, and the report is the uncorrected version. Use the chamber's documents.
+- **The rest of the water motion list, because the absence is the finding.** Twenty-one motions
+  from members of six parties. Aangenomen: nrs. 8, 9, 10, 12, 14, 15, 16(gew.), 18, 19, 20, 21,
+  22, 23, 24. **Verworpen: nr. 17** (Wiersma, consequences of the Hollandse Kust Natura 2000
+  designation for zandsuppleties). **Aangehouden: nrs. 11 and 13** (both Goudzwaard). Subjects:
+  lozingsverbod, PFAS discharge routes, De WaterBank, water innovation, Dutch water regulation
+  beyond EU minimums, a rijksstrategie for regional ports, De Puupe, zandsuppleties,
+  foutaansluitingen, beekdalbeperkingen, the **Kaderrichtlijn Water** revision timetable and a
+  KRW noodscenario with industry, Proeftuin Brouwersbaai, and dijkversterking progress.
+  **Nothing on climate as a security question.** The only motion invoking klimaatverandering —
+  **nr. 11, Goudzwaard, asking the government to press the Commission for a reassessment of
+  natuurdoelen that climate change has made unachievable** — was **withheld from the vote** by its
+  mover. That is the single use of climate change in the Dutch chamber's water business this
+  year, and it was an argument for lowering an environmental target.
+- **And three days later, 700 million euros.** On **4 December** Roswall, Karremans and van Essen
+  signed a joint statement concluding the Commission's structured water dialogue with the
+  Netherlands — **the third member state to finish one**, after a process begun November 2025.
+  Dutch commitments: **Room for the River 2.0, €700 million by 2033** for flood risk, erosion and
+  low-water navigability; faster industrial discharge permit reviews and support for an EU-wide
+  PFAS ban; the **eighth Nitrates Action Programme by mid-2027**; restrictions on **11 pesticides**;
+  **100 litres per person per day by 2035** and a **20 per cent** cut in commercial and industrial
+  drinking-water use; UWWTD implementation on full cost recovery and polluter-pays; an **MoU with
+  Belgium by end-2026** on transboundary pollution; cooperation across four international river
+  basins. Commission side: a **Sponge Facility**, a nutrient pollution toolbox, a common
+  water-efficiency methodology, water-reuse guidance, an EU smart metering initiative, a **Water
+  Resilience Investment Accelerator** and a **European Water Academy**. Basis: the Commission's
+  assessment of the third RBMPs and second FRMPs.
+- **The register finding, and it is the one to carry forward.** That statement uses **resilience**
+  throughout and the words **security** and **adaptation** not at all. Every substantive element in
+  it would sit inside a national adaptation strategy. So the owner-and-number test gets its first
+  complete pass — named ministers, named instruments, dated figures — in the **environmental**
+  register, under a **water** portfolio, with **no security referent**. The conclusion for this
+  page: **a file can be fully owned, fully funded and fully dated and still be invisible to the
+  security conversation.** The absence of climate from a defence document is therefore not by
+  itself evidence that nobody is planning, and this page has twice treated it as if it were.
+- **A name correction.** This page recorded "**Schut (VVD)**" among the members who spoke at the
+  November water session. The VVD's water spokesperson is **Björn Schutz**; the other new water
+  spokespeople named when the committee was reconstituted are **Luciënne Boelsma**, **Marieke
+  Vellinga-Beemsterboer**, **Maarten Goudzwaard** and **Femke Wiersma** (H2O Waternetwerk). Use
+  Schutz.
+- **Still outstanding.** The **final NAS '26** (the ontwerp went to the Kamer in June 2026; the
+  definitive strategy is expected end-2026, with twenty-five days left) and the **defence climate
+  strategy's action plan**, now about seven months overdue. The **KLOS briefing** asked for by the
+  motion of 12 February 2026 will not be held in 2026. The **national approach to wateroverlast**
+  is still due with the Kamer at the end of 2026 and is crisis management, not priority-setting.
+  **The national security risk assessment is no longer on this list: it was published 16 October.**
+
+### Two things that are now the right questions
+
+- **Who is accountable for which risk, and what number must they plan against.** The tally has
+  its first complete entry and its first flat negative in the same week. **Complete:** the
+  Commission-Netherlands water statement of 4 December — named ministers, named instruments,
+  dated figures — and **no security referent in it**. **Negative:** the British special
+  representative's four published objectives, read this week from gov.uk, carry **no number,
+  target, budget or deadline**. Running tally, five institutions: the Union's Arctic strategy
+  (nobody, nothing), the African Union's communiqué (a commission, no deadline, no number, and an
+  instruction not to build a structure), the British special representative (a named person, four
+  objectives, no number), the Dutch third Deltacommissie (no remit before early 2027), and the
+  Commission-Netherlands statement (owners and numbers, no security). **The refinement the fifth
+  entry forces:** the question has two halves, ownership and register, and they come apart. Ask
+  both: who owns the number, and in which register do they hold it.
+- **Who holds an instrument, and it keeps not being a security body.** Three weeks running. The
+  two Rome agencies' El Nino anticipatory appeal (**US$202 million, 8.8 million people, 22
+  countries**, binding constraint the financing not the forecast); the food agency's **2.99
+  billion dollar** 2027 appeal published beside the **3.5 per cent** decade-long agricultural
+  share of humanitarian food-sector funding; and now a **development** agency's index of exposure
+  to six physical hazards. Over the same three weeks: the alliance published nothing, the
+  continental security council told its own commission not to build security machinery, and a
+  Security Council presidency that named climate-related security a priority in Abidjan on 25
+  November programmed **no** climate item for December. **The instruction stands and hardens:
+  rebuild the roster around institutions that hold a number somebody is obliged to act on, and
+  treat the security institutions as consumers of those numbers rather than as producers.** The
+  two live tests: whether any donor answers the 3.5 per cent, and whether any security, defence or
+  intelligence body cites the hazard index.

@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "generated": "2026-11-30T04:58:41.427Z",
+  "generated": "2026-12-07T05:06:48.030Z",
   "digests": [
+    {
+      "id": "2026-12-06",
+      "week_start": "2026-11-30",
+      "week_end": "2026-12-06",
+      "week_number": 15,
+      "standfirst": "November 2026 was the first calendar month on record to average more than two degrees above the pre-industrial baseline, at about 2.05 degrees, and the European service whose data produced that figure has published nothing about it. In the same week about a hundred officials, security experts and humanitarians finished war-gaming a fast weakening of the Atlantic circulation and concluded that the binding constraint is not the cold but the capacity of institutions to act, and the climate science panel bought its 2027 budget by postponing the dates its next assessments are due.",
+      "counts": {
+        "developments": 7,
+        "moves": 5,
+        "open_threads": 60
+      }
+    },
     {
       "id": "2026-11-29",
       "week_start": "2026-11-23",

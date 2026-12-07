@@ -465,14 +465,123 @@ digest's verification note.
   militarisation. *Unread and worth the next run's time if the phase is revisited: Angela
   Oels, "From 'securitization' of climate change to 'climatization' of the security field"
   (2012), which this paper's successors cite and which was not opened on 2026-11-29.*
-- Then **Mach and others**, "Climate as a risk factor for armed conflict", *Nature*, 2019,
-  **due next as the phase's closing item**, everything unverified — volume, pages, full author
-  list and date. A specific question is already available to put to it: the expert elicitation
-  was run before the 2024 revision that cut the pooled coefficient by about three quarters, so
-  ask whether the experts were ranking climate against other drivers using a number that no
-  longer stands. Then **Daoudy 2020**, which closes the phase and should be read against the
-  2015-2017 Syria pair and the 2025 land-surface adjudication already covered rather than
-  alone.
+- **Mach, Kraan, Adger, Buhaug, Burke, Fearon, Field, Hendrix, Maystadt, O'Loughlin,
+  Roessler, Scheffran, Schultz and von Uexkull**, "Climate as a risk factor for armed
+  conflict", *Nature*, 2019, **571(7764), 193-197**, doi 10.1038/s41586-019-1300-6.
+  **Read** in the week ending 2026-12-06, as the phase's closing item. *Verified 2026-12-06
+  against the publisher's deposited record — Nature 571(7764), 193-197, online 12 June 2019,
+  print issue July 2019 — and read in full. Four corrections this file needed.*
+  *(1) **"Mach and others" is fourteen names and the shape of the author list is the
+  method.** Three assessment facilitators (Mach, Kraan, Field) plus an eleven-person expert
+  group, and the eleven are the subject of the study as much as its authors. Never cite this
+  paper with an "et al." that hides that.*
+  *(2) **Two of the fourteen are this phase's own antagonists.** Marshall Burke co-authored
+  the 2013 meta-analysis; Halvard Buhaug led the 2014 comment that attacked it; Cullen
+  Hendrix commented on the 2017 Syria exchange. They sat on one panel. Say so whenever this
+  paper is used alongside either of those items, because a reader who treats the elicitation
+  as independent confirmation of the meta-analyses is double-counting people.*
+  *(3) **The banked question was wrong and this file should stop asking it.** The question
+  recorded here was whether the experts were ranking climate using the 2013 coefficient that
+  was cut by three quarters in 2024. They were not: the elicitation takes no coefficient from
+  the literature, it records each expert's own subjective probabilistic judgment, and both the
+  author of the 2013 estimate and the lead author of its principal critique were in the room.
+  The right inference runs the other way — the 2024 revision is weak evidence that the panel's
+  low, highly uncertain ranking of climate was the better-calibrated of the two positions then
+  available.*
+  *(4) Access, and it is a **fifth** working route for this literature. The journal refused
+  and redirected to an identity provider. The full text read was the **archived
+  peer-reviewed author version in the University of Antwerp's institutional repository**
+  (repository.uantwerpen.be, handle 10067/1600240151162165141), which is the institutional
+  home of one co-author, Jean-Francois Maystadt. Add author-institution repositories to the
+  route list, after a research group's archive, a journal's reprint of a reply, a chapter
+  posted on its own and an author's own web space. The deposit carries the whole main text;
+  the extended data figures and supplementary tables were not opened.*
+  *The substance, so the next run does not re-read it.* Method: eleven experts chosen for
+  citation weight, disciplinary spread and **opposed prior conclusions**; individual
+  elicitation interviews of **6-8 hours** each, then a **2-day group deliberation**, then
+  **950 transcript pages** distilled. Scope deliberately narrowed to **organised armed
+  conflict within countries** (state-based, non-state, one-sided violence against
+  civilians), because the drivers of suicide differ fundamentally from the drivers of world
+  wars. Findings: climate has affected such conflict over the last century; best estimates
+  **3-20 per cent** of conflict risk influenced by climate, and no individual range excludes
+  a role in 10 per cent; mean estimate that climate **substantially increased risk in 5 per
+  cent of conflicts to date**, rising to **13 per cent** probability of a substantial
+  increase at ~2 °C and **26 per cent** at ~4 °C, with the spread of individual estimates
+  widening from **0-15** to **10-50 per cent**. Sixteen candidate drivers were ranked and
+  **four come out on top: low socioeconomic development, low state capability, intergroup
+  inequality, recent history of violent conflict.** Climate ranks low for influence and
+  **first for uncertainty**. The killer detail: the drivers judged **most sensitive to
+  climate** — economic shocks and natural-resource dependency — are judged **least
+  influential overall**, so the multiplier chain runs through the thin part of the
+  explanation. Risk reduction: **67 per cent** probability (mean) that climate-related
+  conflict risk could be reduced by investment in known drivers today, **57 per cent** in a
+  ~4 °C world — a diminishing-returns statement about adaptation, stated as a probability,
+  in 2019.
+  *The trap in the two most-quoted numbers.* The 13 and 26 per cent figures are produced
+  under an explicit **"hypothetical current societies constraint"**: societies at today's
+  development levels experiencing additional climate change. Low socioeconomic development is
+  the panel's **top-ranked driver**. So both figures hold constant the thing the same paper
+  says matters most, which makes them statements about the climate increment and not forecasts.
+  *Critiques used, and the state of the critical literature.* **No peer-reviewed comment on
+  or reply to this paper was found**, which is worth knowing about a paper cited several
+  hundred times. The sharpest objection is **Mike Hulme, "Climate, armed conflict and the
+  problem of attribution slippage", posted on mikehulme.org on 22 June 2019** — a blog
+  essay, not a refereed comment, and it should be labelled as such. Its charge is
+  definitional: the elicitation asks about climate "in its broadest sense" (variability
+  including El Nino, hazards, trends and change) and the results are then read as statements
+  about **human-caused** climate change, so the 5 per cent cannot be decomposed. Hulme's own
+  conclusion — that reducing vulnerability through development, lower inequality and stable
+  institutions would cut conflict risk more than cutting emissions — is what the panel's own
+  driver ranking implies. The authors' own later reflection is the second critique:
+  **Mach and Kraan, "Science-policy dimensions of research on climate change and conflict",
+  *Journal of Peace Research* 58(1), 2021, 168-176, doi 10.1177/0022343320966774**, verified
+  2026-12-06 against the deposited record, which gives online publication 16 December 2020
+  for a January 2021 issue — indexes differ on the year, cite it as 2021. It concedes that
+  documenting disagreement is not resolving it. A third exists and was not opened:
+  **von Uexkull and Buhaug, "Security implications of climate change: a decade of scientific
+  progress", *Journal of Peace Research* 58(1), 2021**, by two co-authors of this paper, in
+  the same issue; unverified.
+  *Then* **Daoudy 2020**, which closes the phase and should be read against the 2015-2017
+  Syria pair and the 2025 land-surface adjudication already covered rather than alone.
+- **Added to the phase 2026-12-06, out of period and read in the same week as the
+  elicitation, as its recent item:** Bagwell, Dee, Luo, Stravato, Saikumar, Viens, Lee,
+  O'Brien and Mankin, "Global and regional climate modes modulate armed conflict risk",
+  *Proceedings of the National Academy of Sciences*, 2026, **123(20), article e2532935123**,
+  doi 10.1073/pnas.2532935123. *Verified 2026-12-06 against the deposited record — nine
+  authors in that order, online 11 May 2026, print 19 May 2026, CC BY-NC-ND — and read in
+  full from the PubMed Central deposit (PMC13187800). As with the November cyclone-debt
+  paper, **this journal assigns an article number and no page range**, so any citation
+  carrying pages against this venue is to a preprint. The last tenth of the text, part of
+  the methods, was not reached.* It belongs recorded here because it answers the
+  elicitation's **first key uncertainty** with a dose-response curve rather than a
+  judgment. Design: **555 geolocated civil-conflict onsets, 1950-2023** (UCDP/PRIO v24.1 as
+  GeoArmedConflictOnset v1; onset = place and time of the 25th battle death in a new or
+  renewed dispute; 1989 dropped as a Cold War structural break), with ENSO (NINO3) and the
+  Indian Ocean Dipole as **natural experiments**, a per-unit **teleconnection strength** from
+  significant monthly index-to-local-weather correlations and a **signed** version from soil
+  moisture, in Bayesian logistic panels. Results to keep: **+0.46 percentage points** of
+  global annual conflict risk per °C of NINO3 (90 per cent credible interval 0.20-0.79);
+  **+46 per cent odds** of onset for a strong El Nino against a strong La Nina (19-81);
+  the effect runs **through drying** (0.63 pp/°C, 0.29-0.99) and not through wetting (0.35,
+  −0.13-0.83, not credible); **eastern** Pacific events associated with conflict in drying
+  regions, **central** Pacific events not; the relationship **does not scale** with
+  teleconnection strength but switches on near the 33rd percentile and stops growing; for the
+  dipole, a quadratic shape credible only in the **top fifth** of states, where a strong
+  negative phase adds **4.12 pp** (1.86-6.39) and more than doubles baseline risk,
+  **driven by Ethiopia, Somalia, Comoros and Indonesia** on the authors' own
+  leave-one-state-out check. It replicates and extends Hsiang, Meng and Cane, "Civil
+  conflicts are associated with the global climate", *Nature* 476(7361), 2011, 438-441, doi
+  10.1038/nature10311 (verified 2026-12-06 against Crossref), at about 90 per cent of their
+  state-level estimate. *The objection to carry:* this is a paper about **variability, not
+  anthropogenic trend**, so Hulme's attribution-slippage charge applies to it in full, and the
+  authors note separately that teleconnections are themselves changing under warming, so the
+  historical dose-response may not transfer. *And one cross-check that cuts the other way:*
+  the rapid attribution study of the 2025 cyclone floods (World Weather Attribution,
+  10 December 2025) found that high-resolution models do not reproduce the large observed
+  rainfall trend in Sri Lanka and the Malacca Strait, disagree on its direction and **mostly
+  miss the link to La Nina and the dipole**, and therefore declined to issue an overall
+  attribution conclusion — so models and statistics are not yet telling the same story about
+  the mode this paper finds doubles conflict risk in that same region.
 - **Added to the phase 2026-11-08, out of period and read in the same week as the 2013
   pair:** Burke, Ferguson, Hsiang and Miguel, "New evidence on the economics of climate
   and conflict", chapter 6 of the *Handbook of the Economics of Conflict*, Elsevier, 2024,
@@ -757,6 +866,31 @@ Ullman, Mathews and Deudney appear twice on the site by intent rather than by er
   digest's account without checking the method. Note for continuity: Burke and Callahan are
   both already on this site's reading record, from the 2013/2024 conflict-economics pair and
   from the 2026 attribution review respectively.*
+- Phase 3, Mach, Kraan and twelve others 2019 — week ending 2026-12-06. **Closes the
+  phase's canonical run**; only Daoudy 2020 remains. Read in full from the University of
+  Antwerp's repository deposit after the journal refused. Four corrections to this file's
+  entry are recorded against it above; the load-bearing ones are that the author list is
+  fourteen names comprising three facilitators and an eleven-person expert group, that Burke
+  and Buhaug — the principals of the 2013/2014 dispute — both sat on that panel, and that
+  **the question this file had banked against the item was wrong** and has been withdrawn.
+- Phase 3 critique, Hulme 2019 (blog essay, 22 June 2019) and Mach and Kraan 2021,
+  *Journal of Peace Research* 58(1), 168-176 — week ending 2026-12-06, read in the same week
+  as the claim, as the pairing rule requires. Neither is a refereed comment on the paper,
+  because **no refereed comment on it exists**, and the digest said so rather than implying
+  a critical literature that is not there.
+- Outside the sequence, Bagwell, Dee, Luo, Stravato, Saikumar, Viens, Lee, O'Brien and
+  Mankin 2026, "Global and regional climate modes modulate armed conflict risk", *PNAS*,
+  123(20), article e2532935123, doi 10.1073/pnas.2532935123, published 11 May 2026 — week
+  ending 2026-12-06. The recent item, chosen because the elicitation's first key uncertainty
+  is the mechanism and this identifies one, and because a strong El Nino is running and the
+  week's section B turned on it. *Verified against the deposited record and **read in full**
+  from the PubMed Central deposit, which is the difference between this week's recent item
+  and last week's — the figures below are from the text and not from an abstract.* Keep:
+  +0.46 pp of global annual conflict risk per °C of NINO3 (90 per cent CrI 0.20-0.79),
+  +46 per cent onset odds for strong El Nino against strong La Nina, the effect running
+  through drying and not wetting, no scaling with teleconnection strength above a ~33rd
+  percentile threshold, and a dipole effect credible only in the top fifth of states and
+  driven by four countries.
 
 ## Standing note on cadence
 
@@ -882,9 +1016,57 @@ publisher, the pagination. The pairing worth writing is institutional: a retired
 report and a government advisory council's report making the same move in the same year.
 Test access early; the council's own archive is the likeliest route.
 
-Then **Mach and others**, "Climate as a risk factor for armed conflict", *Nature*, 2019,
-unverified, as the phase's closing item, with a specific question available to put to it: the
-expert elicitation was run before the 2024 revision of the coefficient, so ask whether the
-experts were ranking climate against other drivers using a number that has since been cut by
-three quarters. **Daoudy 2020** follows and should be read against the 2025 United Nations
-University report rather than against the 2015 paper.
+*Consumed 2026-12-06.* The 2019 elicitation was read as the phase's closing canonical item
+with the 2026 climate-modes paper as the recent one and Hulme 2019 plus Mach and Kraan 2021 as
+the critique slot — three bibliographic items, two section A entries, which is the shape this
+note has been predicting for pairs. Four lessons, in order of how much they will save the next
+run.
+
+**One, and it is the important one: audit the banked question before you answer it.** This file
+had banked a question against the elicitation for three weeks — whether the experts were using a
+coefficient that the 2024 revision had cut by three quarters — and the question was built on a
+false premise, because an elicitation takes no coefficient from the literature. Thirty minutes
+with the method section dissolved it. A banked question is a hypothesis this file wrote down
+weeks earlier on partial information, and it inherits the authority of being written down.
+**Before spending a week answering one, check that the item is the kind of thing the question
+can be asked of.** Two of the four corrections above exist only because that check was run.
+
+**Two, on access, and it adds a fifth route.** An **author's institutional repository** worked
+where the journal refused, and it worked because one of fourteen co-authors is based somewhere
+with a mandated deposit policy. The route list for this literature is now: a research group's
+archive, a journal's reprint of a reply, a chapter of a monograph posted on its own, an author's
+own web space, and **the institutional repository of any co-author's university**. For a
+multi-author paper, run the fifth route first: the more authors, the better the odds that one of
+them is covered by a deposit mandate, and a fourteen-author paper is close to a certainty.
+
+**Three, say when the critical literature is empty.** No refereed comment on or reply to the
+2019 paper was found, in a paper cited several hundred times. The honest move is to say so and
+to label the blog essay as a blog essay, rather than dressing an informal critique as a
+scholarly exchange. **A missing critical literature is a finding about the field**, and in this
+case it is a sharp one: the field's most-cited attempt to adjudicate its own central dispute has
+attracted no formal response.
+
+**Four, on reading the recent item in full.** Last week's recent item was taken from its
+abstract and the cadence note said so; this week's was read in full from a repository deposit,
+and three of the five critiques above are only available from the text (the leave-one-state-out
+result, the dropped grid-cell interaction, the authors' own contrast with their economic work).
+**Budget the recent slot for a full read, not an abstract.** Where only an abstract is
+available, say what the unread method would have had to establish.
+
+*Due next:* **Daoudy 2020**, *The Origins of the Syrian Conflict: Climate Change and Human
+Security*, Cambridge University Press, which **closes phase 3**. Everything unverified — exact
+title, year, pagination. Two instructions. It must be read against the **2025 United Nations
+University land-surface adjudication and the 2015-2017 pair**, not against the 2015 paper alone;
+the 2025 report is the one that settles the empirical question and Daoudy's contribution is the
+human-security framing. And it is a **copyrighted monograph**, which is the category this file
+has twice failed to open — so apply the access rule in order: look first for a chapter posted
+on its own, then for the author's own article-length statement of the same argument, and plan
+the section A slot around what can honestly be said without the book. Search for an
+article-length or chapter-length statement of the same argument by the same author
+**before** the week starts rather than discovering the access problem inside it; whether one
+exists has not been checked.
+
+*Then phase 6 opens,* and the one item carried forward and still unread is **Angela Oels**,
+"From 'securitization' of climate change to 'climatization' of the security field" (2012),
+flagged on 2026-11-29 and not opened since. Author, year, exact title, venue and pagination all
+unchecked. It is the natural successor to Brzoska 2009, which is already read.
