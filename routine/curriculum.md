@@ -543,6 +543,58 @@ digest's verification note.
   the same issue; unverified.
   *Then* **Daoudy 2020**, which closes the phase and should be read against the 2015-2017
   Syria pair and the 2025 land-surface adjudication already covered rather than alone.
+  **Read in the week ending 2026-12-13; the entry is below and the phase is closed.**
+- Marwa Daoudy, *The Origins of the Syrian Conflict: Climate Change and Human Security*,
+  Cambridge University Press, 2020. **Read** in the week ending 2026-12-13. **Closes phase 3.**
+  *Verified 2026-12-13 against the publisher's deposited record, doi 10.1017/9781108567053.*
+  *(1) **Citation.** Single author, Marwa Daoudy. The subtitle is part of the title and the two are
+  usually run together; the record gives them separately. Online 5 March 2020, print 26 March 2020.
+  Three ISBNs: 9781108567053 (online), 9781108476089 (hardback), 9781108466820 (paperback). **No
+  series.** A citation without the subtitle is correct and unhelpful: the subtitle is the argument.*
+  *(2) **Structure and pagination, from the deposit, so the next run need not chase it.** Six
+  chapters and an index: Climate Change and the Syrian Revolution **3-23**; The Many Faces of
+  Environmental Security **24-76**; When Geography Rules History **77-100**; Rules of Ideology and
+  Policy **103-149**; Vulnerability and Resilience **150-204**; Syria **205-212**; index
+  **246-250**. Note the gap at 101-102 and the short final chapter. Chapter 2, at fifty-three
+  pages, is the theoretical core; whoever gets access should read that one first.*
+  *(3) **Access: it would not open, for the third time on this list.** cambridge.org returned a
+  server error on the book's landing page; no chapter is posted on its own; no repository deposit
+  was found. **The access rule recorded on 2026-12-06 worked and should be kept.** The author's own
+  article-length statement of the same argument exists and is the thing to use: **Marwa Daoudy,
+  "Rethinking the Climate-Conflict Nexus: A Human-Environmental-Climate Security Approach",
+  *Global Environmental Politics* 21(3), 2021, 4-25, doi 10.1162/glep_a_00609**, verified
+  2026-12-13 against the deposited record — which gives 1-22 as a just-accepted range, while the
+  author's own CV gives 21(3), 4-25, and that is the form to cite. **Closed access**;
+  direct.mit.edu refused. Its **abstract was read verbatim from the publisher's own record** and
+  carries the argument in full. 52 citations on the deposited record.*
+  *(4) **The argument, from the 2021 statement.** The framework is
+  **human-environmental-climate security (HECS)**: it integrates critiques of traditional security
+  frameworks, offers a **systematized method of process tracing**, uses the existing concepts of
+  **vulnerability and resilience**, and centres **the human subject and local conceptions of
+  security**. Cases: **Syria, Sudan and Morocco**. The load-bearing sentence, verbatim: the
+  ecological drivers of conflicts in Sudan and Syria "are best understood as a result of policy
+  decisions that reflected the ideology and preferences of ruling elites rather than direct
+  functions of climate change", with **Morocco as a counterfactual** in which sound government
+  policy attenuated the same drivers. The framework also takes in "the impacts of international and
+  domestic structures of inequality on people's climate vulnerability and resilience".*
+  *(5) **Two figures deliberately not reproduced.** The book is commonly cited in this field for
+  numbers on Syrian internal displacement before 2011. They could not be checked against the text
+  and the digest did not print them. **Whoever gets access should settle them and record them
+  here**, because they are what the secondary literature takes from this book without checking.*
+  *The critiques used, and the state of the critical literature.* **No refereed comment on the
+  monograph was found.** Four objections were used, three structural and one empirical. Process
+  tracing over three cases identifies pathways and does not test them, which is the complaint the
+  quantitative programme made of the qualitative literature at Homer-Dixon and Gleditsch. Centring
+  elite policy risks making the climate term explanatorily idle, and a framework with "climate" in
+  its name owes an account of the counterfactual in which the hazard is absent and the same elites
+  decide the same way. The Morocco case is selected because it produced no conflict and explained
+  by the quality of its government's policy, which is one judgement made twice. And the empirical
+  one is already on this list: the **2017 Selby rebuttal** goes further on the Syrian empirics than
+  she does, and the **2025 UNU-INWEH land-surface adjudication** further still.
+  *Unusually live against section B in the week it was read.* The 1996 Ganges treaty lapsed on 12
+  December 2026 with nothing to replace it. That is the HECS argument in one instance: no hazard
+  changed, a rule attributable to two named governments stopped operating over a flow about seventy
+  million people depend on, and the explanation is a policy decision with defendants.
 - **Added to the phase 2026-12-06, out of period and read in the same week as the
   elicitation, as its recent item:** Bagwell, Dee, Luo, Stravato, Saikumar, Viens, Lee,
   O'Brien and Mankin, "Global and regional climate modes modulate armed conflict risk",
@@ -891,6 +943,49 @@ Ullman, Mathews and Deudney appear twice on the site by intent rather than by er
   through drying and not wetting, no scaling with teleconnection strength above a ~33rd
   percentile threshold, and a dipole effect credible only in the top fifth of states and
   driven by four countries.
+- Phase 3, Daoudy 2020 — week ending 2026-12-13. **Closes phase 3.** The book would not open, for
+  the third time this list has committed a slot to a copyrighted monograph, and the access rule
+  recorded on 2026-12-06 worked: the author's own article-length statement of the same argument,
+  *Global Environmental Politics* 21(3), 2021, 4-25, doi 10.1162/glep_a_00609, was located and its
+  abstract read verbatim from the publisher's record, and the book's chapter structure and
+  pagination were taken from the deposit. Nothing in the digest's account is quoted from the book,
+  and the displacement figures it is usually cited for were deliberately not reproduced. Five
+  corrections and notes are recorded against the phase 3 entry above; the load-bearing one is that
+  the subtitle is the argument and a citation without it is unhelpful. *Its critique was not read
+  with it because none exists:* no refereed comment on the monograph was found, and the objections
+  used are three structural ones plus the two Syria items already on this list.
+- Outside the sequence, Ali, Gleick, Taganova, Ali, Yan and Vishwanath 2026, "Integrating science
+  and transboundary water law when renegotiating The Indus Waters Treaty", *Nature Water* **4(11),
+  1407-1416**, doi 10.1038/s44221-026-00733-7, published 11 November 2026 — week ending 2026-12-13.
+  The recent item, nearest phase 5. *Verified 2026-12-13 against the deposited record.* **Two
+  citation traps.** Coverage of this paper names three authors and the record gives six, in the
+  order above; take the list from the record. And the published title capitalises "The Indus Waters
+  Treaty" mid-sentence, which is the publisher's own form. ***The article would not open*** —
+  nature.com redirects to an identity step — and the deposited earlier version, doi
+  10.2139/ssrn.5571718 under the title "Renegotiating The Indus Waters Treaty: Reconciling Science
+  and Transboundary Water Law between Nuclear-armed Rivals", refused as well. The account published
+  rests on the record and on the **lead author's own summary, Springer Nature Research Communities,
+  1 December 2026, read in full**, which carries the proposals and the legal instruments and no
+  coefficients. Chosen because the week's section B led on the lapse of a 1996 water-sharing treaty
+  and this is the only recent peer-reviewed treatment of that exact problem.
+  *What to keep, because it will travel.* The 1960 treaty was drafted largely by civil engineers to
+  settle an allocation; it divides six tributaries; it assumes a stable climate and 1950s hydrology;
+  it is near-silent on ecosystems, groundwater, pollution and glacial melt; and its fixed
+  allocations have no drought or flood mechanism, which the authors illustrate with the **July 2023
+  Sutlej floodwater release** and call a design flaw. **Article XII(3)** permits modification by
+  duly ratified agreement, and India notified Pakistan in **September 2024** that it wanted changes.
+  The **Permanent Court of Arbitration ruled on 31 August 2026 that the treaty "remains fully in
+  force"; India rejects its jurisdiction** — the fact that bears hardest on every adjudication
+  question this site carries. Four proposals: share benefits rather than divide water (Lake Tiberias
+  and the **Senegal River** organisation as models); build in drought and flood flexibility (the
+  **Senegal River Water Charter**); fix dispute resolution (the Salal objection took nearly eight
+  years, Tulbul has run thirty-two); and use **SDG indicator 6.5.2** as a graded rather than binary
+  measure of cooperation, since the Indus passes it nominally. Figures: a 3,200 km border, modelled
+  9 per cent lower cost of sustainable development under cooperation including Afghanistan, and up
+  to **US$10 billion a year** of basin investment needed by 2050.
+  *The objection this file should carry:* the paper cites an arbitral ruling that has restored no
+  commission meeting, because the upstream state denies the forum. A programme of better drafting
+  assumes the constraint is the text.
 
 ## Standing note on cadence
 
@@ -1053,20 +1148,34 @@ result, the dropped grid-cell interaction, the authors' own contrast with their 
 **Budget the recent slot for a full read, not an abstract.** Where only an abstract is
 available, say what the unread method would have had to establish.
 
-*Due next:* **Daoudy 2020**, *The Origins of the Syrian Conflict: Climate Change and Human
-Security*, Cambridge University Press, which **closes phase 3**. Everything unverified — exact
-title, year, pagination. Two instructions. It must be read against the **2025 United Nations
-University land-surface adjudication and the 2015-2017 pair**, not against the 2015 paper alone;
-the 2025 report is the one that settles the empirical question and Daoudy's contribution is the
-human-security framing. And it is a **copyrighted monograph**, which is the category this file
-has twice failed to open — so apply the access rule in order: look first for a chapter posted
-on its own, then for the author's own article-length statement of the same argument, and plan
-the section A slot around what can honestly be said without the book. Search for an
-article-length or chapter-length statement of the same argument by the same author
-**before** the week starts rather than discovering the access problem inside it; whether one
-exists has not been checked.
+*Position, updated 2026-12-13:* **phase 3 is closed.** Daoudy 2020 was read in the week ending
+2026-12-13 and its entry is in phase 3 above. The access rule added on 2026-12-06 was applied and
+worked: the monograph would not open for the third time this list has committed a slot to one,
+the search for an article-length statement of the same argument was run **before** the week's
+writing rather than inside it, and the 2021 *Global Environmental Politics* article it found
+carried the argument. **Keep the rule and keep running the access check in advance.**
 
-*Then phase 6 opens,* and the one item carried forward and still unread is **Angela Oels**,
-"From 'securitization' of climate change to 'climatization' of the security field" (2012),
-flagged on 2026-11-29 and not opened since. Author, year, exact title, venue and pagination all
-unchecked. It is the natural successor to Brzoska 2009, which is already read.
+*Due next:* **phase 6 opens** with **Angela Oels**, "From 'securitization' of climate change to
+'climatization' of the security field: comparing three theoretical perspectives" (2012), a
+chapter in *Climate Change, Human Security and Violent Conflict*, Springer. Flagged on
+2026-11-29, carried on 2026-12-06 and on 2026-12-13, and **still not opened after three weeks**,
+which is itself a small failure of this routine. Author, year, exact title, venue and pagination
+all unchecked. Three instructions, and the first is the access rule applied in advance. **One:**
+it is a chapter in an edited Springer volume and the volume has not been located, so look first
+for the chapter deposited on its own, then for the author's own article-length treatments of
+climatisation, of which there are several, and settle this **before** the week starts. **Two:** it
+is the natural successor to Brzoska 2009, which is already read and which argues that a security
+diagnosis pushes discourse towards traditional security instruments whatever the authors
+recommend — that is the mechanism Oels names. **Three:** read it against what the field did in
+2026 rather than against what it said in 2012. The week ending 2026-12-13 produced a defence bill
+that names six hazards and a ranked list of installations without naming the subject, a Council
+non-paper calling agricultural drought a "macroeconomic and hard security threat", and an
+eighty-leader water declaration that names no security at all. That is a better test bed for a
+thesis about the climatisation of the security field than anything available when it was written.
+
+*Then,* the phase's other anchor: **Simon Dalby**, *Anthropocene Geopolitics: Globalization,
+Security, Sustainability*, University of Ottawa Press, 2020 — everything unverified, including
+author, year, exact subtitle, publisher and pagination. Noted now for one reason: **that press
+publishes open access**, which would make it the first phase 6 item that can actually be read in
+full. **Check the licence before committing the slot**, because this list has now three times
+committed a slot to a copyrighted monograph it could not open.

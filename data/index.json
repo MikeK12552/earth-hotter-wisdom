@@ -1,7 +1,19 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-07T05:06:48.030Z",
+  "generated": "2026-12-14T05:53:15.262Z",
   "digests": [
+    {
+      "id": "2026-12-13",
+      "week_start": "2026-12-07",
+      "week_end": "2026-12-13",
+      "week_number": 16,
+      "standfirst": "The thirty-year treaty that allocated the Ganges between India and Bangladesh lapsed on 12 December with nothing agreed to replace it, four days after both governments were in the same building in Abu Dhabi for a United Nations water conference that ended without a negotiated text and with a voluntary declaration, endorsed by about eighty heads of state and government, that uses neither the word security nor the word transboundary. In the same week four West African states created a joint body for a shared aquifer, the European climate service confirmed November as the first calendar month more than two degrees above the pre-industrial baseline, and the American defence bill acquired a standing duty to rank the ten military installations most exposed to extreme weather without using the words climate change anywhere in its defence titles.",
+      "counts": {
+        "developments": 8,
+        "moves": 5,
+        "open_threads": 63
+      }
+    },
     {
       "id": "2026-12-06",
       "week_start": "2026-11-30",

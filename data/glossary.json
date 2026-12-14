@@ -654,6 +654,32 @@
       "expansion": "Wissenschaftlicher Beirat der Bundesregierung Globale Umweltveraenderungen",
       "gloss": "The German Advisory Council on Global Change: an independent scientific body, nine members appointed by the federal cabinet, that advises the German government and publishes a flagship report every two years. Its 2007 report is the European counterpart to the American retired-officers' report of the same year, and it argued the opposite prescription — that climate policy, not defence policy, is the instrument.",
       "wikipedia": "German Advisory Council on Global Change"
+    },
+    "NDAA": {
+      "expansion": "National Defense Authorization Act",
+      "gloss": "The annual US defence authorisation bill. It authorises policy and reporting duties rather than appropriating money, which is why a climate provision in it creates a report and not a budget line.",
+      "wikipedia": "National Defense Authorization Act"
+    },
+    "GCOS": {
+      "expansion": "Global Climate Observing System",
+      "gloss": "The body that specifies and reviews what the world needs to observe about the climate, co-sponsored by the meteorological organisation and others. It owns no instruments: it states requirements and reports on whether anyone is meeting them.",
+      "wikipedia": "Global Climate Observing System"
+    },
+    "SOFF": {
+      "expansion": "Systematic Observations Financing Facility",
+      "gloss": "The UN fund that pays for basic weather and climate observation in countries whose networks have gaps. Its director puts the shortfall at at least half a billion dollars a year."
+    },
+    "OBASM": {
+      "expansion": "Organisation du bassin aquifere senegalo-mauritanien",
+      "gloss": "The basin organisation for the Senegalo-Mauritanian aquifer, created by framework agreement on 9 December 2026 between Senegal, Mauritania, the Gambia and Guinea-Bissau. The seventh agreement in the world dedicated specifically to groundwater shared across borders."
+    },
+    "WPS": {
+      "expansion": "Water, Peace and Security partnership",
+      "gloss": "A Dutch-funded consortium led by Deltares that forecasts water-related conflict risk. In most other security writing WPS means women, peace and security; in this digest it does not, and both appear in the same venues."
+    },
+    "HECS": {
+      "expansion": "human-environmental-climate security",
+      "gloss": "Daoudy's framework for analysing the climate-conflict link, which centres the human subject and local conceptions of security and uses process tracing rather than correlation."
     }
   }
 }
